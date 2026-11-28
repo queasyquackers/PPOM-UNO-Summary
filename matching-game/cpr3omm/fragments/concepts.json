@@ -1,0 +1,569 @@
+{
+ "concepts": [
+  {
+   "name": "Edema of inflammation",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "fact": "Mediators raise capillary permeability, protein leaks out, and water follows by osmosis - not a hydrostatic push",
+   "why": "Capillaries cannot take the protein back, so all of it has to leave by the lymph"
+  },
+  {
+   "name": "Terminal lymph drainage",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "fact": "Thoracic duct into the subclavian vein; breathing produces about 35-60% of the flow",
+   "why": "Treated FIRST: diaphragms, rib cage and spine, because shallow breathing stops it"
+  },
+  {
+   "name": "Vascular lymph flow (lymphangion)",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "fact": "Smooth muscle and valves that pump by themselves, big toe to heart while standing",
+   "why": "Treated SECOND: find tissue strain behind the knee, under the inguinal ligament, at the crus"
+  },
+  {
+   "name": "Lymph formation",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV154"
+   ],
+   "fact": "Fluid must climb a small uphill gradient out of the interstitium, so external forces are necessary",
+   "why": "Treated LAST: a tiny pump that jostles local fluid - never push water to a clogged drain"
+  },
+  {
+   "name": "Anchoring filaments",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV134"
+   ],
+   "fact": "Tether the initial vessel to its tissue, so expansion pulls it open and draws fluid in",
+   "why": "The INHALATION half of the lung's own lymph pump"
+  },
+  {
+   "name": "Overlapping endothelial cells",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV134"
+   ],
+   "fact": "No junctions between them: on recoil they collapse together as a valve and force fluid onward",
+   "why": "The EXHALATION half of the lung's own lymph pump"
+  },
+  {
+   "name": "Saturated interstitium",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "fact": "Once the tissue is full, new fluid can enter only as fast as lymph drains",
+   "why": "A rheumatic joint may stay swollen because the medicine cannot get in"
+  },
+  {
+   "name": "Too much NSAID for a sprain",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV134"
+   ],
+   "fact": "Blocks the proliferative phase, when mediators activate fibroblasts to rebuild",
+   "why": "Feels better but never heals: the goal is to make inflammation progress, not stop it"
+  },
+  {
+   "name": "Absent tissue or fluid movement",
+   "kind": "Lymph & inflammation",
+   "lecture": "CV113",
+   "fact": "The palpable sign of lymph stasis; it can be present in a dehydrated patient with no edema",
+   "why": "One of the two indications for lymphatic treatment, alongside active inflammation"
+  },
+  {
+   "name": "Viscerosomatic reflex",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV113",
+    "CV154"
+   ],
+   "fact": "Organ -> visceral afferent -> cord -> sympathicosomatic efferent -> muscle tightens",
+   "why": "Few false positives: finding one should push toward a more aggressive workup"
+  },
+  {
+   "name": "Somatovisceral reflex",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV113"
+   ],
+   "fact": "Muscle -> somatic afferent -> cord -> sympathicovisceral efferent -> organ",
+   "why": "Long-standing left upper back dysfunction could, in theory, affect the heart"
+  },
+  {
+   "name": "Viscero-visceral reflex",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV123"
+   ],
+   "fact": "Nociceptive input returns as sympathetic efferents to the SAME organ, constricting its arteries and lymph vessels",
+   "why": "In ARDS: fewer antibiotics and white cells arrive, waste lingers, mucus thickens"
+  },
+  {
+   "name": "Dermatosomatic reflex",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV122",
+   "fact": "Surgical incision -> facilitation of the segments that supply that strip of skin -> more pain",
+   "why": "After a C-section, look for TART change at T12 to L1"
+  },
+  {
+   "name": "Chemical sensitization of nociceptors",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV113",
+   "fact": "Inflammatory mediators lower the threshold of mechanical pain endings, and some endings respond to nothing else",
+   "why": "Why inflammation turns an ordinary reflex into an exaggerated, facilitated one"
+  },
+  {
+   "name": "Convergence",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV123"
+   ],
+   "fact": "Visceral and somatic afferents meet on the same interneurons; two inputs give more than their sum",
+   "why": "Explains referred pain, and why a tissue strain feeds the loop like a speaker screeching at its mic"
+  },
+  {
+   "name": "Cross-sensitization",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV123",
+   "fact": "Dorsal root reflexes let dysfunction of the uterus or bladder influence the organs around it",
+   "why": "Makes visceral pain hard to localize"
+  },
+  {
+   "name": "Segmental facilitation",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV124"
+   ],
+   "fact": "Lowered interneuron threshold, with exaggerated autonomic, alpha-motor and ascending output",
+   "why": "Treat it first, at the joints, often; nothing painful and nothing rapid"
+  },
+  {
+   "name": "Acute viscerosomatic tissue",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV133",
+   "fact": "Warm, moist, boggy and edematous; positive skin drag and red reflex"
+  },
+  {
+   "name": "Chronic viscerosomatic tissue",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV133",
+   "fact": "Firm, dry and spongy; the joint is really stuck with a rubbery end point"
+  },
+  {
+   "name": "Central (HPA) response",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV113",
+   "fact": "Spinohypothalamic input plus cytokines crossing the blood-brain barrier",
+   "why": "When overwhelmed it shows as cranial somatic dysfunction: the last level, a much more serious sign"
+  },
+  {
+   "name": "Cranial motion & the pituitary",
+   "kind": "Reflexes & HPA axis",
+   "lecture": "CV113",
+   "fact": "Changes the gland's shape and moves blood through its portal circulation",
+   "why": "The rationale for treating the head of a critically ill patient"
+  },
+  {
+   "name": "Airway resistance",
+   "kind": "Work of breathing",
+   "lecture": "CV114",
+   "fact": "The component of work that rises in OBSTRUCTIVE disease",
+   "why": "Asthma, emphysema: bronchodilators and expectorants reach it"
+  },
+  {
+   "name": "Parenchymal resistance",
+   "kind": "Work of breathing",
+   "lecture": "CV114",
+   "fact": "The component of work that rises in RESTRICTIVE disease",
+   "why": "Asbestosis is the lecture's example"
+  },
+  {
+   "name": "Tissue resistance",
+   "kind": "Work of breathing",
+   "lecture": "CV114",
+   "fact": "The component of work that rises in BOTH obstructive and restrictive disease",
+   "why": "Stiff chest wall, spine and diaphragm - the most underappreciated of the three"
+  },
+  {
+   "name": "Lung compliance in COPD",
+   "kind": "Work of breathing",
+   "lecture": "CV114",
+   "fact": "Goes UP: elastic recoil is lost, like a balloon blown up too many times",
+   "why": "Air gets in but not out"
+  },
+  {
+   "name": "Thoracic cage compliance in COPD",
+   "kind": "Work of breathing",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV134"
+   ],
+   "fact": "Goes DOWN: the spine and ribs become unbelievably stiff",
+   "why": "No drug reaches it - only OMT does"
+  },
+  {
+   "name": "Energy cost of breathing",
+   "kind": "Work of breathing",
+   "lecture": "CV114",
+   "fact": "About 2% of the body's metabolism normally, up to one third in severe lung disease",
+   "why": "Patients can suddenly do much more after OMT even though the PFTs barely change"
+  },
+  {
+   "name": "Rotated thoracic vertebra",
+   "kind": "Work of breathing",
+   "lecture": "CV114",
+   "fact": "Changes the rib's angle: a lower rib tries to move pump handle, an upper one bucket handle",
+   "why": "One little spot with the entire chest moving around it; treat that segment"
+  },
+  {
+   "name": "Rotated lumbar vertebra",
+   "kind": "Work of breathing",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV115"
+   ],
+   "fact": "Alters the orientation of the crura, and so the diaphragm's function",
+   "why": "The reason a lung exam cannot stop at the ribs"
+  },
+  {
+   "name": "Compliance vs excursion",
+   "kind": "Work of breathing",
+   "lecture": "CV134",
+   "fact": "One is how stiff it is, the other is how much it moves",
+   "why": "COPD is mainly a problem of the first, pneumonia of the second"
+  },
+  {
+   "name": "Intercostal retractions",
+   "kind": "Respiratory muscles",
+   "lecture": "CV114",
+   "fact": "Tired muscle between the ribs is too weak to hold its space against negative pressure"
+  },
+  {
+   "name": "Paradoxical belly motion",
+   "kind": "Respiratory muscles",
+   "lecture": "CV114",
+   "fact": "The diaphragm itself is fatiguing",
+   "why": "Ominous: when this one tires, nothing works"
+  },
+  {
+   "name": "Paradoxical rib motion",
+   "kind": "Respiratory muscles",
+   "lecture": "CV114",
+   "fact": "A very flat diaphragm pulls the cage INWARD on inspiration",
+   "why": "The transverse diameter shrinks exactly when it should widen"
+  },
+  {
+   "name": "Starling's law for skeletal muscle",
+   "kind": "Respiratory muscles",
+   "lecture": "CV114",
+   "fact": "The longer the resting length, the stronger the contraction",
+   "why": "Why flattened diaphragms and short scalenes are weak, and why stretching belongs in training"
+  },
+  {
+   "name": "Raised resting tone",
+   "kind": "Respiratory muscles",
+   "lecture": "CV114",
+   "fact": "Contractility and blood supply both fall, and the muscle turns anaerobic",
+   "why": "Doming aims to undo it: longer muscle, better blood, aerobic work"
+  },
+  {
+   "name": "Diaphragm on a ventilator",
+   "kind": "Respiratory muscles",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV114"
+   ],
+   "fact": "Atrophy by 18 hours, with size down 30-57%",
+   "why": "A muscle that never rests wastes far faster than an arm in a cast"
+  },
+  {
+   "name": "Chronic respiratory muscle fatigue",
+   "kind": "Respiratory muscles",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV134"
+   ],
+   "fact": "Lactic acid found in what moves the chest of COPD patients",
+   "why": "Does not itself cause failure, but lowers the size of insult that would"
+  },
+  {
+   "name": "PEEP",
+   "kind": "Respiratory muscles",
+   "lecture": "CV134",
+   "fact": "Airway pressure never returns to zero at the end of a breath, only to 5, 10 or 15",
+   "why": "The higher the number, the more the patient swells"
+  },
+  {
+   "name": "Terminal bronchioles & alveoli",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV134",
+   "fact": "Cleared entirely by lymph: the mucociliary mechanism stops short of them",
+   "why": "In pneumonia, lost excursion means lost clearance, with no backup"
+  },
+  {
+   "name": "Alveolar lymphatics",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV134",
+   "fact": "The 'absorbing compartment' that keeps the interstitium dry and the air-blood barrier thin",
+   "why": "Why draining lymph matters to gas exchange itself, when O2 sats fall"
+  },
+  {
+   "name": "Small-airway nociceptors",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV134",
+   "fact": "Travel with the vagus to C2 and the cranio-cervical junction",
+   "why": "Where to look in asthma - not T1-T5"
+  },
+  {
+   "name": "Large-airway nociceptors",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV134",
+   "fact": "Travel with the sympathetics to T1-T5",
+   "why": "Where to look in bronchitis"
+  },
+  {
+   "name": "ARDS: early mechanics",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV154",
+   "fact": "Pain splints the paraspinals and forceful cough strains the ribs, so the cage stiffens",
+   "why": "Rib head dysfunction also irritates the sympathetic chain ganglia"
+  },
+  {
+   "name": "ARDS: late mechanics",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV154",
+   "fact": "Diaphragm fatigues and flattens: rapid, shallow, inefficient breaths at the end of its range",
+   "why": "Weaker pressure gradients move less lymph, edema worsens, and ventilation fails"
+  },
+  {
+   "name": "Lung edema's two strikes",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV154",
+   "fact": "Weighs the parenchyma down, and is a physical barrier to oxygen diffusion",
+   "why": "Protein in it also dilutes and inactivates surfactant, collapsing alveoli"
+  },
+  {
+   "name": "Cytokine storm",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV134",
+   "fact": "Mediators spill over into the circulation and cause multi-organ failure",
+   "why": "If drained into lymph instead, they can be deactivated"
+  },
+  {
+   "name": "Asthma's vicious loop",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV134",
+   "fact": "Stimulated nociceptors release pro-inflammatory peptides, and inflammation lowers their threshold",
+   "why": "Why one patient can be both reactive and inflamed, each feeding the other"
+  },
+  {
+   "name": "Upper cervical spine (C0-C2)",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV134",
+    "CV133"
+   ],
+   "fact": "The vagal, parasympathetic side of the coin in a pulmonary treatment"
+  },
+  {
+   "name": "Mid cervical spine (C3-C5)",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV115"
+   ],
+   "fact": "Phrenic nerve to the diaphragm",
+   "why": "Figures more after upper GI surgery than in ordinary pneumonia"
+  },
+  {
+   "name": "Lower cervical spine (C6-C7)",
+   "kind": "Lungs & ARDS",
+   "lecture": "CV154",
+   "fact": "Adjacent to the upper thoracics at the cervicothoracic junction"
+  },
+  {
+   "name": "High RIGHT sympathetic tone",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Deep cardiac plexus to the SA node, driven too hard",
+   "why": "Predisposes to supraventricular tachyarrhythmias"
+  },
+  {
+   "name": "High LEFT sympathetic tone",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Deep cardiac plexus to the AV node, driven too hard",
+   "why": "Predisposes to ectopic beats and ventricular fibrillation"
+  },
+  {
+   "name": "High RIGHT vagal tone",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Parasympathetic slowing of the SA node",
+   "why": "Predisposes to bradyarrhythmias"
+  },
+  {
+   "name": "High LEFT vagal tone",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Parasympathetic slowing of the AV node",
+   "why": "Predisposes to AV block"
+  },
+  {
+   "name": "Low sympathetic tone to the heart",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "why": "Leads to decreased venous return"
+  },
+  {
+   "name": "Stellate ganglion imbalance",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Unequal right and left impulses from in front of the T1 transverse process and 1st rib head",
+   "why": "Postulated for ventricular arrhythmias in some long QT syndromes"
+  },
+  {
+   "name": "Prolonged sympathetic tone to the coronaries",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV113"
+   ],
+   "fact": "Raises oxygen demand while cutting supply",
+   "why": "Vasospasm, and less ability to form collateral circulation"
+  },
+  {
+   "name": "T10-T11 tone to the adrenal",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Catecholamine release -> higher cardiac output and peripheral resistance",
+   "why": "Blood pressure rises through the pump and the vessels"
+  },
+  {
+   "name": "T10-T11 tone to the kidney",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Lower glomerular filtration -> more ADH -> more aldosterone",
+   "why": "Blood pressure rises through retained fluid and electrolytes"
+  },
+  {
+   "name": "Fibrous pericardium",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Becomes mediastinal fascia, attaches to the sternum and clavicles, and climbs the neck to the cranial base",
+   "why": "Why the neck and thorax fascia are treated for mediastinal motion and lymph flow"
+  },
+  {
+   "name": "Thoracic duct at T5-T6",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Where it crosses from the right to the left",
+   "why": "Restriction here can decrease lymph drainage from below the diaphragm"
+  },
+  {
+   "name": "Sympathetics to the thoracic duct",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Increase its pumping, theorized to modify immune response rather than flow",
+   "why": "So calming the region down will not harm lymph flow"
+  },
+  {
+   "name": "Blocked cardiac lymph",
+   "kind": "Cardiac",
+   "lecture": "CV133",
+   "fact": "Raises central venous pressure and congestion, starving the myocardium of oxygen and nutrients",
+   "why": "Larger MI, fewer collaterals, more subacute bacterial endocarditis"
+  },
+  {
+   "name": "Pelvic diaphragm",
+   "kind": "Pelvis & GU",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124",
+    "CV123"
+   ],
+   "fact": "Net of muscles between the sacrum, coccyx, ischial tuberosities and pubic bone",
+   "why": "Has to move with the thoracic one to pump lymph out of the abdomen"
+  },
+  {
+   "name": "Renal fascia",
+   "kind": "Pelvis & GU",
+   "lecture": "CV124",
+   "fact": "Inserts on the respiratory diaphragm and lets the organ glide about 3 cm with breathing",
+   "why": "Psoas, quadratus lumborum and rib 12 border it and can be treated to reach it"
+  },
+  {
+   "name": "Peri-ureteric fascia",
+   "kind": "Pelvis & GU",
+   "lecture": "CV124",
+   "fact": "Continues from around the kidney along the iliopsoas, in front of the common iliac bifurcation",
+   "why": "Stones lodge at the junctions at either end of the tube it wraps"
+  },
+  {
+   "name": "High sympathetic tone to the prostate",
+   "kind": "Pelvis & GU",
+   "lecture": "CV124",
+   "fact": "Too much of the drive that normally gives orgasm and ejaculation",
+   "why": "Premature or retrograde ejaculation"
+  },
+  {
+   "name": "Low parasympathetic tone to the prostate",
+   "kind": "Pelvis & GU",
+   "lecture": "CV124",
+   "fact": "Too little of the drive that normally gives erection",
+   "why": "Impotence"
+  },
+  {
+   "name": "Want of supply, burden of dead deposits",
+   "kind": "Pelvis & GU",
+   "lecture": "CV123",
+   "fact": "Still's two ways an organ fails: too little coming in, or too much left behind",
+   "why": "Wounds, crowding, posture, scars and scoliosis set the pelvis up for one or the other"
+  },
+  {
+   "name": "Thoracolumbar junction",
+   "kind": "Pelvis & GU",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123",
+    "CV122"
+   ],
+   "fact": "Anchors the crus (L1-L3, sometimes L4) and houses sympathetics to the uterus, ovaries, bladder, ureters and left colon",
+   "why": "One organ's facilitation here spreads to the others; it flares after a C-section"
+  },
+  {
+   "name": "Sacral sag, fascial drag",
+   "kind": "Pelvis & GU",
+   "lecture": "CV122",
+   "fact": "Dura attaches at S2, C2-C3 and the foramen magnum, so strain below pulls up to the frontal area",
+   "why": "A structural contributor to think about in postpartum depression"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{"models": [
+  {"name": "Biomechanical", "lecture": "CV115", "lectures": ["CV115", "CV133", "CV124", "CV154"],
+   "pulm": "Rib excursion, thoracic motion, posture, fascial restriction, accessory muscles",
+   "cardiac": "T1-T5 palpation findings, Chapman's points, pericardial fascia, pectoral trigger points",
+   "gu": "Psoas, quadratus lumborum and rib 12 to the kidney; iliopsoas to the ureter"},
+  {"name": "Respiratory-circulatory", "lecture": "CV115", "lectures": ["CV115", "CV133", "CV124", "CV154"],
+   "pulm": "How effectively gases and body fluids move, particularly lymph; edema",
+   "cardiac": "Thoracic inlet first; myocardium drains right, pericardium drains left",
+   "gu": "Iliac nodes -> cisterna chyli -> subclavian vein; inlet and diaphragms opened to clear toxins and waste"},
+  {"name": "Neurological", "lecture": "CV115", "lectures": ["CV115", "CV133", "CV124", "CV154"],
+   "pulm": "Autonomic regulation: sympathetic chain at the rib heads, vagus, control of breathing",
+   "cardiac": "Stellate ganglia against the vagus at the OM suture, OA, AA and C2",
+   "gu": "Facilitated segments T10-L2, vagus and S2-S4; this lecture files Chapman's points here"},
+  {"name": "Metabolic-energy", "lecture": "CV115", "lectures": ["CV115", "CV133", "CV124"],
+   "pulm": "Working harder to breathe costs the body far more; inflammation alters demand",
+   "cardiac": "Lower peripheral resistance -> less cardiac workload -> less total consumption",
+   "gu": "Less inflammation, better adaptive response and repair; servings of fruit and vegetables, water"},
+  {"name": "Behavioral", "lecture": "CV115", "lectures": ["CV115", "CV133", "CV124"],
+   "pulm": "Vaping, allergens, job exposures, exercise, sleep, stress, taking medicines",
+   "cardiac": "Less anxiety; back to work, family and hobbies; diet, exercise and sleep",
+   "gu": "Counseling on drug use and STDs; money, relationships, fertility and trauma concerns"}
+]}

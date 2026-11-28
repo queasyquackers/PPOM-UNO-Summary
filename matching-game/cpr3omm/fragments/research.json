@@ -1,0 +1,100 @@
+{
+ "research": [
+  {
+   "name": "1918 flu pandemic",
+   "lecture": "CV134",
+   "design": "Retrospective: osteopathic hospitals giving OMT against national fatality rates",
+   "result": "Deaths 0.25% vs 6%; with a bacterial lung infection on top, 10% vs 33%"
+  },
+  {
+   "name": "Multicenter pneumonia study (Noll)",
+   "lecture": "CV134",
+   "design": "Modern trial in hospitalized older adults, built around length of stay",
+   "result": "Median stay 3.8 vs 5.0 days; ventilator-dependent failure 0% vs 10%"
+  },
+  {
+   "name": "Ventilated-animal lymph study",
+   "lecture": "CV134",
+   "design": "Mechanical against spontaneous breathing, compared for lung lymph",
+   "result": "70% less pulmonary and pleural drainage"
+  },
+  {
+   "name": "Ventilator diaphragm studies",
+   "lecture": "CV134",
+   "design": "Respiratory muscle measured over time in intubated patients",
+   "result": "Atrophy by 18 hours, with size cut by up to 57%"
+  },
+  {
+   "name": "Mice without lymphatics",
+   "lecture": "CV134",
+   "design": "Lymph vessels never formed in utero",
+   "result": "Essentially born in ARDS - suggestive, not proof"
+  },
+  {
+   "name": "St. Barnabas COVID series",
+   "lecture": "CV134",
+   "design": "Unpublished: 14 intubated patients treated in the Bronx",
+   "result": "8 walked out, where over 80% were expected to die"
+  },
+  {
+   "name": "New York Academy COPD study",
+   "lecture": "CV134",
+   "design": "OMT in long-standing obstructive disease, with lung testing and an exit survey",
+   "result": "PFTs never changed, yet every patient said they could do a lot more"
+  },
+  {
+   "name": "Pediatric asthma trial",
+   "lecture": "CV134",
+   "design": "Randomized, 140 children",
+   "result": "Peak flow up 7 to 9 L/min against control; the P value printed on the slide does not support it"
+  },
+  {
+   "name": "Canine hyaluronidase study",
+   "lecture": "CV133",
+   "design": "Enzyme given after coronary ligation to clear accumulated cardiac lymph",
+   "result": "Infarct risk-area ratio fell as cardiac lymph flow rose"
+  },
+  {
+   "name": "Rat skin-pinch study",
+   "lecture": "CV113",
+   "design": "Stimulating the body surface over different segments while recording the gut",
+   "result": "Motility dropped over T6-L2 and spiked over parasympathetic areas"
+  },
+  {
+   "name": "1918 labor report",
+   "lecture": "CV122",
+   "design": "Historical averages with and without OMT, first and later babies",
+   "result": "Primiparas about 9 vs 15 h; multiparas about 5 vs 9 h"
+  },
+  {
+   "name": "Martingano 2020",
+   "lecture": "CV122",
+   "design": "Prospective: 50 with adjunctive OMT matched to 50 with standard labor management",
+   "result": "Labor 11.3 vs 16.6 hours (P = .03)"
+  },
+  {
+   "name": "King 2003",
+   "lecture": "CV122",
+   "design": "Retrospective: 160 women given prenatal OMT vs 161 not",
+   "result": "Meconium 8% vs 21%, preterm 4% vs 12%, fewer forceps, C-sections about the same"
+  },
+  {
+   "name": "Lumbar paraspinal inhibition study",
+   "lecture": "CV122",
+   "design": "500 women: steady pressure at L1-L5 during contractions vs none",
+   "result": "Major pain medication requested by 23% vs 33%"
+  },
+  {
+   "name": "NIH back pain trial (Licciardone)",
+   "lecture": "CV122",
+   "design": "Usual obstetric care alone, plus OMT, or plus sham ultrasound",
+   "result": "OMT group started with the worst disability scores and ended with the best; usual care worsened"
+  },
+  {
+   "name": "Gitlin cranial pilot, 1992",
+   "lecture": "CV122",
+   "design": "Head manipulation in pregnant women, small scale",
+   "result": "Influenced uterine contractions - the basis for CV4 in stalled labor"
+  }
+ ]
+}

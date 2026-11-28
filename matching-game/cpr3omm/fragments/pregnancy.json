@@ -1,0 +1,226 @@
+{
+ "pregnancy": [
+  {
+   "name": "Shifted center of gravity",
+   "kind": "Body changes",
+   "fact": "Lumbar and cervical lordosis increase, the pelvis tips anteriorly, and the thoracic curve rounds OR flattens",
+   "clinical": "Junctional strain at OA, CT, TL, LS and the SI joints"
+  },
+  {
+   "name": "Bladder",
+   "kind": "Body changes",
+   "fact": "Pressed on by the fetal head; its emptying and lymph drainage are impaired",
+   "clinical": "Frequency, urgency, stress incontinence, more UTIs"
+  },
+  {
+   "name": "Intestines",
+   "kind": "Body changes",
+   "fact": "Squished upward, with slower motility",
+   "clinical": "Constipation, then hemorrhoids from straining"
+  },
+  {
+   "name": "Stomach",
+   "kind": "Body changes",
+   "fact": "Pushed upward while esophageal sphincter tone drops",
+   "clinical": "Heartburn, reflux, nausea"
+  },
+  {
+   "name": "Diaphragm",
+   "kind": "Body changes",
+   "fact": "Displaced upward about 4 cm, with a tight crus that slows lymph",
+   "clinical": "Shortness of breath, faster breathing, edema and congested organs"
+  },
+  {
+   "name": "Heart",
+   "kind": "Body changes",
+   "fact": "Its floor is raised, plasma volume is up and vascular resistance is down",
+   "clinical": "Palpitations"
+  },
+  {
+   "name": "Gallbladder",
+   "kind": "Body changes",
+   "fact": "Squeezed, with more cholesterol stones forming",
+   "clinical": "Look at T5-T9 on the right; free the ribs and thoracics"
+  },
+  {
+   "name": "Inferior vena cava",
+   "kind": "Body changes",
+   "fact": "Collapses easily under the uterus because it lacks an artery's muscular wall",
+   "clinical": "Breathless lying flat, fetal decelerations; turn her onto the left side"
+  },
+  {
+   "name": "Wrist",
+   "kind": "Body changes",
+   "fact": "Fluid around the median nerve, plus loose ligaments that let small bones shift",
+   "clinical": "Second most common musculoskeletal complaint, up to 35%; more with hypertension and preeclampsia"
+  },
+  {
+   "name": "Round ligament",
+   "kind": "Body changes",
+   "fact": "Pulled on as the uterus stretches",
+   "clinical": "Painful, especially a first time; some wonder whether it is labor"
+  },
+  {
+   "name": "Rectus abdominis",
+   "kind": "Body changes",
+   "fact": "The two halves separate along the linea alba, weakening support for the organs",
+   "clinical": "Wear a binder after delivery, the sooner the better"
+  },
+  {
+   "name": "Relaxin",
+   "kind": "Hormones & blood",
+   "fact": "Mostly from the corpus luteum; peaks in the FIRST trimester and stays in the tissues for weeks after it leaves the blood",
+   "clinical": "Ligaments loosen, so OMT works more easily now and early postpartum"
+  },
+  {
+   "name": "Thyroid",
+   "kind": "Hormones & blood",
+   "fact": "Total T3, T4 and binding globulin rise while the free hormones stay normal",
+   "clinical": "She remains euthyroid, though the lab flags it"
+  },
+  {
+   "name": "Parathyroid",
+   "kind": "Hormones & blood",
+   "fact": "Physiologically overactive",
+   "clinical": "The baby takes the calcium it needs"
+  },
+  {
+   "name": "Prolactin",
+   "kind": "Hormones & blood",
+   "fact": "Rises as the pituitary enlarges",
+   "clinical": "Milk production"
+  },
+  {
+   "name": "Oxytocin",
+   "kind": "Hormones & blood",
+   "fact": "The other pituitary hormone that rises",
+   "clinical": "Milk let-down and uterine contractions"
+  },
+  {
+   "name": "Progesterone",
+   "kind": "Hormones & blood",
+   "fact": "Vasodilates, part of why systemic vascular resistance falls"
+  },
+  {
+   "name": "Estrogen & clotting",
+   "kind": "Hormones & blood",
+   "fact": "Stimulates coagulation factor synthesis while venous blood pools",
+   "clinical": "DVT risk through a congested femoral triangle: keep her up and walking"
+  },
+  {
+   "name": "1st stage, latent phase",
+   "kind": "Labor & delivery",
+   "fact": "Things can slow down while everything reorganizes",
+   "clinical": "Normal under 20 h for a first baby, under 14 h after that"
+  },
+  {
+   "name": "1st stage, active phase",
+   "kind": "Labor & delivery",
+   "fact": "Cervix keeps thinning and opens to 10 cm",
+   "clinical": "Normal about 8 h for a first baby, about 7 h after that"
+  },
+  {
+   "name": "2nd stage",
+   "kind": "Labor & delivery",
+   "fact": "Full dilation through birth",
+   "clinical": "Normal under 2 h for a first baby, under 1 h after that; an epidural adds an hour"
+  },
+  {
+   "name": "3rd stage",
+   "kind": "Labor & delivery",
+   "fact": "The placenta comes out",
+   "clinical": "About 10 minutes for everyone"
+  },
+  {
+   "name": "Passageway",
+   "kind": "Labor & delivery",
+   "fact": "Maternal pelvis and soft tissues",
+   "clinical": "Free the SI joints, lumbosacral joint and pelvic floor; squatting widens the perineum"
+  },
+  {
+   "name": "Passenger",
+   "kind": "Labor & delivery",
+   "fact": "The fetus",
+   "clinical": "Can be bigger with gestational diabetes"
+  },
+  {
+   "name": "Powers",
+   "kind": "Labor & delivery",
+   "fact": "Involuntary uterine contractions, then voluntary abdominal muscles and diaphragm",
+   "clinical": "Think of the autonomics: T12-L2 and S2-S4"
+  },
+  {
+   "name": "Position",
+   "kind": "Labor & delivery",
+   "fact": "Vertex, breech or face"
+  },
+  {
+   "name": "Psyche",
+   "kind": "Labor & delivery",
+   "fact": "Preparation empowers, anxiety does not help",
+   "clinical": "Teach effective breathing, not hyperventilating"
+  },
+  {
+   "name": "Pelvis, first phase",
+   "kind": "Labor & delivery",
+   "fact": "Iliac crests diverge, ischia converge, sacrum counternutates (base posterior)",
+   "clinical": "Opens the true inlet for descent"
+  },
+  {
+   "name": "Pelvis, second phase",
+   "kind": "Labor & delivery",
+   "fact": "Iliac crests converge, ischia diverge, sacral base comes forward",
+   "clinical": "Opens the outlet for parturition"
+  },
+  {
+   "name": "Low transverse C-section incision",
+   "kind": "Drugs & safety",
+   "fact": "Most common type; about the T12 dermatome, maybe L1",
+   "clinical": "Its scar feeds a TART change at the thoracolumbar junction"
+  },
+  {
+   "name": "Vertical C-section incision",
+   "kind": "Drugs & safety",
+   "fact": "Crosses the T7-T12 dermatomes",
+   "clinical": "Many more segments for her to recover from"
+  },
+  {
+   "name": "Category A drugs",
+   "kind": "Drugs & safety",
+   "fact": "Controlled human studies fail to show risk",
+   "clinical": "Contains no analgesics at all"
+  },
+  {
+   "name": "Ibuprofen",
+   "kind": "Drugs & safety",
+   "fact": "The Category B NSAID",
+   "clinical": "Risk of premature closure of the ductus arteriosus"
+  },
+  {
+   "name": "Acetaminophen",
+   "kind": "Drugs & safety",
+   "fact": "Category B, yet the lecturer would rather try OMT first",
+   "clinical": "Associated with asthma, wheezing and neurodevelopmental issues in offspring"
+  },
+  {
+   "name": "Ketorolac, steroids, opioids",
+   "kind": "Drugs & safety",
+   "fact": "Category C - the ones \"we definitely don't want to use\""
+  },
+  {
+   "name": "Slowed GI motility & medications",
+   "kind": "Drugs & safety",
+   "fact": "Absorption increases, but controlled-release products have a delayed onset"
+  },
+  {
+   "name": "Preterm labor",
+   "kind": "Drugs & safety",
+   "fact": "The one RELATIVE entry on the OMT contraindication list"
+  },
+  {
+   "name": "Undiagnosed vaginal bleeding",
+   "kind": "Drugs & safety",
+   "fact": "First on the OMT contraindication list: you have to find out why before treating"
+  }
+ ]
+}

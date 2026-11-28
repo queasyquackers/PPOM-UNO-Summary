@@ -1,0 +1,283 @@
+{
+ "correlates": [
+  {
+   "name": "COPD",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV134"
+   ],
+   "presentation": "A 70-year-old man with 50 pack-years takes maximal inhalers but cannot walk one block. His neck muscles work with every breath. FEV1/FVC is 0.48, and springing his chest and spine meets hard, uniform resistance.",
+   "exam": "Spine and rib cage rigid throughout; flattened diaphragm; short, thick scalenes and SCMs that never come back to rest",
+   "omt": "Mobilize chest wall, spine and pelvis generally, then doming and accessory muscles. Judge success by what the patient can do, not by PFTs"
+  },
+  {
+   "name": "Acute asthma in respiratory failure",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV114"
+   ],
+   "presentation": "A 19-year-old woman with wheezing since childhood is in the ED after 6 hours of worsening breathlessness. RR is 38, she speaks single words, skin draws in between her ribs, and her belly now moves in as she inhales.",
+   "exam": "Chest and spine feel tight rather than stiff; the breathing muscles are exhausted",
+   "omt": "Lower the work of breathing gently and support the muscles; nothing forceful, or panic follows"
+  },
+  {
+   "name": "Asthma, mainly reactive airway",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV113"
+   ],
+   "presentation": "A 15-year-old boy coughs and wheezes within minutes of cold-air running or a whiff of cigar smoke and is well between episodes. O2 sat is 98%, his chest moves freely, and the back of his head and neck are sore.",
+   "exam": "Dramatic dysfunction of C2, C1, the OA and around the jugular foramen",
+   "omt": "Reduce facilitation at the cranio-cervical junction; this picture leans toward a beta agonist"
+  },
+  {
+   "name": "Asthma, mainly inflamed airway",
+   "lecture": "CV134",
+   "presentation": "A 24-year-old woman has had daily wheeze, cough and chest fullness for a month despite her rescue inhaler. O2 sat is 92% and both sides of her chest barely move; her neck is nontender.",
+   "exam": "Tight, congested chest with reduced excursion; the neck is not so bad",
+   "omt": "Promote lymph drainage and excursion; this picture leans toward inhaled or oral steroids"
+  },
+  {
+   "name": "Bronchitis",
+   "lecture": "CV134",
+   "presentation": "A 48-year-old smoker has 10 days of deep productive cough. T 99.4 F, O2 sat 97%, chest film clear; coarse sounds over the big airways shift when he coughs.",
+   "exam": "Upper thoracic dysfunction at T1-T5, tied to secretions lodged in the large airways",
+   "omt": "Work on expectorating - the lecturer rates it better than the medical expectorants"
+  },
+  {
+   "name": "Lower lobe pneumonia",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV154"
+   ],
+   "presentation": "A 76-year-old woman has 3 days of fever to 102.4 F, purulent sputum and O2 sat 89%. One base is dull to percussion, and the ribs over it hardly move.",
+   "exam": "Local excursion lost over the affected area without COPD-type stiffness; the diaphragm below is flat and tense",
+   "omt": "Restore excursion there and diaphragm motion, then pedal and gentle local thoracic pump, seen daily"
+  },
+  {
+   "name": "Ventilator dependence",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV114"
+   ],
+   "presentation": "A 64-year-old man intubated 9 days ago for sepsis is now awake. He lasted 2 hours on CPAP yesterday and 3 today before tiring. Arms and legs are puffy, with small effusions and collapsed bases.",
+   "exam": "Spine and ribs extremely non-compliant, muscles in spasm, diaphragm thinned by up to half; lymph barely moves",
+   "omt": "Mobilize the chest first: rib raising, spine, doming. Save lymph drainage until the tube is out, and tell him three hours is his best yet"
+  },
+  {
+   "name": "COVID-19 ARDS",
+   "lecture": "CV134",
+   "presentation": "A 58-year-old man lost his sense of smell 9 days ago and is now on 15 L of oxygen with O2 sat 82%. Opacities fill both lungs, and creatinine and liver enzymes are climbing.",
+   "exam": "The exception to failure being a muscle problem: the alveolus-capillary space is widened, so full strength would not help",
+   "omt": "Lymph drainage, both for the lung locally and to carry cytokines away"
+  },
+  {
+   "name": "Post-op pneumonia after upper GI surgery",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV114"
+   ],
+   "presentation": "Three days after an open gastric resection, a 55-year-old takes quick breaths high in the chest. T 101.2 F, RR 26, small lung volumes with streaky densities at both bases.",
+   "exam": "Breathes all up in the chest; diaphragm function is down for up to a week, so the bases collapse and then get infected",
+   "omt": "Gentle diaphragm techniques, with C3-C5 (phrenic) figuring more than usual"
+  },
+  {
+   "name": "Myocardial infarction",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV113"
+   ],
+   "presentation": "A 61-year-old man has 50 minutes of chest pressure and left arm ache with sweating. BP 152/94, HR 104, ST elevation in V2-V4; the muscle beside his left upper spine is warm and boggy.",
+   "exam": "Reflex change at T1-T5 on the left; tender nodule in the left 2nd interspace beside the sternum",
+   "omt": "Medical care first. Indirect where possible: rib raising, gentle inhibition, thoracic inlet, pectoral traction, doming. Work through fascia if compressions broke ribs"
+  },
+  {
+   "name": "Hypertension",
+   "lecture": "CV133",
+   "presentation": "A 52-year-old woman feels well but reads 148/94, 152/96 and 150/92 over three visits. Creatinine, potassium and ECG are normal.",
+   "exam": "Reflex change at T10-T11; tender nodules 1 and 2 inches above and 1 inch lateral to the umbilicus",
+   "omt": "Slow and gentle: rib raise 1 to 12, adrenal and kidney Chapman's points, OA and OM, thoracolumbar junction, CV4"
+  },
+  {
+   "name": "Supraventricular tachycardia",
+   "lecture": "CV133",
+   "presentation": "A 28-year-old has sudden palpitations for an hour. HR 186 and regular with a narrow QRS, BP 108/66. Carotid massage and Valsalva have not worked.",
+   "exam": "Tender spot below the right 5th rib, halfway from sternum to nipple line",
+   "omt": "Cervical ganglion and rib raising T1-T5; occiput, OA, AA and C2; treat the right pectoral trigger point"
+  },
+  {
+   "name": "Decompensated heart failure",
+   "lecture": "CV133",
+   "presentation": "A 70-year-old woman sleeps in a chair, gained 9 lb in a week, and has crackles to mid-lung, an extra early diastolic sound, edema to the knees and BNP 1,900.",
+   "exam": "Thoracic duct dilated and inefficient; a sudden return of fluid would overload the pump",
+   "omt": "Open the path (inlet, diaphragm, thoracic cage), then stop. No pedal pump; a little effleurage only after diuresis is working"
+  },
+  {
+   "name": "Mitral valve prolapse",
+   "lecture": "CV133",
+   "presentation": "A 24-year-old woman has occasional skipped beats. A sharp extra sound in mid-systole at the apex is followed by a late systolic murmur.",
+   "exam": "Associated with a flattened thoracic kyphosis - an association only, in both directions"
+  },
+  {
+   "name": "Left pectoralis major trigger point",
+   "lecture": "CV133",
+   "presentation": "A 45-year-old who started weight training has recurrent left chest ache. Two ECGs and serial troponins are normal; pressing one spot on the chest wall reproduces the exact pain.",
+   "exam": "Pain travels from the site of tenderness in a characteristic, reproducible pattern that can resemble cardiac referral"
+  },
+  {
+   "name": "Prostatitis",
+   "lecture": "CV124",
+   "presentation": "A 26-year-old man had a cystoscopy 3 days ago. Now he has chills, T 100.1 F, burning and incomplete urination, painful ejaculation, and buttock pain when he sits.",
+   "exam": "Tender, boggy gland; T11-L2 red reflex; S2-S4 boggy; nodules along the lateral thigh, worse on the right",
+   "omt": "Antibiotics first. S2 counterstrain, sacral rocking, rib raising, then thoracic inlet before the pelvic diaphragm; a pedal pump may not be tolerated"
+  },
+  {
+   "name": "Pyelonephritis",
+   "lecture": "CV124",
+   "presentation": "A 48-year-old woman with 3 weeks of burning urination now has T 102.5 F, chills, nausea and sharp right back pain 8/10. Tapping over the right lower ribs posteriorly is very tender.",
+   "exam": "Look at T10-T11, the vagus, the lateral aortic nodes, and points 1 inch lateral and superior to the umbilicus",
+   "omt": "Medical care first. Rib raising, paraspinal inhibition and BLT; diaphragm, quadratus lumborum and rib 12"
+  },
+  {
+   "name": "Kidney stone",
+   "lecture": "CV124",
+   "presentation": "A 38-year-old man cannot lie still with waves of flank pain running to the groin. He is vomiting and afebrile, with 40 RBC/hpf in the urine.",
+   "exam": "Blockage at the ureteropelvic or ureterovesical junction, in a tube wrapped by fascia shared with the iliopsoas",
+   "omt": "Treat the iliopsoas and its fascia"
+  },
+  {
+   "name": "Dysmenorrhea",
+   "lecture": "CV123",
+   "presentation": "A 19-year-old has cramping pelvic and back pain starting a day before each period for two years, with nausea and fatigue. Abdominal and pelvic exams are normal.",
+   "exam": "TART change at T10-T11 and down through T12-L2; tender iliacus point",
+   "omt": "Three arms: rib raising and ganglia release; sacrum, SI and pubes for S2-S4; inlet, diaphragm and knee-chest for lymph. Add iliacus counterstrain"
+  },
+  {
+   "name": "Uterine fibroids",
+   "lecture": "CV123",
+   "presentation": "A 43-year-old has 8 months of heavy periods and pelvic heaviness. Hgb is 9.8 and the uterus is enlarged, firm and irregular.",
+   "exam": "Congested, poorly draining pelvis; the lecturer has never seen one of these patients with a pelvis that moves nicely",
+   "omt": "Restore motion at the SI joints, lumbosacral junction, pubic symphysis and pelvic floor to drain it"
+  },
+  {
+   "name": "Mittelschmerz",
+   "lecture": "CV123",
+   "presentation": "A 22-year-old has sudden pain around the umbilicus on cycle day 14, gone by the next day. The same thing happened the last two months. Afebrile, WBC 6,800.",
+   "exam": "Referred through afferents along the T10 dermatome; the organ often sits close to the appendix, so keep the differential open"
+  },
+  {
+   "name": "Mastitis",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123",
+    "CV122"
+   ],
+   "presentation": "Three weeks postpartum, a nursing mother has T 101.8 F, aches and a firm, red, tender wedge in one breast. Her shoulders are rounded forward and the upper ribs are stiff.",
+   "exam": "Somatic dysfunction at T4-T6, with restricted anterior and posterior ribs",
+   "omt": "Ribs and thoracics, thoracic inlet and outlet, scapular release, upper extremity distraction"
+  },
+  {
+   "name": "IVC compression in late pregnancy",
+   "lecture": "CV122",
+   "presentation": "At 34 weeks, a woman lying flat for an ultrasound becomes breathless and lightheaded. BP 84/50 and the fetal heart rate dips; both recover when she sits up.",
+   "exam": "Venous return falls because a thin-walled vessel collapses under the uterus",
+   "omt": "Left lateral recumbent position; if she must stay on her back, raise the head of the bed"
+  },
+  {
+   "name": "Hyperemesis gravidarum",
+   "lecture": "CV122",
+   "presentation": "At 9 weeks, a woman is admitted after two weeks of vomiting everything she eats, with an 8-lb weight loss, K+ 3.0 and ketones in the urine.",
+   "exam": "Parasympathetic side: OM suture, OA and C2; liver congestion",
+   "omt": "V-spread, condylar decompression, suboccipital release, cervical BLT; open the thoracic inlet; free ribs and spine near the liver"
+  },
+  {
+   "name": "Carpal tunnel syndrome of pregnancy",
+   "lecture": "CV122",
+   "presentation": "At 30 weeks with BP 142/92, a woman wakes nightly with tingling in the thumb, index and middle fingers that she shakes out. Both ankles are puffy.",
+   "exam": "Extra fluid and loose ligaments around the median nerve; T1-T4 facilitation and a tight thoracic inlet",
+   "omt": "Open the thoracic inlet; inhibition at T1-T4; ribs 1-8, diaphragm, cervicals, interosseous membrane, scapular release"
+  },
+  {
+   "name": "Gallstones in pregnancy",
+   "lecture": "CV122",
+   "presentation": "A 40-year-old at 26 weeks has right upper abdominal pain for 2 hours after fried food, third time this month. Afebrile, WBC normal.",
+   "exam": "Reflex change at T5-T9 on the right",
+   "omt": "Get the right ribs and thoracics moving; paraspinal inhibition helps the diaphragm move better"
+  },
+  {
+   "name": "Round ligament syndrome",
+   "lecture": "CV122",
+   "presentation": "A 25-year-old at 22 weeks of her first pregnancy has sharp groin pain when she rolls over in bed or stands quickly. No contractions, no bleeding; cervix closed.",
+   "exam": "Traction on the band from uterus to groin as the uterus stretches",
+   "omt": "Move the uterus around to loosen things up"
+  },
+  {
+   "name": "Postpartum depression with sacral sag",
+   "lecture": "CV122",
+   "presentation": "Five weeks after a vaginal delivery, a woman has daily low mood and no energy, and cannot sleep even when the baby does. TSH and Hgb are normal.",
+   "exam": "Anterior base with an extension strain, pulling along the dura from S2 to the frontal area",
+   "omt": "Evaluate and treat the sacrum, junctional strains, autonomics and cranium in the first days to weeks"
+  },
+  {
+   "name": "Segmental facilitation after C-section",
+   "lecture": "CV122",
+   "presentation": "Six weeks after a low transverse delivery, a 30-year-old has low back pain and constipation. The incision is healed, with boggy tender tissue across the lower thoracic and upper lumbar spine.",
+   "exam": "Dermatosomatic reflex: TART change at T12-L2",
+   "omt": "Normalize sympathetic tone gently, especially with paraspinal inhibition"
+  },
+  {
+   "name": "Stalled labor",
+   "lecture": "CV122",
+   "presentation": "A 27-year-old having her first baby has been 5 cm for 5 hours with regular contractions. The fetus is head-down with a reassuring tracing; her SI joints barely move.",
+   "exam": "The sacrum has to counternutate for descent; S2-S4 reaches the cervix",
+   "omt": "CV4, SI articulation, thoracolumbar and sacral work"
+  },
+  {
+   "name": "Diastasis recti",
+   "lecture": "CV122",
+   "presentation": "Eight weeks postpartum, a woman's midline bulges when she lifts her head off the table, and her back tires easily. The bulge is soft and reduces on relaxing.",
+   "exam": "Abdominal halves separated along the linea alba, leaving the organs less supported",
+   "omt": "A binder around the belly after delivery, the sooner the better"
+  },
+  {
+   "name": "Pancreatitis in a diabetic",
+   "lecture": "CV113",
+   "presentation": "A 60-year-old on insulin for 25 years is writhing with epigastric pain through to the back. Lipase is 4,200, yet the paraspinal tissue feels nearly normal.",
+   "exam": "Small-nerve disease blunts the reflex: a faint finding does not mean mild disease"
+  },
+  {
+   "name": "Non-healing cellulitis",
+   "lecture": "CV113",
+   "presentation": "A 63-year-old man with diabetes has had angry-colored, warm, swollen lower legs for months despite three courses of antibiotics. His breathing is shallow with little rib motion.",
+   "exam": "Poor drainage holds the edema in and limits how much drug reaches the tissue",
+   "omt": "Breathing first (diaphragms, rib cage), obstruction at groin and knee second, lymph pump last"
+  },
+  {
+   "name": "Postoperative ileus",
+   "lecture": "CV113",
+   "presentation": "Three days after a colon resection, a 66-year-old is distended and nauseated with no flatus and a silent abdomen. Films show gas in small and large bowel without a cutoff.",
+   "exam": "Sympathetic facilitation anywhere from T6 to L2 turns gut motility down",
+   "omt": "Find those segments and treat them gently at the joints, every day if needed"
+  },
+  {
+   "name": "Overwhelmed HPA axis",
+   "lecture": "CV113",
+   "presentation": "Four days after a gunshot through the chest, liver and bowel, a 24-year-old is febrile on two pressors and inflamed everywhere. Lungs, back and belly all show reflex change.",
+   "exam": "Massive cranial somatic dysfunction: local and cord responses have already been exceeded",
+   "omt": "Treat the cranium, aiming to move blood through the pituitary's portal circulation"
+  },
+  {
+   "name": "Baker's cyst",
+   "lecture": "CV135",
+   "presentation": "A 57-year-old with knee arthritis has a month of ache and fullness behind the knee that is worse standing. The calf is soft and equal in size, D-dimer negative.",
+   "omt": "Popliteal fossa release, supine, plus the gastrocnemius and hamstrings"
+  }
+ ]
+}
