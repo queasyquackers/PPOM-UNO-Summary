@@ -1,0 +1,82 @@
+{
+  "title": "Ribs, Reflexes &amp; Relaxin",
+  "description": "CPR Block 3 OMM matching game — autonomic levels and Chapman's points, techniques, mechanisms, the five models, pregnancy and labor, research, and clinical correlates.",
+  "issue": "Block VII · OMM",
+  "slogan": "OMM Lectures CV113&ndash;CV154",
+  "footer": "Built from CPR Block 3 OMM lectures (CV113, CV114, CV115, CV122, CV123, CV124, CV133, CV134, CV135, CV154; CV125 has no slides and is not included) &middot; verify against source material",
+  "store": "mgcpr3omm",
+  "data": "cpr3omm/matching_data.json",
+  "out": "cpr3_omm_matching_game.html",
+  "cats": {
+    "organs": {
+      "label": "Organ Map", "anchorLabel": "Organ",
+      "filter": {
+        "field": "region", "label": "Regions", "summary": "Filter by body region",
+        "order": ["Heart & chest", "Abdomen", "Urinary", "Reproductive"]
+      },
+      "attrs": [
+        {"field": "autonomic", "label": "Autonomic levels"},
+        {"field": "lymph", "label": "Lymph drainage"},
+        {"field": "anterior", "label": "Chapman: anterior"},
+        {"field": "posterior", "label": "Chapman: posterior"}
+      ]
+    },
+    "techniques": {
+      "label": "Techniques", "anchorLabel": "Technique",
+      "filter": {
+        "field": "family", "label": "Families", "summary": "Filter by technique family",
+        "order": ["Lymph pumps", "MFR, BLT & articulatory", "Rib FPR", "Counterstrain", "Autonomic & cranial", "OB/GYN & GU"]
+      },
+      "attrs": [
+        {"field": "move", "label": "How it's done"},
+        {"field": "use", "label": "What it's for"},
+        {"field": "caution", "label": "Cautions"}
+      ]
+    },
+    "concepts": {
+      "label": "Mechanisms", "anchorLabel": "Concept",
+      "filter": {
+        "field": "kind", "label": "Topics", "summary": "Filter by topic",
+        "order": ["Lymph & inflammation", "Reflexes & HPA axis", "Work of breathing", "Respiratory muscles", "Lungs & ARDS", "Cardiac", "Pelvis & GU"]
+      },
+      "attrs": [
+        {"field": "fact", "label": "Key fact"},
+        {"field": "why", "label": "Why it matters"}
+      ]
+    },
+    "models": {
+      "label": "Five Models", "anchorLabel": "Model",
+      "attrs": [
+        {"field": "pulm", "label": "Pulmonary patient"},
+        {"field": "cardiac", "label": "Cardiac patient"},
+        {"field": "gu", "label": "GU patient"}
+      ]
+    },
+    "pregnancy": {
+      "label": "Pregnancy & Labor", "anchorLabel": "Structure / event",
+      "filter": {
+        "field": "kind", "label": "Topics", "summary": "Filter by topic",
+        "order": ["Body changes", "Hormones & blood", "Labor & delivery", "Drugs & safety"]
+      },
+      "attrs": [
+        {"field": "fact", "label": "What happens"},
+        {"field": "clinical", "label": "Clinical link"}
+      ]
+    },
+    "research": {
+      "label": "Research", "anchorLabel": "Study",
+      "attrs": [
+        {"field": "result", "label": "Result"},
+        {"field": "design", "label": "Design"}
+      ]
+    },
+    "correlates": {
+      "label": "Clinical Correlates", "anchorLabel": "Diagnosis",
+      "attrs": [
+        {"field": "presentation", "label": "Presentation"},
+        {"field": "exam", "label": "Findings & mechanism"},
+        {"field": "omt", "label": "Osteopathic plan"}
+      ]
+    }
+  }
+}

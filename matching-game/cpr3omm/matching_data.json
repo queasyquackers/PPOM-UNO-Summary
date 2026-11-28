@@ -1,0 +1,2638 @@
+{
+ "organs": [
+  {
+   "name": "Heart (endo-, myo- & epicardium)",
+   "region": "Heart & chest",
+   "autonomic": "Sympathetic T1-T5 plus the stellate ganglia; parasympathetic vagus, right side to the SA node and left side to the AV node",
+   "lymph": "Right lymphatic duct, above the apex of the right lung, into the right subclavian vein",
+   "anterior": "Left 2nd intercostal space, near the sternum",
+   "posterior": "Between the T2 and T3 transverse processes",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "o1"
+  },
+  {
+   "name": "Pericardium",
+   "region": "Heart & chest",
+   "lymph": "Thoracic duct, above the apex of the left lung, into the left subclavian vein",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "o2"
+  },
+  {
+   "name": "Lungs",
+   "region": "Heart & chest",
+   "autonomic": "Sympathetic T1-T5 (dilates); parasympathetic vagus (constricts), whose afferents enter the cord at C2",
+   "lymph": "Hilar and tracheobronchial nodes, then the bronchomediastinal trunks",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV115"
+   ],
+   "id": "o3"
+  },
+  {
+   "name": "Breast",
+   "region": "Heart & chest",
+   "autonomic": "Sympathetic roughly T1-T8, especially T4-T6",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123",
+    "CV122"
+   ],
+   "id": "o4"
+  },
+  {
+   "name": "Upper extremity",
+   "region": "Heart & chest",
+   "autonomic": "Sympathetic T1-T4, extending down to T8",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "o5"
+  },
+  {
+   "name": "Liver, gallbladder & duodenum",
+   "region": "Abdomen",
+   "autonomic": "RIGHT-sided T5-T9: greater splanchnic nerve to the celiac ganglion",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV122"
+   ],
+   "id": "o6"
+  },
+  {
+   "name": "Spleen & stomach",
+   "region": "Abdomen",
+   "autonomic": "LEFT-sided T5-T9: greater splanchnic nerve to the celiac ganglion",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "o7"
+  },
+  {
+   "name": "Pancreas",
+   "region": "Abdomen",
+   "autonomic": "BOTH sides, T5-T9: greater splanchnic nerve to the celiac ganglion",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "o8"
+  },
+  {
+   "name": "Small bowel through transverse colon",
+   "region": "Abdomen",
+   "autonomic": "T10-T12: lesser splanchnic nerve to the superior mesenteric ganglion",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "avoid": {
+    "autonomic": [
+     "Kidney & proximal ureter",
+     "Ovary",
+     "Testis",
+     "Adrenal gland"
+    ]
+   },
+   "id": "o9"
+  },
+  {
+   "name": "Sigmoid colon to rectum",
+   "region": "Abdomen",
+   "autonomic": "T12-L2: least splanchnic nerve to the inferior mesenteric ganglion",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "avoid": {
+    "autonomic": [
+     "Bladder",
+     "Uterus",
+     "Cervix",
+     "Prostate",
+     "Distal ureter"
+    ]
+   },
+   "id": "o10"
+  },
+  {
+   "name": "Adrenal gland",
+   "region": "Abdomen",
+   "autonomic": "Sympathetic T10-T11; raised tone here releases catecholamines",
+   "anterior": "1 inch lateral and 2 inches superior to the umbilicus",
+   "posterior": "T11-T12 intertransverse space",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV122"
+   ],
+   "id": "o11"
+  },
+  {
+   "name": "Kidney & proximal ureter",
+   "region": "Urinary",
+   "autonomic": "Sympathetic T10-T11; parasympathetic vagus",
+   "lymph": "Lateral aortic nodes",
+   "anterior": "1 inch lateral and 1 inch superior to the umbilicus",
+   "posterior": "T12-L1 intertransverse space",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124",
+    "CV133",
+    "CV113"
+   ],
+   "id": "o12"
+  },
+  {
+   "name": "Distal ureter",
+   "region": "Urinary",
+   "autonomic": "Sympathetic T12-L1; parasympathetic pelvic splanchnics (S2-S4)",
+   "lymph": "Common, internal or external iliac nodes",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "o13"
+  },
+  {
+   "name": "Bladder",
+   "region": "Urinary",
+   "autonomic": "Sympathetic T12-L2; parasympathetic pelvic splanchnics (S2-S4)",
+   "lymph": "External iliac nodes",
+   "anterior": "Around the umbilicus",
+   "posterior": "Upper edge of the L2 transverse process",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "o14"
+  },
+  {
+   "name": "Urethra",
+   "region": "Urinary",
+   "lymph": "Internal iliac nodes",
+   "anterior": "Inner edge of the pubic ramus, near the upper edge of the symphysis",
+   "posterior": "Upper edge of the L2 transverse process",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "o15"
+  },
+  {
+   "name": "Prostate",
+   "region": "Reproductive",
+   "autonomic": "Sympathetic T12-L2; parasympathetic pelvic splanchnics (S2-S4)",
+   "lymph": "Mainly internal iliac and sacral nodes",
+   "anterior": "Lateral femur, from the greater trochanter to within 2 inches of the knee",
+   "posterior": "Between the PSIS and the L5 spinous process",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "avoid": {
+    "anterior": [
+     "Broad ligament"
+    ],
+    "posterior": [
+     "Broad ligament"
+    ]
+   },
+   "id": "o16"
+  },
+  {
+   "name": "Testis",
+   "region": "Reproductive",
+   "autonomic": "Sympathetic T10-T11; parasympathetic vagus",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124",
+    "CV113"
+   ],
+   "id": "o17"
+  },
+  {
+   "name": "Ovary",
+   "region": "Reproductive",
+   "autonomic": "Sympathetic T10-T11; parasympathetic vagus",
+   "lymph": "Peri-aortic nodes, in the midline",
+   "anterior": "Pubic tubercle",
+   "posterior": "T10 transverse process",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123",
+    "CV122",
+    "CV124"
+   ],
+   "id": "o18"
+  },
+  {
+   "name": "Uterus",
+   "region": "Reproductive",
+   "autonomic": "Sympathetic T12-L2; parasympathetic pelvic splanchnics (S2-S4)",
+   "lymph": "Three routes: aortic, internal iliac and external iliac nodes",
+   "anterior": "Inferior pubic ramus, in the groin",
+   "posterior": "Lateral sacral base",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123",
+    "CV122",
+    "CV124"
+   ],
+   "id": "o19"
+  },
+  {
+   "name": "Cervix",
+   "region": "Reproductive",
+   "autonomic": "Sympathetic T12-L2; parasympathetic pelvic splanchnics (S2-S4)",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122",
+    "CV123"
+   ],
+   "id": "o20"
+  },
+  {
+   "name": "Broad ligament",
+   "region": "Reproductive",
+   "anterior": "Posterolateral IT band",
+   "posterior": "PSIS",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123",
+    "CV122"
+   ],
+   "id": "o21"
+  }
+ ],
+ "techniques": [
+  {
+   "name": "Thoracic pump",
+   "family": "Lymph pumps",
+   "move": "Thenar eminences below the clavicles; press through a full exhalation, then vibrate at end exhalation at about 2 compressions per second for several minutes",
+   "use": "Infection, fever, lymphatic congestion, rales, chronic productive cough; preventive - may raise titers after vaccination",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t1"
+  },
+  {
+   "name": "Exaggerated respiration method",
+   "family": "Lymph pumps",
+   "move": "Press through exhalation, let go on every inhalation, and reapply with the next exhalation for 5-10 cycles",
+   "caution": "May hyperventilate the patient; lightheadedness and dizziness are fairly common",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t2"
+  },
+  {
+   "name": "Atelectasis modification",
+   "family": "Lymph pumps",
+   "move": "Press through exhalation, keep heavy pressure on through the next several inhalations, then suddenly let go on the last one",
+   "use": "Forces a very rapid deep breath that reinflates collapsed segments and clears mucus plugs",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t3"
+  },
+  {
+   "name": "Unilateral side modification",
+   "family": "Lymph pumps",
+   "move": "Stand beside the rib cage; cephalad hand tractions the arm abducted 90 degrees or more, caudad hand on the lower costal cartilages; vibrate or percuss at 2 per second",
+   "use": "Collapsed segments treated one hemithorax at a time, then repeated on the opposite one when possible",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t4"
+  },
+  {
+   "name": "Pedal pump",
+   "family": "Lymph pumps",
+   "move": "Rhythmic push whose motion travels from the feet up to the head and shoulders; probably the gentlest of its kind",
+   "caution": "Not in decompensated heart failure, where it overloads the heart; may hurt too much in acute prostatitis",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV133",
+    "CV124",
+    "CV134"
+   ],
+   "id": "t5"
+  },
+  {
+   "name": "Effleurage",
+   "family": "Lymph pumps",
+   "use": "Leg edema of heart failure, a little at a time, once the patient is managed, diuresing and improving",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "t6"
+  },
+  {
+   "name": "Thoracic inlet release",
+   "family": "MFR, BLT & articulatory",
+   "use": "Opens the central channel first, before any pump; mechanically includes rib 1 and T1, and reaches the stellate ganglion",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV133",
+    "CV115",
+    "CV124"
+   ],
+   "id": "t7"
+  },
+  {
+   "name": "Seated diaphragm redoming",
+   "family": "MFR, BLT & articulatory",
+   "use": "Flat, hypertonic main inspiratory muscle: increases its length and lowers its resting tone so it can return upward on exhalation",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115",
+    "CV114",
+    "CV133"
+   ],
+   "id": "t8"
+  },
+  {
+   "name": "Rib raising",
+   "family": "MFR, BLT & articulatory",
+   "move": "Direct, joint-focused, low-velocity high-amplitude springing through the barrier at the costotransverse region, supine or seated - not a thrust",
+   "use": "Low excursion, high work of breathing, impaired lymph drainage or facilitated thoracic segments; also lowers tone of the chain in front of the costal heads",
+   "caution": "Not over a fracture; avoid with vascular compromise (chest tube), bony metastasis, cellulitis or abscess, or a bleeding disorder",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115",
+    "CV154",
+    "CV133",
+    "CV123"
+   ],
+   "id": "t9"
+  },
+  {
+   "name": "Indirect sternal release",
+   "family": "MFR, BLT & articulatory",
+   "use": "Fascial restriction at the ribs' front attachment that lowers cage compliance, excursion, oxygenation and lymph flow",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115"
+   ],
+   "id": "t10"
+  },
+  {
+   "name": "Lateral recumbent scapular release",
+   "family": "MFR, BLT & articulatory",
+   "use": "Restriction over the posterior rib cage that limits upper rib excursion; also decongests breasts and, in pregnancy, the wrist and hand",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115",
+    "CV122",
+    "CV123"
+   ],
+   "id": "t11"
+  },
+  {
+   "name": "BLT of ribs 7-10",
+   "family": "MFR, BLT & articulatory",
+   "move": "Disengage, exaggerate (usually indirect), hold the point of balance, return to neutral and reassess; bucket-handle emphasis",
+   "use": "Gentle inpatient option for costovertebral strain: settles abnormal reciprocal tension instead of forcing the barrier",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115"
+   ],
+   "id": "t12"
+  },
+  {
+   "name": "Popliteal fossa release",
+   "family": "MFR, BLT & articulatory",
+   "move": "Supine, legs extended; sit at the knee facing the head of the table and lift anteriorly with the fingertips into the fascial barriers until they relax; deep breaths help",
+   "use": "Lymph and venous drainage of the leg; fullness behind the knee, Baker's cyst pain, gastrocnemius or hamstring problems",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t13"
+  },
+  {
+   "name": "Myofascial release, in general",
+   "family": "MFR, BLT & articulatory",
+   "move": "Find the tissue's preferred and restricted directions, then treat either directly or indirectly",
+   "caution": "Absolute: no somatic dysfunction. Relative: fracture, open wound, abscess, DVT or anticoagulation, cancer, recent surgery at the site, aneurysm",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115"
+   ],
+   "id": "t14"
+  },
+  {
+   "name": "General chest mobilization",
+   "family": "MFR, BLT & articulatory",
+   "use": "The whole cage is stiff - advanced COPD or days on a ventilator. Gross techniques, not one precise segment",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV134"
+   ],
+   "id": "t15"
+  },
+  {
+   "name": "First rib FPR",
+   "family": "Rib FPR",
+   "move": "Supine; bring the arm to 90 degrees of flexion, compress through the elbow toward the monitoring fingers, add internal rotation, hold 3 s, then adduct and circumduct the arm down",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t16"
+  },
+  {
+   "name": "Anterior (costochondral) rib FPR",
+   "family": "Rib FPR",
+   "move": "Seated upright until the kyphosis flattens; from behind, compress straight toward the floor, bend the body forward to the finger, side-bend toward. Hold 3 s",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t17"
+  },
+  {
+   "name": "Posterior rib FPR, prone",
+   "family": "Rib FPR",
+   "move": "Stand opposite the dysfunction, finger on the costotransverse articulation; push the far shoulder toward the feet, then rotate until tissue softens. Hold 3-5 s",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t18"
+  },
+  {
+   "name": "Posterior rib FPR, seated",
+   "family": "Rib FPR",
+   "move": "Chest pushed forward; stand behind at 90 degrees, near arm compresses down and side-bends toward while the elbow draws the shoulder posteriorly. Hold 3-5 s",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t19"
+  },
+  {
+   "name": "Lateral rib FPR",
+   "family": "Rib FPR",
+   "move": "Your axilla over the shoulder near the cervicothoracic junction, arm at 45 degrees; compress parallel to the spine, rotate toward the finger (away if tension rises). Hold 3 s",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t20"
+  },
+  {
+   "name": "PT1-4 spinous / inferolateral point",
+   "family": "Counterstrain",
+   "move": "E Sa Ra: supine with the neck and upper back off the table edge, head supported so the OA and neck do not hyperextend",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t21"
+  },
+  {
+   "name": "PT5-9 spinous / inferolateral point",
+   "family": "Counterstrain",
+   "move": "E Sa Ra: prone, head turned AWAY from the tenderness, same-side arm flexed beside the head, opposite shoulder drawn posterior and caudad",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t22"
+  },
+  {
+   "name": "PT4-9 transverse process (lateral) point",
+   "family": "Counterstrain",
+   "move": "E Sa RT: prone, head turned TOWARD the tenderness; a forearm under that axilla lifts the shoulder, or it is pulled posterior and cephalad",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t23"
+  },
+  {
+   "name": "PT10-12 spinous / inferolateral point",
+   "family": "Counterstrain",
+   "move": "Prone, extension, Sa: lift the SAME-side ASIS, so the pelvis rotates toward and the torso rotates away",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t24"
+  },
+  {
+   "name": "PT10-12 transverse process point",
+   "family": "Counterstrain",
+   "move": "Prone, extension, Sa: lift the OPPOSITE-side ASIS, so the pelvis rotates away and the torso rotates toward",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t25"
+  },
+  {
+   "name": "Iliacus counterstrain",
+   "family": "Counterstrain",
+   "move": "Both hips markedly flexed with the legs on the physician's thigh, plus marked external rotation - frog-leg",
+   "use": "The tender point of menstrual cramps; the position also decongests the pelvis",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "t26"
+  },
+  {
+   "name": "Counterstrain, in general",
+   "family": "Counterstrain",
+   "move": "Fine-tune through small arcs until tenderness is gone or down by at least 70%",
+   "caution": "Absolute: traumatized tissue, instability, basilar insufficiency, fused segment. Relative: cannot relax, cannot report pain, cannot follow instructions",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "t27"
+  },
+  {
+   "name": "Paraspinal inhibition",
+   "family": "Autonomic & cranial",
+   "use": "Quiets facilitated segments: left upper thoracics in an MI (the one non-indirect choice there), thoracolumbar after a C-section",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV122",
+    "CV124"
+   ],
+   "avoid": {
+    "use": [
+     "Lumbar pressure in labor"
+    ]
+   },
+   "id": "t28"
+  },
+  {
+   "name": "CV4",
+   "family": "Autonomic & cranial",
+   "move": "Springs the occiput, moving CSF and activating the hormones of pregnancy",
+   "use": "When unsure what to do in pregnancy; may help stalled labor. In hypertension and MI: body-fluid balance and lower stress",
+   "caution": "Not yet during an active MI with a lot of pain; fine once things calm down",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122",
+    "CV133"
+   ],
+   "id": "t29"
+  },
+  {
+   "name": "OM suture release / V-spread",
+   "family": "Autonomic & cranial",
+   "use": "Frees the jugular foramen to optimize the vagus - hyperemesis, hypertension, airway secretions",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122",
+    "CV133",
+    "CV124",
+    "CV115"
+   ],
+   "id": "t30"
+  },
+  {
+   "name": "Sacral rocking",
+   "family": "Autonomic & cranial",
+   "use": "Normalizes the pelvic splanchnic nerves, as in prostatitis",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124",
+    "CV123"
+   ],
+   "avoid": {
+    "use": [
+     "SI joint articulation"
+    ]
+   },
+   "id": "t31"
+  },
+  {
+   "name": "Inferior mesenteric ganglion release",
+   "family": "Autonomic & cranial",
+   "use": "Sympathetic arm of the dysmenorrhea plan, alongside rib raising",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "t32"
+  },
+  {
+   "name": "Chapman's point treatment",
+   "family": "Autonomic & cranial",
+   "move": "Gentle rotary motion with one finger for about 10-15 seconds; innominate first, then anterior, then posterior",
+   "caution": "Do not use excessive pressure: gentle works faster and hurts less",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "t33"
+  },
+  {
+   "name": "Vagal maneuvers",
+   "family": "Autonomic & cranial",
+   "move": "Ocular pressure, carotid massage or Valsalva",
+   "use": "Change parasympathetic tone in an arrhythmia, alongside treating the occiput, OA, AA and C2",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "t34"
+  },
+  {
+   "name": "Right pectoralis major trigger point",
+   "family": "Autonomic & cranial",
+   "move": "Press below the 5th rib margin, halfway between the sternal margin and the nipple line",
+   "use": "SVT when the other maneuvers are not helping",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "t35"
+  },
+  {
+   "name": "Pectoral traction",
+   "family": "Autonomic & cranial",
+   "use": "Increases lymphatic return in the MI plan, along with the inlet and doming",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "t36"
+  },
+  {
+   "name": "Lumbar pressure in labor",
+   "family": "OB/GYN & GU",
+   "move": "A fist at the thoracolumbar junction or sacrum, wherever it hurts, held during contractions; family, doula or nurse can learn it",
+   "use": "Counterpressure to pain building inside; fewer requests for pain medication",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "t37"
+  },
+  {
+   "name": "Lowering the legs from stirrups",
+   "family": "OB/GYN & GU",
+   "move": "Flex hips and knees over the abdomen, adduct the thighs, internally rotate, then extend slowly onto the bed",
+   "use": "Immediately after delivery in lithotomy: helps the SI joints and spine return to normal",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "t38"
+  },
+  {
+   "name": "Left lateral recumbent position",
+   "family": "OB/GYN & GU",
+   "use": "Takes the gravid uterus off the IVC: eases supine breathlessness and fetal decelerations",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "t39"
+  },
+  {
+   "name": "Knee-chest position",
+   "family": "OB/GYN & GU",
+   "use": "Lifts the uterus a little out of the pelvis, decongesting it",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "t40"
+  },
+  {
+   "name": "SI joint articulation",
+   "family": "OB/GYN & GU",
+   "use": "Reaches S2-S4 to the cervix; may help regulate dilation in labor",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "t41"
+  },
+  {
+   "name": "Upper extremity distraction",
+   "family": "OB/GYN & GU",
+   "use": "As in Spencer's technique: decongests the breast and axilla",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "t42"
+  },
+  {
+   "name": "Zink breast self-treatment",
+   "family": "OB/GYN & GU",
+   "move": "Patient moves the tissue clockwise and counterclockwise to release connective tissue restriction",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "t43"
+  },
+  {
+   "name": "Treating the iliopsoas",
+   "family": "OB/GYN & GU",
+   "use": "Kidney stones: the ureter's fascia runs along this muscle",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "t44"
+  },
+  {
+   "name": "Treating quadratus lumborum & rib 12",
+   "family": "OB/GYN & GU",
+   "use": "Directly affects the fascia around the kidney, as in pyelonephritis",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "avoid": {
+    "use": [
+     "Treating the iliopsoas"
+    ]
+   },
+   "id": "t45"
+  },
+  {
+   "name": "OMT in obstetrics, in general",
+   "family": "OB/GYN & GU",
+   "caution": "Not with undiagnosed bleeding, threatened abortion, ectopic, previa, abruption, ruptured membranes, cord prolapse or eclampsia; preterm labor is relative",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "t46"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "Edema of inflammation",
+   "kind": "Lymph & inflammation",
+   "fact": "Mediators raise capillary permeability, protein leaks out, and water follows by osmosis - not a hydrostatic push",
+   "why": "Capillaries cannot take the protein back, so all of it has to leave by the lymph",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "k1"
+  },
+  {
+   "name": "Terminal lymph drainage",
+   "kind": "Lymph & inflammation",
+   "fact": "Thoracic duct into the subclavian vein; breathing produces about 35-60% of the flow",
+   "why": "Treated FIRST: diaphragms, rib cage and spine, because shallow breathing stops it",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "k2"
+  },
+  {
+   "name": "Vascular lymph flow (lymphangion)",
+   "kind": "Lymph & inflammation",
+   "fact": "Smooth muscle and valves that pump by themselves, big toe to heart while standing",
+   "why": "Treated SECOND: find tissue strain behind the knee, under the inguinal ligament, at the crus",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "k3"
+  },
+  {
+   "name": "Lymph formation",
+   "kind": "Lymph & inflammation",
+   "fact": "Fluid must climb a small uphill gradient out of the interstitium, so external forces are necessary",
+   "why": "Treated LAST: a tiny pump that jostles local fluid - never push water to a clogged drain",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV154"
+   ],
+   "id": "k4"
+  },
+  {
+   "name": "Anchoring filaments",
+   "kind": "Lymph & inflammation",
+   "fact": "Tether the initial vessel to its tissue, so expansion pulls it open and draws fluid in",
+   "why": "The INHALATION half of the lung's own lymph pump",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV134"
+   ],
+   "id": "k5"
+  },
+  {
+   "name": "Overlapping endothelial cells",
+   "kind": "Lymph & inflammation",
+   "fact": "No junctions between them: on recoil they collapse together as a valve and force fluid onward",
+   "why": "The EXHALATION half of the lung's own lymph pump",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV134"
+   ],
+   "id": "k6"
+  },
+  {
+   "name": "Saturated interstitium",
+   "kind": "Lymph & inflammation",
+   "fact": "Once the tissue is full, new fluid can enter only as fast as lymph drains",
+   "why": "A rheumatic joint may stay swollen because the medicine cannot get in",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "k7"
+  },
+  {
+   "name": "Too much NSAID for a sprain",
+   "kind": "Lymph & inflammation",
+   "fact": "Blocks the proliferative phase, when mediators activate fibroblasts to rebuild",
+   "why": "Feels better but never heals: the goal is to make inflammation progress, not stop it",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV134"
+   ],
+   "id": "k8"
+  },
+  {
+   "name": "Absent tissue or fluid movement",
+   "kind": "Lymph & inflammation",
+   "fact": "The palpable sign of lymph stasis; it can be present in a dehydrated patient with no edema",
+   "why": "One of the two indications for lymphatic treatment, alongside active inflammation",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "k9"
+  },
+  {
+   "name": "Viscerosomatic reflex",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Organ -> visceral afferent -> cord -> sympathicosomatic efferent -> muscle tightens",
+   "why": "Few false positives: finding one should push toward a more aggressive workup",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV113",
+    "CV154"
+   ],
+   "id": "k10"
+  },
+  {
+   "name": "Somatovisceral reflex",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Muscle -> somatic afferent -> cord -> sympathicovisceral efferent -> organ",
+   "why": "Long-standing left upper back dysfunction could, in theory, affect the heart",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV113"
+   ],
+   "id": "k11"
+  },
+  {
+   "name": "Viscero-visceral reflex",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Nociceptive input returns as sympathetic efferents to the SAME organ, constricting its arteries and lymph vessels",
+   "why": "In ARDS: fewer antibiotics and white cells arrive, waste lingers, mucus thickens",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV123"
+   ],
+   "id": "k12"
+  },
+  {
+   "name": "Dermatosomatic reflex",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Surgical incision -> facilitation of the segments that supply that strip of skin -> more pain",
+   "why": "After a C-section, look for TART change at T12 to L1",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "k13"
+  },
+  {
+   "name": "Chemical sensitization of nociceptors",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Inflammatory mediators lower the threshold of mechanical pain endings, and some endings respond to nothing else",
+   "why": "Why inflammation turns an ordinary reflex into an exaggerated, facilitated one",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "k14"
+  },
+  {
+   "name": "Convergence",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Visceral and somatic afferents meet on the same interneurons; two inputs give more than their sum",
+   "why": "Explains referred pain, and why a tissue strain feeds the loop like a speaker screeching at its mic",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV123"
+   ],
+   "id": "k15"
+  },
+  {
+   "name": "Cross-sensitization",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Dorsal root reflexes let dysfunction of the uterus or bladder influence the organs around it",
+   "why": "Makes visceral pain hard to localize",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "k16"
+  },
+  {
+   "name": "Segmental facilitation",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Lowered interneuron threshold, with exaggerated autonomic, alpha-motor and ascending output",
+   "why": "Treat it first, at the joints, often; nothing painful and nothing rapid",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113",
+    "CV124"
+   ],
+   "id": "k17"
+  },
+  {
+   "name": "Acute viscerosomatic tissue",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Warm, moist, boggy and edematous; positive skin drag and red reflex",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k18"
+  },
+  {
+   "name": "Chronic viscerosomatic tissue",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Firm, dry and spongy; the joint is really stuck with a rubbery end point",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k19"
+  },
+  {
+   "name": "Central (HPA) response",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Spinohypothalamic input plus cytokines crossing the blood-brain barrier",
+   "why": "When overwhelmed it shows as cranial somatic dysfunction: the last level, a much more serious sign",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "k20"
+  },
+  {
+   "name": "Cranial motion & the pituitary",
+   "kind": "Reflexes & HPA axis",
+   "fact": "Changes the gland's shape and moves blood through its portal circulation",
+   "why": "The rationale for treating the head of a critically ill patient",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "k21"
+  },
+  {
+   "name": "Airway resistance",
+   "kind": "Work of breathing",
+   "fact": "The component of work that rises in OBSTRUCTIVE disease",
+   "why": "Asthma, emphysema: bronchodilators and expectorants reach it",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k22"
+  },
+  {
+   "name": "Parenchymal resistance",
+   "kind": "Work of breathing",
+   "fact": "The component of work that rises in RESTRICTIVE disease",
+   "why": "Asbestosis is the lecture's example",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k23"
+  },
+  {
+   "name": "Tissue resistance",
+   "kind": "Work of breathing",
+   "fact": "The component of work that rises in BOTH obstructive and restrictive disease",
+   "why": "Stiff chest wall, spine and diaphragm - the most underappreciated of the three",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k24"
+  },
+  {
+   "name": "Lung compliance in COPD",
+   "kind": "Work of breathing",
+   "fact": "Goes UP: elastic recoil is lost, like a balloon blown up too many times",
+   "why": "Air gets in but not out",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k25"
+  },
+  {
+   "name": "Thoracic cage compliance in COPD",
+   "kind": "Work of breathing",
+   "fact": "Goes DOWN: the spine and ribs become unbelievably stiff",
+   "why": "No drug reaches it - only OMT does",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV134"
+   ],
+   "id": "k26"
+  },
+  {
+   "name": "Energy cost of breathing",
+   "kind": "Work of breathing",
+   "fact": "About 2% of the body's metabolism normally, up to one third in severe lung disease",
+   "why": "Patients can suddenly do much more after OMT even though the PFTs barely change",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k27"
+  },
+  {
+   "name": "Rotated thoracic vertebra",
+   "kind": "Work of breathing",
+   "fact": "Changes the rib's angle: a lower rib tries to move pump handle, an upper one bucket handle",
+   "why": "One little spot with the entire chest moving around it; treat that segment",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k28"
+  },
+  {
+   "name": "Rotated lumbar vertebra",
+   "kind": "Work of breathing",
+   "fact": "Alters the orientation of the crura, and so the diaphragm's function",
+   "why": "The reason a lung exam cannot stop at the ribs",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV115"
+   ],
+   "id": "k29"
+  },
+  {
+   "name": "Compliance vs excursion",
+   "kind": "Work of breathing",
+   "fact": "One is how stiff it is, the other is how much it moves",
+   "why": "COPD is mainly a problem of the first, pneumonia of the second",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "k30"
+  },
+  {
+   "name": "Intercostal retractions",
+   "kind": "Respiratory muscles",
+   "fact": "Tired muscle between the ribs is too weak to hold its space against negative pressure",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k31"
+  },
+  {
+   "name": "Paradoxical belly motion",
+   "kind": "Respiratory muscles",
+   "fact": "The diaphragm itself is fatiguing",
+   "why": "Ominous: when this one tires, nothing works",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k32"
+  },
+  {
+   "name": "Paradoxical rib motion",
+   "kind": "Respiratory muscles",
+   "fact": "A very flat diaphragm pulls the cage INWARD on inspiration",
+   "why": "The transverse diameter shrinks exactly when it should widen",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k33"
+  },
+  {
+   "name": "Starling's law for skeletal muscle",
+   "kind": "Respiratory muscles",
+   "fact": "The longer the resting length, the stronger the contraction",
+   "why": "Why flattened diaphragms and short scalenes are weak, and why stretching belongs in training",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k34"
+  },
+  {
+   "name": "Raised resting tone",
+   "kind": "Respiratory muscles",
+   "fact": "Contractility and blood supply both fall, and the muscle turns anaerobic",
+   "why": "Doming aims to undo it: longer muscle, better blood, aerobic work",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114"
+   ],
+   "id": "k35"
+  },
+  {
+   "name": "Diaphragm on a ventilator",
+   "kind": "Respiratory muscles",
+   "fact": "Atrophy by 18 hours, with size down 30-57%",
+   "why": "A muscle that never rests wastes far faster than an arm in a cast",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV114"
+   ],
+   "id": "k36"
+  },
+  {
+   "name": "Chronic respiratory muscle fatigue",
+   "kind": "Respiratory muscles",
+   "fact": "Lactic acid found in what moves the chest of COPD patients",
+   "why": "Does not itself cause failure, but lowers the size of insult that would",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV134"
+   ],
+   "id": "k37"
+  },
+  {
+   "name": "PEEP",
+   "kind": "Respiratory muscles",
+   "fact": "Airway pressure never returns to zero at the end of a breath, only to 5, 10 or 15",
+   "why": "The higher the number, the more the patient swells",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "k38"
+  },
+  {
+   "name": "Terminal bronchioles & alveoli",
+   "kind": "Lungs & ARDS",
+   "fact": "Cleared entirely by lymph: the mucociliary mechanism stops short of them",
+   "why": "In pneumonia, lost excursion means lost clearance, with no backup",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "k39"
+  },
+  {
+   "name": "Alveolar lymphatics",
+   "kind": "Lungs & ARDS",
+   "fact": "The 'absorbing compartment' that keeps the interstitium dry and the air-blood barrier thin",
+   "why": "Why draining lymph matters to gas exchange itself, when O2 sats fall",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "k40"
+  },
+  {
+   "name": "Small-airway nociceptors",
+   "kind": "Lungs & ARDS",
+   "fact": "Travel with the vagus to C2 and the cranio-cervical junction",
+   "why": "Where to look in asthma - not T1-T5",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "k41"
+  },
+  {
+   "name": "Large-airway nociceptors",
+   "kind": "Lungs & ARDS",
+   "fact": "Travel with the sympathetics to T1-T5",
+   "why": "Where to look in bronchitis",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "k42"
+  },
+  {
+   "name": "ARDS: early mechanics",
+   "kind": "Lungs & ARDS",
+   "fact": "Pain splints the paraspinals and forceful cough strains the ribs, so the cage stiffens",
+   "why": "Rib head dysfunction also irritates the sympathetic chain ganglia",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154"
+   ],
+   "id": "k43"
+  },
+  {
+   "name": "ARDS: late mechanics",
+   "kind": "Lungs & ARDS",
+   "fact": "Diaphragm fatigues and flattens: rapid, shallow, inefficient breaths at the end of its range",
+   "why": "Weaker pressure gradients move less lymph, edema worsens, and ventilation fails",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154"
+   ],
+   "id": "k44"
+  },
+  {
+   "name": "Lung edema's two strikes",
+   "kind": "Lungs & ARDS",
+   "fact": "Weighs the parenchyma down, and is a physical barrier to oxygen diffusion",
+   "why": "Protein in it also dilutes and inactivates surfactant, collapsing alveoli",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154"
+   ],
+   "id": "k45"
+  },
+  {
+   "name": "Cytokine storm",
+   "kind": "Lungs & ARDS",
+   "fact": "Mediators spill over into the circulation and cause multi-organ failure",
+   "why": "If drained into lymph instead, they can be deactivated",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "k46"
+  },
+  {
+   "name": "Asthma's vicious loop",
+   "kind": "Lungs & ARDS",
+   "fact": "Stimulated nociceptors release pro-inflammatory peptides, and inflammation lowers their threshold",
+   "why": "Why one patient can be both reactive and inflamed, each feeding the other",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "k47"
+  },
+  {
+   "name": "Upper cervical spine (C0-C2)",
+   "kind": "Lungs & ARDS",
+   "fact": "The vagal, parasympathetic side of the coin in a pulmonary treatment",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV134",
+    "CV133"
+   ],
+   "id": "k48"
+  },
+  {
+   "name": "Mid cervical spine (C3-C5)",
+   "kind": "Lungs & ARDS",
+   "fact": "Phrenic nerve to the diaphragm",
+   "why": "Figures more after upper GI surgery than in ordinary pneumonia",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV115"
+   ],
+   "id": "k49"
+  },
+  {
+   "name": "Lower cervical spine (C6-C7)",
+   "kind": "Lungs & ARDS",
+   "fact": "Adjacent to the upper thoracics at the cervicothoracic junction",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154"
+   ],
+   "id": "k50"
+  },
+  {
+   "name": "High RIGHT sympathetic tone",
+   "kind": "Cardiac",
+   "fact": "Deep cardiac plexus to the SA node, driven too hard",
+   "why": "Predisposes to supraventricular tachyarrhythmias",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k51"
+  },
+  {
+   "name": "High LEFT sympathetic tone",
+   "kind": "Cardiac",
+   "fact": "Deep cardiac plexus to the AV node, driven too hard",
+   "why": "Predisposes to ectopic beats and ventricular fibrillation",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k52"
+  },
+  {
+   "name": "High RIGHT vagal tone",
+   "kind": "Cardiac",
+   "fact": "Parasympathetic slowing of the SA node",
+   "why": "Predisposes to bradyarrhythmias",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k53"
+  },
+  {
+   "name": "High LEFT vagal tone",
+   "kind": "Cardiac",
+   "fact": "Parasympathetic slowing of the AV node",
+   "why": "Predisposes to AV block",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k54"
+  },
+  {
+   "name": "Low sympathetic tone to the heart",
+   "kind": "Cardiac",
+   "why": "Leads to decreased venous return",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k55"
+  },
+  {
+   "name": "Stellate ganglion imbalance",
+   "kind": "Cardiac",
+   "fact": "Unequal right and left impulses from in front of the T1 transverse process and 1st rib head",
+   "why": "Postulated for ventricular arrhythmias in some long QT syndromes",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k56"
+  },
+  {
+   "name": "Prolonged sympathetic tone to the coronaries",
+   "kind": "Cardiac",
+   "fact": "Raises oxygen demand while cutting supply",
+   "why": "Vasospasm, and less ability to form collateral circulation",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV113"
+   ],
+   "id": "k57"
+  },
+  {
+   "name": "T10-T11 tone to the adrenal",
+   "kind": "Cardiac",
+   "fact": "Catecholamine release -> higher cardiac output and peripheral resistance",
+   "why": "Blood pressure rises through the pump and the vessels",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k58"
+  },
+  {
+   "name": "T10-T11 tone to the kidney",
+   "kind": "Cardiac",
+   "fact": "Lower glomerular filtration -> more ADH -> more aldosterone",
+   "why": "Blood pressure rises through retained fluid and electrolytes",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k59"
+  },
+  {
+   "name": "Fibrous pericardium",
+   "kind": "Cardiac",
+   "fact": "Becomes mediastinal fascia, attaches to the sternum and clavicles, and climbs the neck to the cranial base",
+   "why": "Why the neck and thorax fascia are treated for mediastinal motion and lymph flow",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k60"
+  },
+  {
+   "name": "Thoracic duct at T5-T6",
+   "kind": "Cardiac",
+   "fact": "Where it crosses from the right to the left",
+   "why": "Restriction here can decrease lymph drainage from below the diaphragm",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k61"
+  },
+  {
+   "name": "Sympathetics to the thoracic duct",
+   "kind": "Cardiac",
+   "fact": "Increase its pumping, theorized to modify immune response rather than flow",
+   "why": "So calming the region down will not harm lymph flow",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k62"
+  },
+  {
+   "name": "Blocked cardiac lymph",
+   "kind": "Cardiac",
+   "fact": "Raises central venous pressure and congestion, starving the myocardium of oxygen and nutrients",
+   "why": "Larger MI, fewer collaterals, more subacute bacterial endocarditis",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "k63"
+  },
+  {
+   "name": "Pelvic diaphragm",
+   "kind": "Pelvis & GU",
+   "fact": "Net of muscles between the sacrum, coccyx, ischial tuberosities and pubic bone",
+   "why": "Has to move with the thoracic one to pump lymph out of the abdomen",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124",
+    "CV123"
+   ],
+   "id": "k64"
+  },
+  {
+   "name": "Renal fascia",
+   "kind": "Pelvis & GU",
+   "fact": "Inserts on the respiratory diaphragm and lets the organ glide about 3 cm with breathing",
+   "why": "Psoas, quadratus lumborum and rib 12 border it and can be treated to reach it",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "k65"
+  },
+  {
+   "name": "Peri-ureteric fascia",
+   "kind": "Pelvis & GU",
+   "fact": "Continues from around the kidney along the iliopsoas, in front of the common iliac bifurcation",
+   "why": "Stones lodge at the junctions at either end of the tube it wraps",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "k66"
+  },
+  {
+   "name": "High sympathetic tone to the prostate",
+   "kind": "Pelvis & GU",
+   "fact": "Too much of the drive that normally gives orgasm and ejaculation",
+   "why": "Premature or retrograde ejaculation",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "k67"
+  },
+  {
+   "name": "Low parasympathetic tone to the prostate",
+   "kind": "Pelvis & GU",
+   "fact": "Too little of the drive that normally gives erection",
+   "why": "Impotence",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "k68"
+  },
+  {
+   "name": "Want of supply, burden of dead deposits",
+   "kind": "Pelvis & GU",
+   "fact": "Still's two ways an organ fails: too little coming in, or too much left behind",
+   "why": "Wounds, crowding, posture, scars and scoliosis set the pelvis up for one or the other",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "k69"
+  },
+  {
+   "name": "Thoracolumbar junction",
+   "kind": "Pelvis & GU",
+   "fact": "Anchors the crus (L1-L3, sometimes L4) and houses sympathetics to the uterus, ovaries, bladder, ureters and left colon",
+   "why": "One organ's facilitation here spreads to the others; it flares after a C-section",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123",
+    "CV122"
+   ],
+   "id": "k70"
+  },
+  {
+   "name": "Sacral sag, fascial drag",
+   "kind": "Pelvis & GU",
+   "fact": "Dura attaches at S2, C2-C3 and the foramen magnum, so strain below pulls up to the frontal area",
+   "why": "A structural contributor to think about in postpartum depression",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "k71"
+  }
+ ],
+ "models": [
+  {
+   "name": "Biomechanical",
+   "pulm": "Rib excursion, thoracic motion, posture, fascial restriction, accessory muscles",
+   "cardiac": "T1-T5 palpation findings, Chapman's points, pericardial fascia, pectoral trigger points",
+   "gu": "Psoas, quadratus lumborum and rib 12 to the kidney; iliopsoas to the ureter",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115",
+    "CV133",
+    "CV124",
+    "CV154"
+   ],
+   "id": "m1"
+  },
+  {
+   "name": "Respiratory-circulatory",
+   "pulm": "How effectively gases and body fluids move, particularly lymph; edema",
+   "cardiac": "Thoracic inlet first; myocardium drains right, pericardium drains left",
+   "gu": "Iliac nodes -> cisterna chyli -> subclavian vein; inlet and diaphragms opened to clear toxins and waste",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115",
+    "CV133",
+    "CV124",
+    "CV154"
+   ],
+   "id": "m2"
+  },
+  {
+   "name": "Neurological",
+   "pulm": "Autonomic regulation: sympathetic chain at the rib heads, vagus, control of breathing",
+   "cardiac": "Stellate ganglia against the vagus at the OM suture, OA, AA and C2",
+   "gu": "Facilitated segments T10-L2, vagus and S2-S4; this lecture files Chapman's points here",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115",
+    "CV133",
+    "CV124",
+    "CV154"
+   ],
+   "id": "m3"
+  },
+  {
+   "name": "Metabolic-energy",
+   "pulm": "Working harder to breathe costs the body far more; inflammation alters demand",
+   "cardiac": "Lower peripheral resistance -> less cardiac workload -> less total consumption",
+   "gu": "Less inflammation, better adaptive response and repair; servings of fruit and vegetables, water",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115",
+    "CV133",
+    "CV124"
+   ],
+   "id": "m4"
+  },
+  {
+   "name": "Behavioral",
+   "pulm": "Vaping, allergens, job exposures, exercise, sleep, stress, taking medicines",
+   "cardiac": "Less anxiety; back to work, family and hobbies; diet, exercise and sleep",
+   "gu": "Counseling on drug use and STDs; money, relationships, fertility and trauma concerns",
+   "lecture": "CV115",
+   "lectures": [
+    "CV115",
+    "CV133",
+    "CV124"
+   ],
+   "id": "m5"
+  }
+ ],
+ "pregnancy": [
+  {
+   "name": "Shifted center of gravity",
+   "kind": "Body changes",
+   "fact": "Lumbar and cervical lordosis increase, the pelvis tips anteriorly, and the thoracic curve rounds OR flattens",
+   "clinical": "Junctional strain at OA, CT, TL, LS and the SI joints",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g1"
+  },
+  {
+   "name": "Bladder",
+   "kind": "Body changes",
+   "fact": "Pressed on by the fetal head; its emptying and lymph drainage are impaired",
+   "clinical": "Frequency, urgency, stress incontinence, more UTIs",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g2"
+  },
+  {
+   "name": "Intestines",
+   "kind": "Body changes",
+   "fact": "Squished upward, with slower motility",
+   "clinical": "Constipation, then hemorrhoids from straining",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g3"
+  },
+  {
+   "name": "Stomach",
+   "kind": "Body changes",
+   "fact": "Pushed upward while esophageal sphincter tone drops",
+   "clinical": "Heartburn, reflux, nausea",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g4"
+  },
+  {
+   "name": "Diaphragm",
+   "kind": "Body changes",
+   "fact": "Displaced upward about 4 cm, with a tight crus that slows lymph",
+   "clinical": "Shortness of breath, faster breathing, edema and congested organs",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g5"
+  },
+  {
+   "name": "Heart",
+   "kind": "Body changes",
+   "fact": "Its floor is raised, plasma volume is up and vascular resistance is down",
+   "clinical": "Palpitations",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g6"
+  },
+  {
+   "name": "Gallbladder",
+   "kind": "Body changes",
+   "fact": "Squeezed, with more cholesterol stones forming",
+   "clinical": "Look at T5-T9 on the right; free the ribs and thoracics",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g7"
+  },
+  {
+   "name": "Inferior vena cava",
+   "kind": "Body changes",
+   "fact": "Collapses easily under the uterus because it lacks an artery's muscular wall",
+   "clinical": "Breathless lying flat, fetal decelerations; turn her onto the left side",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g8"
+  },
+  {
+   "name": "Wrist",
+   "kind": "Body changes",
+   "fact": "Fluid around the median nerve, plus loose ligaments that let small bones shift",
+   "clinical": "Second most common musculoskeletal complaint, up to 35%; more with hypertension and preeclampsia",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g9"
+  },
+  {
+   "name": "Round ligament",
+   "kind": "Body changes",
+   "fact": "Pulled on as the uterus stretches",
+   "clinical": "Painful, especially a first time; some wonder whether it is labor",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g10"
+  },
+  {
+   "name": "Rectus abdominis",
+   "kind": "Body changes",
+   "fact": "The two halves separate along the linea alba, weakening support for the organs",
+   "clinical": "Wear a binder after delivery, the sooner the better",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g11"
+  },
+  {
+   "name": "Relaxin",
+   "kind": "Hormones & blood",
+   "fact": "Mostly from the corpus luteum; peaks in the FIRST trimester and stays in the tissues for weeks after it leaves the blood",
+   "clinical": "Ligaments loosen, so OMT works more easily now and early postpartum",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g12"
+  },
+  {
+   "name": "Thyroid",
+   "kind": "Hormones & blood",
+   "fact": "Total T3, T4 and binding globulin rise while the free hormones stay normal",
+   "clinical": "She remains euthyroid, though the lab flags it",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g13"
+  },
+  {
+   "name": "Parathyroid",
+   "kind": "Hormones & blood",
+   "fact": "Physiologically overactive",
+   "clinical": "The baby takes the calcium it needs",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g14"
+  },
+  {
+   "name": "Prolactin",
+   "kind": "Hormones & blood",
+   "fact": "Rises as the pituitary enlarges",
+   "clinical": "Milk production",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g15"
+  },
+  {
+   "name": "Oxytocin",
+   "kind": "Hormones & blood",
+   "fact": "The other pituitary hormone that rises",
+   "clinical": "Milk let-down and uterine contractions",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g16"
+  },
+  {
+   "name": "Progesterone",
+   "kind": "Hormones & blood",
+   "fact": "Vasodilates, part of why systemic vascular resistance falls",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g17"
+  },
+  {
+   "name": "Estrogen & clotting",
+   "kind": "Hormones & blood",
+   "fact": "Stimulates coagulation factor synthesis while venous blood pools",
+   "clinical": "DVT risk through a congested femoral triangle: keep her up and walking",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g18"
+  },
+  {
+   "name": "1st stage, latent phase",
+   "kind": "Labor & delivery",
+   "fact": "Things can slow down while everything reorganizes",
+   "clinical": "Normal under 20 h for a first baby, under 14 h after that",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g19"
+  },
+  {
+   "name": "1st stage, active phase",
+   "kind": "Labor & delivery",
+   "fact": "Cervix keeps thinning and opens to 10 cm",
+   "clinical": "Normal about 8 h for a first baby, about 7 h after that",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g20"
+  },
+  {
+   "name": "2nd stage",
+   "kind": "Labor & delivery",
+   "fact": "Full dilation through birth",
+   "clinical": "Normal under 2 h for a first baby, under 1 h after that; an epidural adds an hour",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g21"
+  },
+  {
+   "name": "3rd stage",
+   "kind": "Labor & delivery",
+   "fact": "The placenta comes out",
+   "clinical": "About 10 minutes for everyone",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g22"
+  },
+  {
+   "name": "Passageway",
+   "kind": "Labor & delivery",
+   "fact": "Maternal pelvis and soft tissues",
+   "clinical": "Free the SI joints, lumbosacral joint and pelvic floor; squatting widens the perineum",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g23"
+  },
+  {
+   "name": "Passenger",
+   "kind": "Labor & delivery",
+   "fact": "The fetus",
+   "clinical": "Can be bigger with gestational diabetes",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g24"
+  },
+  {
+   "name": "Powers",
+   "kind": "Labor & delivery",
+   "fact": "Involuntary uterine contractions, then voluntary abdominal muscles and diaphragm",
+   "clinical": "Think of the autonomics: T12-L2 and S2-S4",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g25"
+  },
+  {
+   "name": "Position",
+   "kind": "Labor & delivery",
+   "fact": "Vertex, breech or face",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g26"
+  },
+  {
+   "name": "Psyche",
+   "kind": "Labor & delivery",
+   "fact": "Preparation empowers, anxiety does not help",
+   "clinical": "Teach effective breathing, not hyperventilating",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g27"
+  },
+  {
+   "name": "Pelvis, first phase",
+   "kind": "Labor & delivery",
+   "fact": "Iliac crests diverge, ischia converge, sacrum counternutates (base posterior)",
+   "clinical": "Opens the true inlet for descent",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g28"
+  },
+  {
+   "name": "Pelvis, second phase",
+   "kind": "Labor & delivery",
+   "fact": "Iliac crests converge, ischia diverge, sacral base comes forward",
+   "clinical": "Opens the outlet for parturition",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g29"
+  },
+  {
+   "name": "Low transverse C-section incision",
+   "kind": "Drugs & safety",
+   "fact": "Most common type; about the T12 dermatome, maybe L1",
+   "clinical": "Its scar feeds a TART change at the thoracolumbar junction",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g30"
+  },
+  {
+   "name": "Vertical C-section incision",
+   "kind": "Drugs & safety",
+   "fact": "Crosses the T7-T12 dermatomes",
+   "clinical": "Many more segments for her to recover from",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g31"
+  },
+  {
+   "name": "Category A drugs",
+   "kind": "Drugs & safety",
+   "fact": "Controlled human studies fail to show risk",
+   "clinical": "Contains no analgesics at all",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g32"
+  },
+  {
+   "name": "Ibuprofen",
+   "kind": "Drugs & safety",
+   "fact": "The Category B NSAID",
+   "clinical": "Risk of premature closure of the ductus arteriosus",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g33"
+  },
+  {
+   "name": "Acetaminophen",
+   "kind": "Drugs & safety",
+   "fact": "Category B, yet the lecturer would rather try OMT first",
+   "clinical": "Associated with asthma, wheezing and neurodevelopmental issues in offspring",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g34"
+  },
+  {
+   "name": "Ketorolac, steroids, opioids",
+   "kind": "Drugs & safety",
+   "fact": "Category C - the ones \"we definitely don't want to use\"",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g35"
+  },
+  {
+   "name": "Slowed GI motility & medications",
+   "kind": "Drugs & safety",
+   "fact": "Absorption increases, but controlled-release products have a delayed onset",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g36"
+  },
+  {
+   "name": "Preterm labor",
+   "kind": "Drugs & safety",
+   "fact": "The one RELATIVE entry on the OMT contraindication list",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g37"
+  },
+  {
+   "name": "Undiagnosed vaginal bleeding",
+   "kind": "Drugs & safety",
+   "fact": "First on the OMT contraindication list: you have to find out why before treating",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "g38"
+  }
+ ],
+ "research": [
+  {
+   "name": "1918 flu pandemic",
+   "design": "Retrospective: osteopathic hospitals giving OMT against national fatality rates",
+   "result": "Deaths 0.25% vs 6%; with a bacterial lung infection on top, 10% vs 33%",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "r1"
+  },
+  {
+   "name": "Multicenter pneumonia study (Noll)",
+   "design": "Modern trial in hospitalized older adults, built around length of stay",
+   "result": "Median stay 3.8 vs 5.0 days; ventilator-dependent failure 0% vs 10%",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "r2"
+  },
+  {
+   "name": "Ventilated-animal lymph study",
+   "design": "Mechanical against spontaneous breathing, compared for lung lymph",
+   "result": "70% less pulmonary and pleural drainage",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "r3"
+  },
+  {
+   "name": "Ventilator diaphragm studies",
+   "design": "Respiratory muscle measured over time in intubated patients",
+   "result": "Atrophy by 18 hours, with size cut by up to 57%",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "r4"
+  },
+  {
+   "name": "Mice without lymphatics",
+   "design": "Lymph vessels never formed in utero",
+   "result": "Essentially born in ARDS - suggestive, not proof",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "r5"
+  },
+  {
+   "name": "St. Barnabas COVID series",
+   "design": "Unpublished: 14 intubated patients treated in the Bronx",
+   "result": "8 walked out, where over 80% were expected to die",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "r6"
+  },
+  {
+   "name": "New York Academy COPD study",
+   "design": "OMT in long-standing obstructive disease, with lung testing and an exit survey",
+   "result": "PFTs never changed, yet every patient said they could do a lot more",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "r7"
+  },
+  {
+   "name": "Pediatric asthma trial",
+   "design": "Randomized, 140 children",
+   "result": "Peak flow up 7 to 9 L/min against control; the P value printed on the slide does not support it",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "r8"
+  },
+  {
+   "name": "Canine hyaluronidase study",
+   "design": "Enzyme given after coronary ligation to clear accumulated cardiac lymph",
+   "result": "Infarct risk-area ratio fell as cardiac lymph flow rose",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "r9"
+  },
+  {
+   "name": "Rat skin-pinch study",
+   "design": "Stimulating the body surface over different segments while recording the gut",
+   "result": "Motility dropped over T6-L2 and spiked over parasympathetic areas",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "r10"
+  },
+  {
+   "name": "1918 labor report",
+   "design": "Historical averages with and without OMT, first and later babies",
+   "result": "Primiparas about 9 vs 15 h; multiparas about 5 vs 9 h",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "r11"
+  },
+  {
+   "name": "Martingano 2020",
+   "design": "Prospective: 50 with adjunctive OMT matched to 50 with standard labor management",
+   "result": "Labor 11.3 vs 16.6 hours (P = .03)",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "r12"
+  },
+  {
+   "name": "King 2003",
+   "design": "Retrospective: 160 women given prenatal OMT vs 161 not",
+   "result": "Meconium 8% vs 21%, preterm 4% vs 12%, fewer forceps, C-sections about the same",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "r13"
+  },
+  {
+   "name": "Lumbar paraspinal inhibition study",
+   "design": "500 women: steady pressure at L1-L5 during contractions vs none",
+   "result": "Major pain medication requested by 23% vs 33%",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "r14"
+  },
+  {
+   "name": "NIH back pain trial (Licciardone)",
+   "design": "Usual obstetric care alone, plus OMT, or plus sham ultrasound",
+   "result": "OMT group started with the worst disability scores and ended with the best; usual care worsened",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "r15"
+  },
+  {
+   "name": "Gitlin cranial pilot, 1992",
+   "design": "Head manipulation in pregnant women, small scale",
+   "result": "Influenced uterine contractions - the basis for CV4 in stalled labor",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "r16"
+  }
+ ],
+ "correlates": [
+  {
+   "name": "COPD",
+   "presentation": "A 70-year-old man with 50 pack-years takes maximal inhalers but cannot walk one block. His neck muscles work with every breath. FEV1/FVC is 0.48, and springing his chest and spine meets hard, uniform resistance.",
+   "exam": "Spine and rib cage rigid throughout; flattened diaphragm; short, thick scalenes and SCMs that never come back to rest",
+   "omt": "Mobilize chest wall, spine and pelvis generally, then doming and accessory muscles. Judge success by what the patient can do, not by PFTs",
+   "lecture": "CV114",
+   "lectures": [
+    "CV114",
+    "CV134"
+   ],
+   "id": "c1"
+  },
+  {
+   "name": "Acute asthma in respiratory failure",
+   "presentation": "A 19-year-old woman with wheezing since childhood is in the ED after 6 hours of worsening breathlessness. RR is 38, she speaks single words, skin draws in between her ribs, and her belly now moves in as she inhales.",
+   "exam": "Chest and spine feel tight rather than stiff; the breathing muscles are exhausted",
+   "omt": "Lower the work of breathing gently and support the muscles; nothing forceful, or panic follows",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV114"
+   ],
+   "id": "c2"
+  },
+  {
+   "name": "Asthma, mainly reactive airway",
+   "presentation": "A 15-year-old boy coughs and wheezes within minutes of cold-air running or a whiff of cigar smoke and is well between episodes. O2 sat is 98%, his chest moves freely, and the back of his head and neck are sore.",
+   "exam": "Dramatic dysfunction of C2, C1, the OA and around the jugular foramen",
+   "omt": "Reduce facilitation at the cranio-cervical junction; this picture leans toward a beta agonist",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV113"
+   ],
+   "id": "c3"
+  },
+  {
+   "name": "Asthma, mainly inflamed airway",
+   "presentation": "A 24-year-old woman has had daily wheeze, cough and chest fullness for a month despite her rescue inhaler. O2 sat is 92% and both sides of her chest barely move; her neck is nontender.",
+   "exam": "Tight, congested chest with reduced excursion; the neck is not so bad",
+   "omt": "Promote lymph drainage and excursion; this picture leans toward inhaled or oral steroids",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "c4"
+  },
+  {
+   "name": "Bronchitis",
+   "presentation": "A 48-year-old smoker has 10 days of deep productive cough. T 99.4 F, O2 sat 97%, chest film clear; coarse sounds over the big airways shift when he coughs.",
+   "exam": "Upper thoracic dysfunction at T1-T5, tied to secretions lodged in the large airways",
+   "omt": "Work on expectorating - the lecturer rates it better than the medical expectorants",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "c5"
+  },
+  {
+   "name": "Lower lobe pneumonia",
+   "presentation": "A 76-year-old woman has 3 days of fever to 102.4 F, purulent sputum and O2 sat 89%. One base is dull to percussion, and the ribs over it hardly move.",
+   "exam": "Local excursion lost over the affected area without COPD-type stiffness; the diaphragm below is flat and tense",
+   "omt": "Restore excursion there and diaphragm motion, then pedal and gentle local thoracic pump, seen daily",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV154"
+   ],
+   "id": "c6"
+  },
+  {
+   "name": "Ventilator dependence",
+   "presentation": "A 64-year-old man intubated 9 days ago for sepsis is now awake. He lasted 2 hours on CPAP yesterday and 3 today before tiring. Arms and legs are puffy, with small effusions and collapsed bases.",
+   "exam": "Spine and ribs extremely non-compliant, muscles in spasm, diaphragm thinned by up to half; lymph barely moves",
+   "omt": "Mobilize the chest first: rib raising, spine, doming. Save lymph drainage until the tube is out, and tell him three hours is his best yet",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134",
+    "CV114"
+   ],
+   "id": "c7"
+  },
+  {
+   "name": "COVID-19 ARDS",
+   "presentation": "A 58-year-old man lost his sense of smell 9 days ago and is now on 15 L of oxygen with O2 sat 82%. Opacities fill both lungs, and creatinine and liver enzymes are climbing.",
+   "exam": "The exception to failure being a muscle problem: the alveolus-capillary space is widened, so full strength would not help",
+   "omt": "Lymph drainage, both for the lung locally and to carry cytokines away",
+   "lecture": "CV134",
+   "lectures": [
+    "CV134"
+   ],
+   "id": "c8"
+  },
+  {
+   "name": "Post-op pneumonia after upper GI surgery",
+   "presentation": "Three days after an open gastric resection, a 55-year-old takes quick breaths high in the chest. T 101.2 F, RR 26, small lung volumes with streaky densities at both bases.",
+   "exam": "Breathes all up in the chest; diaphragm function is down for up to a week, so the bases collapse and then get infected",
+   "omt": "Gentle diaphragm techniques, with C3-C5 (phrenic) figuring more than usual",
+   "lecture": "CV154",
+   "lectures": [
+    "CV154",
+    "CV114"
+   ],
+   "id": "c9"
+  },
+  {
+   "name": "Myocardial infarction",
+   "presentation": "A 61-year-old man has 50 minutes of chest pressure and left arm ache with sweating. BP 152/94, HR 104, ST elevation in V2-V4; the muscle beside his left upper spine is warm and boggy.",
+   "exam": "Reflex change at T1-T5 on the left; tender nodule in the left 2nd interspace beside the sternum",
+   "omt": "Medical care first. Indirect where possible: rib raising, gentle inhibition, thoracic inlet, pectoral traction, doming. Work through fascia if compressions broke ribs",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133",
+    "CV113"
+   ],
+   "id": "c10"
+  },
+  {
+   "name": "Hypertension",
+   "presentation": "A 52-year-old woman feels well but reads 148/94, 152/96 and 150/92 over three visits. Creatinine, potassium and ECG are normal.",
+   "exam": "Reflex change at T10-T11; tender nodules 1 and 2 inches above and 1 inch lateral to the umbilicus",
+   "omt": "Slow and gentle: rib raise 1 to 12, adrenal and kidney Chapman's points, OA and OM, thoracolumbar junction, CV4",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "c11"
+  },
+  {
+   "name": "Supraventricular tachycardia",
+   "presentation": "A 28-year-old has sudden palpitations for an hour. HR 186 and regular with a narrow QRS, BP 108/66. Carotid massage and Valsalva have not worked.",
+   "exam": "Tender spot below the right 5th rib, halfway from sternum to nipple line",
+   "omt": "Cervical ganglion and rib raising T1-T5; occiput, OA, AA and C2; treat the right pectoral trigger point",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "c12"
+  },
+  {
+   "name": "Decompensated heart failure",
+   "presentation": "A 70-year-old woman sleeps in a chair, gained 9 lb in a week, and has crackles to mid-lung, an extra early diastolic sound, edema to the knees and BNP 1,900.",
+   "exam": "Thoracic duct dilated and inefficient; a sudden return of fluid would overload the pump",
+   "omt": "Open the path (inlet, diaphragm, thoracic cage), then stop. No pedal pump; a little effleurage only after diuresis is working",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "c13"
+  },
+  {
+   "name": "Mitral valve prolapse",
+   "presentation": "A 24-year-old woman has occasional skipped beats. A sharp extra sound in mid-systole at the apex is followed by a late systolic murmur.",
+   "exam": "Associated with a flattened thoracic kyphosis - an association only, in both directions",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "c14"
+  },
+  {
+   "name": "Left pectoralis major trigger point",
+   "presentation": "A 45-year-old who started weight training has recurrent left chest ache. Two ECGs and serial troponins are normal; pressing one spot on the chest wall reproduces the exact pain.",
+   "exam": "Pain travels from the site of tenderness in a characteristic, reproducible pattern that can resemble cardiac referral",
+   "lecture": "CV133",
+   "lectures": [
+    "CV133"
+   ],
+   "id": "c15"
+  },
+  {
+   "name": "Prostatitis",
+   "presentation": "A 26-year-old man had a cystoscopy 3 days ago. Now he has chills, T 100.1 F, burning and incomplete urination, painful ejaculation, and buttock pain when he sits.",
+   "exam": "Tender, boggy gland; T11-L2 red reflex; S2-S4 boggy; nodules along the lateral thigh, worse on the right",
+   "omt": "Antibiotics first. S2 counterstrain, sacral rocking, rib raising, then thoracic inlet before the pelvic diaphragm; a pedal pump may not be tolerated",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "c16"
+  },
+  {
+   "name": "Pyelonephritis",
+   "presentation": "A 48-year-old woman with 3 weeks of burning urination now has T 102.5 F, chills, nausea and sharp right back pain 8/10. Tapping over the right lower ribs posteriorly is very tender.",
+   "exam": "Look at T10-T11, the vagus, the lateral aortic nodes, and points 1 inch lateral and superior to the umbilicus",
+   "omt": "Medical care first. Rib raising, paraspinal inhibition and BLT; diaphragm, quadratus lumborum and rib 12",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "c17"
+  },
+  {
+   "name": "Kidney stone",
+   "presentation": "A 38-year-old man cannot lie still with waves of flank pain running to the groin. He is vomiting and afebrile, with 40 RBC/hpf in the urine.",
+   "exam": "Blockage at the ureteropelvic or ureterovesical junction, in a tube wrapped by fascia shared with the iliopsoas",
+   "omt": "Treat the iliopsoas and its fascia",
+   "lecture": "CV124",
+   "lectures": [
+    "CV124"
+   ],
+   "id": "c18"
+  },
+  {
+   "name": "Dysmenorrhea",
+   "presentation": "A 19-year-old has cramping pelvic and back pain starting a day before each period for two years, with nausea and fatigue. Abdominal and pelvic exams are normal.",
+   "exam": "TART change at T10-T11 and down through T12-L2; tender iliacus point",
+   "omt": "Three arms: rib raising and ganglia release; sacrum, SI and pubes for S2-S4; inlet, diaphragm and knee-chest for lymph. Add iliacus counterstrain",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "c19"
+  },
+  {
+   "name": "Uterine fibroids",
+   "presentation": "A 43-year-old has 8 months of heavy periods and pelvic heaviness. Hgb is 9.8 and the uterus is enlarged, firm and irregular.",
+   "exam": "Congested, poorly draining pelvis; the lecturer has never seen one of these patients with a pelvis that moves nicely",
+   "omt": "Restore motion at the SI joints, lumbosacral junction, pubic symphysis and pelvic floor to drain it",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "c20"
+  },
+  {
+   "name": "Mittelschmerz",
+   "presentation": "A 22-year-old has sudden pain around the umbilicus on cycle day 14, gone by the next day. The same thing happened the last two months. Afebrile, WBC 6,800.",
+   "exam": "Referred through afferents along the T10 dermatome; the organ often sits close to the appendix, so keep the differential open",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123"
+   ],
+   "id": "c21"
+  },
+  {
+   "name": "Mastitis",
+   "presentation": "Three weeks postpartum, a nursing mother has T 101.8 F, aches and a firm, red, tender wedge in one breast. Her shoulders are rounded forward and the upper ribs are stiff.",
+   "exam": "Somatic dysfunction at T4-T6, with restricted anterior and posterior ribs",
+   "omt": "Ribs and thoracics, thoracic inlet and outlet, scapular release, upper extremity distraction",
+   "lecture": "CV123",
+   "lectures": [
+    "CV123",
+    "CV122"
+   ],
+   "id": "c22"
+  },
+  {
+   "name": "IVC compression in late pregnancy",
+   "presentation": "At 34 weeks, a woman lying flat for an ultrasound becomes breathless and lightheaded. BP 84/50 and the fetal heart rate dips; both recover when she sits up.",
+   "exam": "Venous return falls because a thin-walled vessel collapses under the uterus",
+   "omt": "Left lateral recumbent position; if she must stay on her back, raise the head of the bed",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c23"
+  },
+  {
+   "name": "Hyperemesis gravidarum",
+   "presentation": "At 9 weeks, a woman is admitted after two weeks of vomiting everything she eats, with an 8-lb weight loss, K+ 3.0 and ketones in the urine.",
+   "exam": "Parasympathetic side: OM suture, OA and C2; liver congestion",
+   "omt": "V-spread, condylar decompression, suboccipital release, cervical BLT; open the thoracic inlet; free ribs and spine near the liver",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c24"
+  },
+  {
+   "name": "Carpal tunnel syndrome of pregnancy",
+   "presentation": "At 30 weeks with BP 142/92, a woman wakes nightly with tingling in the thumb, index and middle fingers that she shakes out. Both ankles are puffy.",
+   "exam": "Extra fluid and loose ligaments around the median nerve; T1-T4 facilitation and a tight thoracic inlet",
+   "omt": "Open the thoracic inlet; inhibition at T1-T4; ribs 1-8, diaphragm, cervicals, interosseous membrane, scapular release",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c25"
+  },
+  {
+   "name": "Gallstones in pregnancy",
+   "presentation": "A 40-year-old at 26 weeks has right upper abdominal pain for 2 hours after fried food, third time this month. Afebrile, WBC normal.",
+   "exam": "Reflex change at T5-T9 on the right",
+   "omt": "Get the right ribs and thoracics moving; paraspinal inhibition helps the diaphragm move better",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c26"
+  },
+  {
+   "name": "Round ligament syndrome",
+   "presentation": "A 25-year-old at 22 weeks of her first pregnancy has sharp groin pain when she rolls over in bed or stands quickly. No contractions, no bleeding; cervix closed.",
+   "exam": "Traction on the band from uterus to groin as the uterus stretches",
+   "omt": "Move the uterus around to loosen things up",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c27"
+  },
+  {
+   "name": "Postpartum depression with sacral sag",
+   "presentation": "Five weeks after a vaginal delivery, a woman has daily low mood and no energy, and cannot sleep even when the baby does. TSH and Hgb are normal.",
+   "exam": "Anterior base with an extension strain, pulling along the dura from S2 to the frontal area",
+   "omt": "Evaluate and treat the sacrum, junctional strains, autonomics and cranium in the first days to weeks",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c28"
+  },
+  {
+   "name": "Segmental facilitation after C-section",
+   "presentation": "Six weeks after a low transverse delivery, a 30-year-old has low back pain and constipation. The incision is healed, with boggy tender tissue across the lower thoracic and upper lumbar spine.",
+   "exam": "Dermatosomatic reflex: TART change at T12-L2",
+   "omt": "Normalize sympathetic tone gently, especially with paraspinal inhibition",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c29"
+  },
+  {
+   "name": "Stalled labor",
+   "presentation": "A 27-year-old having her first baby has been 5 cm for 5 hours with regular contractions. The fetus is head-down with a reassuring tracing; her SI joints barely move.",
+   "exam": "The sacrum has to counternutate for descent; S2-S4 reaches the cervix",
+   "omt": "CV4, SI articulation, thoracolumbar and sacral work",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c30"
+  },
+  {
+   "name": "Diastasis recti",
+   "presentation": "Eight weeks postpartum, a woman's midline bulges when she lifts her head off the table, and her back tires easily. The bulge is soft and reduces on relaxing.",
+   "exam": "Abdominal halves separated along the linea alba, leaving the organs less supported",
+   "omt": "A binder around the belly after delivery, the sooner the better",
+   "lecture": "CV122",
+   "lectures": [
+    "CV122"
+   ],
+   "id": "c31"
+  },
+  {
+   "name": "Pancreatitis in a diabetic",
+   "presentation": "A 60-year-old on insulin for 25 years is writhing with epigastric pain through to the back. Lipase is 4,200, yet the paraspinal tissue feels nearly normal.",
+   "exam": "Small-nerve disease blunts the reflex: a faint finding does not mean mild disease",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "c32"
+  },
+  {
+   "name": "Non-healing cellulitis",
+   "presentation": "A 63-year-old man with diabetes has had angry-colored, warm, swollen lower legs for months despite three courses of antibiotics. His breathing is shallow with little rib motion.",
+   "exam": "Poor drainage holds the edema in and limits how much drug reaches the tissue",
+   "omt": "Breathing first (diaphragms, rib cage), obstruction at groin and knee second, lymph pump last",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "c33"
+  },
+  {
+   "name": "Postoperative ileus",
+   "presentation": "Three days after a colon resection, a 66-year-old is distended and nauseated with no flatus and a silent abdomen. Films show gas in small and large bowel without a cutoff.",
+   "exam": "Sympathetic facilitation anywhere from T6 to L2 turns gut motility down",
+   "omt": "Find those segments and treat them gently at the joints, every day if needed",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "c34"
+  },
+  {
+   "name": "Overwhelmed HPA axis",
+   "presentation": "Four days after a gunshot through the chest, liver and bowel, a 24-year-old is febrile on two pressors and inflamed everywhere. Lungs, back and belly all show reflex change.",
+   "exam": "Massive cranial somatic dysfunction: local and cord responses have already been exceeded",
+   "omt": "Treat the cranium, aiming to move blood through the pituitary's portal circulation",
+   "lecture": "CV113",
+   "lectures": [
+    "CV113"
+   ],
+   "id": "c35"
+  },
+  {
+   "name": "Baker's cyst",
+   "presentation": "A 57-year-old with knee arthritis has a month of ache and fullness behind the knee that is worse standing. The calf is soft and equal in size, D-dimer negative.",
+   "omt": "Popliteal fossa release, supine, plus the gastrocnemius and hamstrings",
+   "lecture": "CV135",
+   "lectures": [
+    "CV135"
+   ],
+   "id": "c36"
+  }
+ ]
+}
