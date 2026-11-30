@@ -245,7 +245,7 @@ IMViC Coliform Differentiation
   - **Morphology and Colony Behavior:** Gram-negative enteric bacillus; does not ferment lactose (colorless on MacConkey agar).
   - **Swarming motility:** Highly motile; cells differentiate into hyperflagellated elongated swarmer cells that migrate across solid agar in waves, producing characteristic **concentric rings of swarming growth**.
   - **Potent Urease Production:** Produces abundant urease, which hydrolyzes host urea into carbon dioxide and ammonia:
-    $$\text{Urea} + \text{H}_2\text{O} \xrightarrow{\text{Urease}} 2\text{NH}_3 + \text{CO}_2$$
+    Urea + H₂O → 2 NH₃ + CO₂ (catalyzed by urease)
   - **Stone Pathogenesis:**
     - Ammonia alkalinizes the urine, dramatically elevating urinary pH (often >8.0).
     - Alkaline urine reduces the solubility of divalent ions, precipitating **magnesium ammonium phosphate** into **struvite crystals** ("triple phosphate", rectangular "coffin-lid" appearance) and **calcium phosphate** into **apatite crystals**.
