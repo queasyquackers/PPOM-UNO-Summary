@@ -40,6 +40,9 @@ const BLOCKS = {
   cpr2:   { name: "CPR Block 2", shortName: "CPR 2", range: "CV55 – CV112", color: "#1F5E8C", darkColor: "#6FA8D6", start: 55, end: 112, number: 6 },
   // CPR Block 3 (semester 2, weeks 13-17): same cv number space, cv113 and up.
   cpr3:   { name: "CPR Block 3", shortName: "CPR 3", range: "CV113 – CV163", color: "#8A5A12", darkColor: "#DDA95F", start: 113, end: 163, number: 7 },
+  // GI (semester 3, PPOM III weeks 1-4): numbers restart at 1 again, so these
+  // lectures carry a "gi" id prefix (gi1..gi53). See getBlockInfo() below.
+  gi:     { name: "Gastrointestinal", shortName: "GI", range: "GI1 – GI53", color: "#5B6B1F", darkColor: "#B5C46A", start: 1, end: 53, number: 8 },
 };
 
 // Roman numeral for each block, indexed by block key. Matches the curriculum
@@ -53,6 +56,7 @@ const BLOCK_NUMERALS = {
   cardio: "V",
   cpr2:   "VI",
   cpr3:   "VII",
+  gi:     "VIII",
 };
 
 // Strip the "Lecture #XYZ:" prefix from titles before display.
@@ -75,6 +79,7 @@ function getBlockInfo(id) {
     if (cvNum >= BLOCKS.cpr2.start) return { ...BLOCKS.cpr2, key: "cpr2" };
     return { ...BLOCKS.cardio, key: "cardio" };
   }
+  if (/^gi\d/i.test(id)) return { ...BLOCKS.gi, key: "gi" };
   const numMatch = id.replace(/^l/i, "").match(/(\d+)/);
   if (!numMatch) return BLOCKS.neuro; // default for l1a etc
   const num = parseInt(numMatch[1]);
@@ -2287,8 +2292,8 @@ function renderTabContent() {
       // l151, l152), and for those the naming convention is the working path.
       // The convention must respect the cv prefix (cv6 -> CV6) rather than
       // assuming every id is l-numbered, which is why cardio PDFs never loaded.
-      const idToken = /^cv/i.test(selectedLecture.id)
-        ? selectedLecture.id.replace(/^cv/i, "CV")
+      const idToken = /^(cv|gi)\d/i.test(selectedLecture.id)
+        ? selectedLecture.id.toUpperCase()
         : `L${selectedLecture.id.replace(/^l/i, "")}`;
       const declaredPdf =
         selectedLecture.highYieldPdf || selectedLecture.pdf || "";
@@ -3159,7 +3164,7 @@ function renderMarkdown(html) {
   );
 
   // Cross-Links: "[[L102]]" or "[[CV112]]" -> Clickable Link
-  html = html.replace(/\[\[((?:L|CV)\d+)\]\]/gi, function (match, lectureId) {
+  html = html.replace(/\[\[((?:L|CV|GI)\d+)\]\]/gi, function (match, lectureId) {
     const id = lectureId.toLowerCase(); // Ensure lowercase matching if your IDs are case-sensitive
     return `<button onclick="selectLecture('${id}'); return false;" class="text-claude-accent dark:text-dark-accent hover:underline font-bold transition-colors inline-flex items-center gap-0.5"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>${lectureId}</button>`;
   });
