@@ -387,7 +387,7 @@ def find_numbered_inputs(n, block):
     recordings like 'Session # 138_ Microbiology'."""
     incoming = SUMMARY_REPO / NUMBERED_BLOCKS[block]["folder"]
     pat = re.compile(rf"^(?:Lecture|Session)[\s_]*#?\s*0*{n}(?!\d)", re.IGNORECASE)
-    transcripts, slides = [], None
+    transcripts, decks = [], []
     if incoming.exists():
         for f in sorted(incoming.iterdir()):
             if not f.is_file() or not pat.search(f.name):
@@ -398,12 +398,31 @@ def find_numbered_inputs(n, block):
             ):
                 transcripts.append(f)
             elif "ppt" in low or f.suffix.lower() in {".pdf", ".pptx"}:
-                slides = slides or f
+                decks.append(f)
     # Some lectures ship extra recordings (Part 2, Question Review, Rapid Pharm
     # Concept Review). Keep them all, main recording first.
     extra = re.compile(r"question review|concept review|rapid review|supplement|summary", re.IGNORECASE)
     transcripts.sort(key=lambda f: (bool(extra.search(f.name)), f.name))
-    return transcripts, slides
+    # A lecture can ship its deck in parts ("..._Part 1.pdf", "..._Part 2.pdf"). Join
+    # them, so slide numbers run straight through and one PDF backs every page link.
+    parts = [f for f in decks if f.suffix.lower() == ".pdf" and re.search(r"part\s*\d", f.stem, re.I)]
+    if len(parts) > 1:
+        return transcripts, join_decks(parts, WORK_DIR / block_ids(n, block)["bundle_name"])
+    return transcripts, (decks[0] if decks else None)
+
+
+def join_decks(parts, bundle):
+    from pypdf import PdfWriter
+
+    bundle.mkdir(parents=True, exist_ok=True)
+    stem = re.sub(r"[_\s]*part\s*\d+", "", parts[0].stem, flags=re.I).strip(" _")
+    out = bundle / f"{stem} (Parts 1-{len(parts)}).pdf"
+    writer = PdfWriter()
+    for p in parts:   # already in name order
+        writer.append(str(p))
+    with open(out, "wb") as fh:
+        writer.write(fh)
+    return out
 
 
 # --------------------------------------------------------------------------- #
