@@ -1,0 +1,2916 @@
+1
+00:00:01,470 --> 00:00:05,030
+hello everyone and welcome
+again to the GI physiology
+
+2
+00:00:05,030 --> 00:00:09,790
+lecture series my name
+is Vladimir Grubišić and
+
+3
+00:00:09,790 --> 00:00:12,610
+I am an assistant professor
+in the department of
+
+4
+00:00:12,610 --> 00:00:17,030
+biomedical sciences in this
+session I will be talking
+
+5
+00:00:17,030 --> 00:00:22,070
+about the physiology of
+the liver for this lecture
+
+6
+00:00:22,070 --> 00:00:25,830
+we have four learning
+objectives learning objective
+
+7
+00:00:25,830 --> 00:00:31,310
+Number one is to define
+bile, list its composition,
+
+8
+00:00:31,690 --> 00:00:32,910
+synthesis,
+
+9
+00:00:33,590 --> 00:00:35,750
+secretion, and function.
+
+10
+00:00:36,970 --> 00:00:40,290
+Learning objective
+number two is to
+
+11
+00:00:40,290 --> 00:00:43,570
+describe the amphipatic
+structure of the
+
+12
+00:00:43,570 --> 00:00:46,330
+bile salts and why
+this is important.
+
+13
+00:00:47,870 --> 00:00:51,290
+Learning objective number
+three is to describe the
+
+14
+00:00:51,290 --> 00:00:55,530
+neurohormonal control of
+gallbladder contraction and
+
+15
+00:00:55,530 --> 00:01:00,670
+biliary secretion and the
+last learning objective is
+
+16
+00:01:00,670 --> 00:01:05,210
+to describe the reabsorption
+of bile in the enterohepatic
+
+17
+00:01:05,210 --> 00:01:08,830
+circulation and the
+regulation of enterohepatic
+
+18
+00:01:08,830 --> 00:01:15,870
+circulation the focus of
+this lecture is liver as an
+
+19
+00:01:15,870 --> 00:01:20,970
+organ responsible to
+produce bile this diagram on
+
+20
+00:01:20,970 --> 00:01:25,210
+the left shows a schematic
+of human digestive system.
+
+21
+00:01:25,450 --> 00:01:29,370
+The accessory organs
+are depicted in green,
+
+22
+00:01:29,370 --> 00:01:32,570
+so we have salivary
+glands and we already
+
+23
+00:01:32,570 --> 00:01:35,410
+discussed it in one of
+the previous lectures.
+
+24
+00:01:35,830 --> 00:01:40,790
+We will talk about the
+liver and the gallbladder
+
+25
+00:01:40,790 --> 00:01:45,470
+in this lecture and
+pancreas will be
+
+26
+00:01:45,470 --> 00:01:48,410
+discussed in one of
+the following lectures.
+
+27
+00:01:49,010 --> 00:01:54,410
+So the liver will produce
+the bile and the bile
+
+28
+00:01:54,410 --> 00:01:59,430
+will be stored in the
+gallbladder so the bile is the
+
+29
+00:01:59,430 --> 00:02:04,130
+focus of this lecture on
+GI related liver physiology
+
+30
+00:02:04,290 --> 00:02:08,950
+we will just briefly
+mention other many functions
+
+31
+00:02:08,950 --> 00:02:14,510
+of the liver liver has
+so many functions that
+
+32
+00:02:14,510 --> 00:02:19,010
+would need multiple lectures
+just to briefly mention
+
+33
+00:02:19,010 --> 00:02:24,670
+liver is involved in energy
+metabolism of lipids,
+
+34
+00:02:24,850 --> 00:02:26,090
+carbohydrates,
+
+35
+00:02:26,370 --> 00:02:30,950
+and amino acids, synthesis
+of important metabolic
+
+36
+00:02:30,950 --> 00:02:34,650
+and signaling molecules,
+including bile acids,
+
+37
+00:02:35,050 --> 00:02:36,690
+glucose homeostasis,
+
+38
+00:02:36,830 --> 00:02:39,290
+storage for
+liposolubble vitamins,
+
+39
+00:02:39,730 --> 00:02:41,190
+and other factors,
+
+40
+00:02:41,910 --> 00:02:45,190
+detoxification and
+clearance of toxins
+
+41
+00:02:45,190 --> 00:02:49,790
+and waste products,
+and even serves for
+
+42
+00:02:49,790 --> 00:02:53,190
+erythropoiesis during
+fetal development.
+
+43
+00:02:54,630 --> 00:03:00,950
+The liver serves both as a
+gatekeeper by limiting the
+
+44
+00:03:00,950 --> 00:03:06,230
+entry of toxic substances
+into the bloodstream and as
+
+45
+00:03:06,230 --> 00:03:10,470
+garbage disposal by
+extracting potentially toxic
+
+46
+00:03:10,470 --> 00:03:15,410
+metabolic products produced
+elsewhere in the body and
+
+47
+00:03:15,410 --> 00:03:19,570
+converting them to chemical
+forms that can be excreted.
+
+48
+00:03:20,350 --> 00:03:24,810
+The liver is able to
+fulfill these functions
+
+49
+00:03:24,810 --> 00:03:29,150
+in part because of its
+unusual blood supply.
+
+50
+00:03:30,130 --> 00:03:35,090
+Unlike all other organs, the
+majority of blood arriving
+
+51
+00:03:35,090 --> 00:03:39,530
+at the liver is venous
+in nature and is supplied
+
+52
+00:03:39,530 --> 00:03:45,150
+via the portal vein from
+the intestines. As such,
+
+53
+00:03:45,510 --> 00:03:49,010
+the liver is strategically
+located to receive
+
+54
+00:03:49,010 --> 00:03:52,470
+both absorbed nutrients
+and potentially harmful
+
+55
+00:03:52,470 --> 00:03:56,430
+absorbed molecules,
+such as drugs and
+
+56
+00:03:56,430 --> 00:04:01,790
+bacterial toxins. Depending
+on the efficiency with
+
+57
+00:04:01,790 --> 00:04:05,430
+which these molecules are
+extracted by hepatocytes
+
+58
+00:04:05,430 --> 00:04:08,790
+and subjected to
+first-pass metabolism,
+
+59
+00:04:09,330 --> 00:04:12,470
+little or none of the
+absorbed substance
+
+60
+00:04:12,470 --> 00:04:16,090
+may make it to the
+systemic circulation.
+
+61
+00:04:16,670 --> 00:04:21,830
+This is a major reason
+why not all pharmaceutical
+
+62
+00:04:21,830 --> 00:04:25,150
+agents can achieve
+therapeutic concentrations
+
+63
+00:04:25,150 --> 00:04:28,250
+in the bloodstream, if
+administered orally.
+
+64
+00:04:28,850 --> 00:04:31,950
+Once again, this
+lecture is focused
+
+65
+00:04:31,950 --> 00:04:34,510
+on the liver synthesis of bile.
+
+66
+00:04:36,510 --> 00:04:42,310
+The main hepatic
+microstructural unit is hepatic
+
+67
+00:04:42,310 --> 00:04:47,710
+*****, as we can see in
+this figure. A lobule is a
+
+68
+00:04:47,710 --> 00:04:51,790
+roughly hexagonal structural
+unit in the liver,
+
+69
+00:04:51,790 --> 00:04:56,350
+separated from adjacent
+lobules by connective tissue.
+
+70
+00:04:57,130 --> 00:05:01,650
+In each lobule,
+plates of hepatocytes
+
+71
+00:05:01,650 --> 00:05:05,070
+are separated by
+hepatic sinusoid.
+
+72
+00:05:06,090 --> 00:05:10,690
+At the vertices,
+branches of hepatic
+
+73
+00:05:10,690 --> 00:05:13,890
+artery and portal
+vein are arranged
+
+74
+00:05:13,890 --> 00:05:17,090
+with the bile ducts
+into portal triads.
+
+75
+00:05:17,670 --> 00:05:20,190
+So the portal
+triad is consisting
+
+76
+00:05:20,190 --> 00:05:23,770
+again of branch
+of hepatic artery,
+
+77
+00:05:24,030 --> 00:05:28,190
+interlobular vein
+and the bile duct.
+
+78
+00:05:29,250 --> 00:05:34,370
+The flow of blood is from
+peripheral to central.
+
+79
+00:05:34,670 --> 00:05:37,970
+as blood from the
+arteries and veins
+
+80
+00:05:37,970 --> 00:05:41,670
+in the portal
+triad mixes in the
+
+81
+00:05:41,670 --> 00:05:46,070
+sinusoids and drains
+via a central vein.
+
+82
+00:05:49,350 --> 00:05:52,470
+This is another way showing
+
+83
+00:05:52,470 --> 00:05:54,870
+the portal triad on the left.
+
+84
+00:05:55,170 --> 00:05:57,870
+So we have the bile duct,
+
+85
+00:05:58,030 --> 00:06:03,730
+hepatic artery and portal
+vein. While the portal vein
+
+86
+00:06:03,730 --> 00:06:08,810
+and hepatic artery deliver
+blood in the sinusoid,
+
+87
+00:06:12,050 --> 00:06:17,710
+liver cells produce bile
+that is collected in the
+
+88
+00:06:17,710 --> 00:06:23,420
+bile canaliculi and drain
+into the bile duct. Let's
+
+89
+00:06:23,730 --> 00:06:28,530
+now focus on the liver
+cell plate and sinusoid.
+
+90
+00:06:35,790 --> 00:06:38,710
+Hepatic endothelial
+cells contain
+
+91
+00:06:38,710 --> 00:06:42,790
+specialized openings
+known as fenestrations.
+
+92
+00:06:43,390 --> 00:06:46,750
+These are large
+enough to permit the
+
+93
+00:06:46,750 --> 00:06:50,230
+passage of molecules
+as big as albumin.
+
+94
+00:06:51,250 --> 00:06:55,590
+Sinusoidal endothelial
+cells also lack a basement
+
+95
+00:06:55,590 --> 00:07:00,290
+membrane, which might otherwise
+pose a diffusion barrier.
+
+96
+00:07:01,110 --> 00:07:06,510
+These features allow access
+of albumin-bound substances
+
+97
+00:07:06,510 --> 00:07:10,210
+to the hepatocytes that
+will eventually take them
+
+98
+00:07:10,210 --> 00:07:17,750
+up. The sinusoids are also
+containing cup Kupfer cells.
+
+99
+00:07:17,810 --> 00:07:21,790
+Kupfer cells are tissue
+resident macrophages
+
+100
+00:07:22,170 --> 00:07:26,290
+of the liver and
+they clear the liver
+
+101
+00:07:26,290 --> 00:07:30,750
+from any microbial
+debris that may come from
+
+102
+00:07:30,750 --> 00:07:34,130
+the GI tract via portal
+vein circulation.
+
+103
+00:07:35,330 --> 00:07:39,850
+Beneath the sinusoidal
+endothelium, and
+
+104
+00:07:39,850 --> 00:07:42,990
+separating the endothelium
+from the hepatocytes,
+
+105
+00:07:42,990 --> 00:07:46,250
+is a thin layer of
+loose connective tissue,
+
+106
+00:07:46,250 --> 00:07:51,930
+called the space of this
+set, right over here.
+
+107
+00:07:53,090 --> 00:07:59,750
+which in health
+likewise poses little
+
+108
+00:07:59,750 --> 00:08:02,150
+resistance to the
+movement of the
+
+109
+00:08:02,150 --> 00:08:04,690
+molecules, even as
+large as algebra.
+
+110
+00:08:06,090 --> 00:08:10,850
+The space of the cell is
+also the location of another
+
+111
+00:08:10,850 --> 00:08:14,150
+important hepatic cell
+type, the stellate cell.
+
+112
+00:08:14,510 --> 00:08:18,690
+Stelate cells serve
+as a storage site of
+
+113
+00:08:18,690 --> 00:08:21,930
+retinoids and in
+addition are the source
+
+114
+00:08:21,930 --> 00:08:25,090
+of key growth factors
+for hepatocytes.
+
+115
+00:08:25,530 --> 00:08:30,530
+Under abnormal conditions,
+stelate cells are
+
+116
+00:08:30,530 --> 00:08:33,890
+activated to synthesize
+large quantities of
+
+117
+00:08:33,890 --> 00:08:38,530
+collagen, which contributes
+to hepatic dysfunction.
+
+118
+00:08:40,530 --> 00:08:47,690
+This figure shows pathways
+for solute entry into the
+
+119
+00:08:47,690 --> 00:08:54,530
+bile by either active
+secretion or passive permeation
+
+120
+00:08:54,530 --> 00:08:59,170
+through tight junctions
+linking adjacent hepatocytes.
+
+121
+00:09:00,830 --> 00:09:07,230
+Here we can focus more
+on the handling of
+
+122
+00:09:07,230 --> 00:09:11,910
+bilirubin by hepatocytes
+in this figure over here
+
+123
+00:09:11,970 --> 00:09:18,470
+so albumin bind bilirubin
+enters the space of
+
+124
+00:09:18,470 --> 00:09:23,050
+this and bilirubin is
+transported into the
+
+125
+00:09:23,050 --> 00:09:28,850
+hepatocytes either actively
+or passively which is
+
+126
+00:09:28,850 --> 00:09:32,800
+not shown in this figure.
+In the hepatocytes,
+
+127
+00:09:33,390 --> 00:09:36,390
+bilirubin is either mono or di
+
+128
+00:09:36,390 --> 00:09:38,970
+-conjugated with
+glucuronic acid.
+
+129
+00:09:39,170 --> 00:09:42,890
+The conjugates are
+secreted into the bile
+
+130
+00:09:42,890 --> 00:09:46,630
+via the multidrug
+resistance protein 2.
+
+131
+00:09:46,930 --> 00:09:51,170
+Some unconjugated and
+conjugated bilirubin may
+
+132
+00:09:51,170 --> 00:09:55,090
+also reflux into the
+plasma, from where they can
+
+133
+00:09:55,090 --> 00:09:59,310
+be reabsorbed into the
+hepatocyte or in the case
+
+134
+00:09:59,310 --> 00:10:03,710
+of conjugated bilirubin
+excreted via the urine.
+
+135
+00:10:05,730 --> 00:10:08,970
+Let's talk now about the bile.
+
+136
+00:10:09,270 --> 00:10:13,430
+The bile has this
+yellow greenish color as
+
+137
+00:10:13,430 --> 00:10:18,610
+you can see over here
+and on average humans
+
+138
+00:10:18,610 --> 00:10:23,010
+produce about half a
+liter of bile per day.
+
+139
+00:10:23,530 --> 00:10:27,710
+The bile is essential
+for the digestion and
+
+140
+00:10:27,710 --> 00:10:31,030
+absorption of fat in
+the small intestine.
+
+141
+00:10:31,410 --> 00:10:36,950
+The bile is pretty much
+detergent that we will be
+
+142
+00:10:36,950 --> 00:10:42,230
+discussing further later
+on during this lecture.
+
+143
+00:10:42,630 --> 00:10:46,270
+So what is the problem or the
+
+144
+00:10:46,270 --> 00:10:48,930
+issues in digestion of lipids.
+
+145
+00:10:49,710 --> 00:10:54,990
+The problem is because lipids
+are insoluble in water.
+
+146
+00:10:55,310 --> 00:11:00,970
+Our body needs to make
+these lipids soluble in
+
+147
+00:11:00,970 --> 00:11:05,270
+water and then they can
+be digested and absorbed.
+
+148
+00:11:06,210 --> 00:11:10,670
+And what is the key
+component of this process?
+
+149
+00:11:11,380 --> 00:11:15,930
+It is the bile that is
+produced by the liver.
+
+150
+00:11:16,470 --> 00:11:21,730
+The bile is composed
+of bile acids,
+
+151
+00:11:22,010 --> 00:11:23,110
+bile salts,
+
+152
+00:11:23,670 --> 00:11:24,550
+pigments,
+
+153
+00:11:24,870 --> 00:11:28,710
+cholesterol and bilirubin as we
+
+154
+00:11:28,710 --> 00:11:31,070
+talked about in
+the previous slide.
+
+155
+00:11:31,710 --> 00:11:34,890
+We will see later
+the difference
+
+156
+00:11:34,890 --> 00:11:38,190
+between the bile
+salts and bile acids.
+
+157
+00:11:38,330 --> 00:11:43,250
+The difference is that bile
+acids are conjugated to
+
+158
+00:11:43,250 --> 00:11:48,270
+glycine or taurine from
+the to form the bile salts.
+
+159
+00:11:49,970 --> 00:11:55,050
+So the bile emulsifies lipids
+
+160
+00:11:55,050 --> 00:11:57,750
+to prepare them for digestion.
+
+161
+00:12:01,290 --> 00:12:06,050
+It solubilizes the
+products of lipid
+
+162
+00:12:06,050 --> 00:12:09,910
+digestion in packets
+that we call micelle.
+
+163
+00:12:10,670 --> 00:12:17,650
+So again the bile is
+this yellow-green liquid
+
+164
+00:12:17,650 --> 00:12:20,930
+that is produced by the
+liver and it's stored
+
+165
+00:12:20,930 --> 00:12:24,190
+in the gall bladder.
+During the digestion of
+
+166
+00:12:24,190 --> 00:12:28,890
+fat the bile is secreted
+into the duodenum.
+
+167
+00:12:29,150 --> 00:12:32,030
+Let's see this in
+the next slide.
+
+168
+00:12:33,570 --> 00:12:37,990
+Here we have an overview
+of the biliary system.
+
+169
+00:12:38,290 --> 00:12:43,170
+It starts here in the
+liver where bile is
+
+170
+00:12:43,170 --> 00:12:46,970
+synthesized, so number
+one in this schematic.
+
+171
+00:12:47,290 --> 00:12:50,370
+We will talk about
+the biosynthesis
+
+172
+00:12:50,370 --> 00:12:52,850
+in a little bit
+in this lecture.
+
+173
+00:12:53,370 --> 00:12:57,070
+Here you can see that
+bile acids and later
+
+174
+00:12:57,070 --> 00:13:02,470
+salts are produced from
+cholesterol and this
+
+175
+00:13:02,470 --> 00:13:06,750
+is new or denovo
+synthesis of bile acids.
+
+176
+00:13:07,410 --> 00:13:11,170
+Bile has other
+components as we already
+
+177
+00:13:11,170 --> 00:13:14,170
+talked about and we'll
+mention again later.
+
+178
+00:13:14,590 --> 00:13:17,990
+Now the bile gets delivered to
+
+179
+00:13:17,990 --> 00:13:20,570
+the gallbladder,
+here number two,
+
+180
+00:13:20,790 --> 00:13:23,870
+where it is stored
+and concentrated.
+
+181
+00:13:24,430 --> 00:13:29,670
+So the bile is stored in
+this accessory gland and
+
+182
+00:13:29,670 --> 00:13:33,790
+during the digestion the
+bile will be secreted in
+
+183
+00:13:33,790 --> 00:13:38,450
+regulated manner as we will
+see later in more detail.
+
+184
+00:13:38,790 --> 00:13:40,450
+For example,
+
+185
+00:13:40,970 --> 00:13:44,990
+this is duodenum,
+and let's say we have
+
+186
+00:13:44,990 --> 00:13:49,690
+some kind in duodenum
+that is rich in fat.
+
+187
+00:13:50,390 --> 00:13:55,170
+These lipids will stimulate
+duodenal endocrine
+
+188
+00:13:55,170 --> 00:13:59,450
+cells to release hormone
+called cholecystokinic,
+
+189
+00:13:59,450 --> 00:14:03,190
+or CCK, and this
+hormone will cause
+
+190
+00:14:03,190 --> 00:14:05,630
+contraction of the
+gallbladder's smooth
+
+191
+00:14:05,630 --> 00:14:09,810
+muscle, releasing the
+bile into the bile duct.
+
+192
+00:14:10,510 --> 00:14:15,510
+CCK will also cause
+relaxation of the
+
+193
+00:14:15,510 --> 00:14:19,910
+sphincter of odii
+that is a gateway
+
+194
+00:14:19,910 --> 00:14:23,570
+for the bile duct
+into the duodenum.
+
+195
+00:14:23,970 --> 00:14:25,850
+In summary,
+
+196
+00:14:26,350 --> 00:14:29,710
+cholecystokinium is
+a hormone that will
+
+197
+00:14:29,710 --> 00:14:32,010
+cause contraction
+of the gallbladder
+
+198
+00:14:32,010 --> 00:14:35,650
+and relaxation of
+the sphincter of odi.
+
+199
+00:14:35,930 --> 00:14:40,930
+So this will release
+the bile in the duodenum
+
+200
+00:14:40,930 --> 00:14:47,530
+and then we'll see
+how bile plays a role
+
+201
+00:14:47,530 --> 00:14:51,190
+in the digestion and
+absorption of fat.
+
+202
+00:14:52,390 --> 00:14:57,810
+Later the bile salts
+will be reabsorbed in the
+
+203
+00:14:57,810 --> 00:15:02,030
+terminal part of the small
+intestine, so in the ileum,
+
+204
+00:15:02,130 --> 00:15:06,110
+the bile souls will
+be reabsorbed by the
+
+205
+00:15:06,110 --> 00:15:10,550
+enterocytes of the distal
+ileum and will go into the
+
+206
+00:15:10,550 --> 00:15:15,750
+portal circulation and get
+reabsorbed in the liver.
+
+207
+00:15:15,990 --> 00:15:20,530
+We will see later
+that about 95 percent
+
+208
+00:15:20,530 --> 00:15:24,750
+of the bile souls
+are reabsorbed and we
+
+209
+00:15:24,750 --> 00:15:29,750
+only lose 5% of the
+bile in the feces.
+
+210
+00:15:30,670 --> 00:15:34,590
+This circulation of bile
+cells between the intestines
+
+211
+00:15:34,590 --> 00:15:39,570
+and liver is called
+enterohepatic circulation.
+
+212
+00:15:41,030 --> 00:15:43,950
+After we talked
+about the liver,
+
+213
+00:15:44,350 --> 00:15:47,230
+now let's turn to gallbladder.
+
+214
+00:15:48,450 --> 00:15:51,570
+Gallbladder functions are to
+
+215
+00:15:51,570 --> 00:15:53,970
+store and concentrate bile.
+
+216
+00:15:54,570 --> 00:15:59,170
+Gallbladder stores the
+bile that was produced by
+
+217
+00:15:59,170 --> 00:16:03,890
+the liver and reabsorbs
+the water from the bile.
+
+218
+00:16:04,750 --> 00:16:06,190
+Therefore,
+
+219
+00:16:06,370 --> 00:16:08,470
+gallbladder concentrates the
+
+220
+00:16:08,470 --> 00:16:10,650
+bile by removing the water.
+
+221
+00:16:10,970 --> 00:16:15,590
+This reabsorption of
+water can increase the
+
+222
+00:16:15,590 --> 00:16:19,550
+concentration of the
+bile as much as 20 times.
+
+223
+00:16:20,530 --> 00:16:25,570
+Chloride and bicarbonate
+ions are actively
+
+224
+00:16:25,570 --> 00:16:28,670
+absorbed by the
+gallbladder epithelium.
+
+225
+00:16:29,250 --> 00:16:34,190
+On this graph over here
+you can see the changes
+
+226
+00:16:34,190 --> 00:16:38,150
+in the composition during
+gallbladder storage.
+
+227
+00:16:39,130 --> 00:16:43,790
+Lastly gallbladder
+valves contain smooth
+
+228
+00:16:43,790 --> 00:16:48,350
+muscle and their
+regulation is neurohormonal
+
+229
+00:16:48,350 --> 00:16:51,790
+as we will see in
+the next slide.
+
+230
+00:16:52,630 --> 00:16:58,390
+Here we have the
+neurohormonal control of the
+
+231
+00:16:58,390 --> 00:17:02,030
+gall bladder contraction
+and bile secretion.
+
+232
+00:17:02,310 --> 00:17:07,210
+We already discussed
+about the hormonal control
+
+233
+00:17:07,210 --> 00:17:11,810
+that happened via release
+of cholecystokinin or CCK.
+
+234
+00:17:12,670 --> 00:17:16,870
+Remember here we
+have gallbladder,
+
+235
+00:17:17,270 --> 00:17:18,650
+bile duct,
+
+236
+00:17:19,130 --> 00:17:21,970
+here is the sphincter of ODI
+
+237
+00:17:21,970 --> 00:17:25,970
+and this is where duodenum is.
+
+238
+00:17:26,630 --> 00:17:31,430
+So here comes some chyme
+down to duodenum rich
+
+239
+00:17:31,430 --> 00:17:38,050
+in fat that stimulates
+the release of CCK.
+
+240
+00:17:39,550 --> 00:17:44,450
+CCK is this hormone that
+goes into circulation
+
+241
+00:17:44,450 --> 00:17:48,850
+and the levels of CCK in
+plasma will be elevated.
+
+242
+00:17:50,390 --> 00:17:55,370
+CCK will cause two things.
+It will cause the contraction
+
+243
+00:17:55,370 --> 00:18:00,050
+of the smooth muscle of
+the gallbladder and that
+
+244
+00:18:00,050 --> 00:18:05,010
+will release the bile into
+the bile duct and will also
+
+245
+00:18:05,010 --> 00:18:10,250
+cause the relaxation of the
+sphincter of body so the
+
+246
+00:18:10,250 --> 00:18:16,290
+bile will be released into
+the duodenum here so this
+
+247
+00:18:16,290 --> 00:18:20,510
+is the hormonal control of
+the gallbladder contraction
+
+248
+00:18:20,510 --> 00:18:25,970
+and release of the bile
+into the duodenum and what
+
+249
+00:18:25,970 --> 00:18:33,580
+about the neuronal control
+the neuronal control happens
+
+250
+00:18:33,580 --> 00:18:41,070
+in this way the release of
+CCK is also a signal for the
+
+251
+00:18:41,070 --> 00:18:46,530
+vagal afferents and this
+message is relayed to the
+
+252
+00:18:46,530 --> 00:18:53,770
+dorsal vagal complex as a
+response vagal efferents will
+
+253
+00:18:53,770 --> 00:18:58,800
+release acetylcholine on the
+gallbladder smooth muscle
+
+254
+00:18:58,800 --> 00:19:05,110
+and nitric oxide and VIP
+on the sphincter of oddy.
+
+255
+00:19:06,250 --> 00:19:09,490
+Acetylcholine will
+cause contraction of the
+
+256
+00:19:09,490 --> 00:19:13,030
+gallbladder while
+while VIP and nitric
+
+257
+00:19:13,030 --> 00:19:16,690
+oxide will cause relaxation
+of the sphincter.
+
+258
+00:19:19,190 --> 00:19:25,830
+And this is how neuronal
+regulation of the
+
+259
+00:19:25,830 --> 00:19:29,930
+bile release into
+the duodenum happens.
+
+260
+00:19:32,470 --> 00:19:37,590
+Here we have another summary
+of hormonal regulation
+
+261
+00:19:37,590 --> 00:19:42,710
+and how bile flows
+into the duodenum. So,
+
+262
+00:19:43,310 --> 00:19:47,410
+once again, we have some
+fat in the duodenum,
+
+263
+00:19:47,410 --> 00:19:52,410
+which stimulates
+release of CCK, or
+
+264
+00:19:52,410 --> 00:19:56,230
+cholecystokinine, from
+enteroendocrine cells in the
+
+265
+00:19:56,230 --> 00:20:01,650
+duodenum. They get absorbed
+into the bloodstream,
+
+266
+00:20:01,650 --> 00:20:05,030
+which increases the
+plasma levels of CCK,
+
+267
+00:20:06,050 --> 00:20:09,550
+and they cause contraction
+of the gallbladder smooth
+
+268
+00:20:09,550 --> 00:20:16,210
+muscle, which releases the
+bile into the bile duct, and
+
+269
+00:20:16,210 --> 00:20:21,910
+also CCK causes relaxation
+of sphincter of ODI, which
+
+270
+00:20:21,910 --> 00:20:26,870
+allows the bile flow into
+the duodenum, where it helps
+
+271
+00:20:26,870 --> 00:20:32,070
+with digestion of lipids
+so in summary it is very
+
+272
+00:20:32,070 --> 00:20:37,550
+important to know this role
+of CCK you need to remember
+
+273
+00:20:37,550 --> 00:20:41,930
+that the elevated plasma
+levels of CCK cause contraction
+
+274
+00:20:41,930 --> 00:20:45,310
+of the gallbladder and
+relaxation of the sphincter of
+
+275
+00:20:45,310 --> 00:20:50,570
+ODI that caused the release
+of bile into the duodenum
+
+276
+00:20:51,430 --> 00:20:56,270
+Now here is a quick
+clinical correlation for
+
+277
+00:20:56,270 --> 00:20:59,830
+the gallbladder which
+are the gallstones.
+
+278
+00:21:00,230 --> 00:21:05,150
+Cholesterol stones arise
+only in the gallbladder
+
+279
+00:21:05,150 --> 00:21:10,010
+but can be transported
+into the cyst duct
+
+280
+00:21:10,190 --> 00:21:14,130
+as well as the common
+bile duct and cause
+
+281
+00:21:14,130 --> 00:21:19,010
+obstruction and stasis.
+Pigmented gallstones
+
+282
+00:21:19,010 --> 00:21:23,630
+contain varying amounts
+of calcium bilirubinae
+
+283
+00:21:23,630 --> 00:21:27,330
+and can arise anywhere
+in the biliary tree.
+
+284
+00:21:27,790 --> 00:21:31,950
+Black pigment stones
+arise mostly in the
+
+285
+00:21:31,950 --> 00:21:36,850
+gallbladder, mostly due
+to increased hemolysis,
+
+286
+00:21:37,810 --> 00:21:42,790
+where brown pigment
+stones typically arise
+
+287
+00:21:42,790 --> 00:21:45,830
+in inflamed portions
+of the biliary duct.
+
+288
+00:21:48,010 --> 00:21:53,470
+Let's do a quick and very
+straightforward quiz.
+
+289
+00:21:54,450 --> 00:22:01,110
+A 45 year old man is seeing
+his gastroenterologist
+
+290
+00:22:01,110 --> 00:22:04,950
+for an endoscopy to
+evaluate a possible
+
+291
+00:22:04,950 --> 00:22:09,410
+obstruction of the bile
+flow to his digestive tract.
+
+292
+00:22:09,830 --> 00:22:12,490
+When advancing the scope,
+
+293
+00:22:12,890 --> 00:22:17,130
+the gastroenterologist
+needs to pay close
+
+294
+00:22:17,130 --> 00:22:19,790
+attention to
+landmarks to find the
+
+295
+00:22:19,790 --> 00:22:23,930
+sphincter of Oddy
+through which bile flows.
+
+296
+00:22:24,270 --> 00:22:27,430
+Bile enters into
+which structure
+
+297
+00:22:27,430 --> 00:22:30,150
+of the gastrointestinal tract.
+
+298
+00:22:31,570 --> 00:22:37,470
+Once again this is a very
+straightforward quiz and
+
+299
+00:22:37,470 --> 00:22:44,530
+question and the answer is
+here in A so it's the water.
+
+300
+00:22:49,810 --> 00:22:53,630
+Here we have the
+composition of the bile and
+
+301
+00:22:53,630 --> 00:22:58,390
+we can see that more
+than 50% of the bile is
+
+302
+00:22:58,390 --> 00:23:02,990
+composed of bile salts
+but we also have other
+
+303
+00:23:02,990 --> 00:23:09,650
+components such as fatty
+acids, cholesterol,
+
+304
+00:23:09,910 --> 00:23:12,330
+proteins,
+
+305
+00:23:14,590 --> 00:23:16,750
+phospholipids and bilirubin
+
+306
+00:23:16,750 --> 00:23:20,690
+and other minor components.
+
+307
+00:23:21,450 --> 00:23:25,390
+How is bile formed and where
+
+308
+00:23:25,390 --> 00:23:29,370
+does this biosynthesis occur.
+
+309
+00:23:30,280 --> 00:23:32,890
+Bile is formed in the liver.
+
+310
+00:23:33,270 --> 00:23:36,390
+Hepatocytes produce it and here
+
+311
+00:23:36,390 --> 00:23:39,170
+we will focus on
+the bile acids.
+
+312
+00:23:40,250 --> 00:23:45,890
+Hepatocytes produce
+two primary bile acids
+
+313
+00:23:45,890 --> 00:23:49,470
+from cholesterol by
+adding hydroxyl groups
+
+314
+00:23:49,470 --> 00:23:52,950
+as you can see over
+here in this figure.
+
+315
+00:23:54,870 --> 00:24:00,910
+the two primary bile
+acids are colic acid and
+
+316
+00:24:01,240 --> 00:24:07,450
+chenodeoxycholic acid important
+thing here is that bile acids
+
+317
+00:24:07,450 --> 00:24:10,830
+are derived from cholesterol
+and therefore are
+
+318
+00:24:10,830 --> 00:24:15,130
+responsible for excretion of
+cholesterol keep this in mind
+
+319
+00:24:15,560 --> 00:24:21,270
+so going forward when you
+add the hydroxyl group to
+
+320
+00:24:21,270 --> 00:24:26,710
+cholesterol you can form
+these two primary bile acids.
+
+321
+00:24:27,230 --> 00:24:31,670
+The primary bile
+acids can undergo
+
+322
+00:24:31,670 --> 00:24:36,310
+conversion in the
+intestine by intestinal
+
+323
+00:24:36,310 --> 00:24:41,590
+microbiota into the
+secondary bile acids.
+
+324
+00:24:41,890 --> 00:24:46,050
+Some intestinal bacteria
+can remove hydroxyl
+
+325
+00:24:46,050 --> 00:24:49,510
+groups from the
+primary bile acid and
+
+326
+00:24:49,510 --> 00:24:55,410
+produce deoxycholic
+and lithocolic acids.
+
+327
+00:24:56,050 --> 00:24:57,950
+In summary,
+
+328
+00:24:58,210 --> 00:25:01,570
+hepatocytes produce
+primary bile acids
+
+329
+00:25:01,570 --> 00:25:04,510
+by adding hydroxyl
+groups to cholesterol.
+
+330
+00:25:04,870 --> 00:25:10,070
+These are the colic and
+chenodeoxycholic acids
+
+331
+00:25:10,070 --> 00:25:14,390
+and they can get converted
+in the intestine in
+
+332
+00:25:14,390 --> 00:25:18,410
+the secondary bile acids
+deoxycholic and lithocholic
+
+333
+00:25:18,410 --> 00:25:22,970
+acids by microbiota
+that removes some of
+
+334
+00:25:22,970 --> 00:25:28,370
+the hydroxyl groups so
+until now we are just
+
+335
+00:25:28,370 --> 00:25:32,890
+talking about bile acids
+so how about bile salts.
+
+336
+00:25:33,170 --> 00:25:35,690
+Let's see in the next slide.
+
+337
+00:25:36,790 --> 00:25:40,830
+Bile acids get
+conjugated in the liver
+
+338
+00:25:40,830 --> 00:25:45,170
+with taurine and glycine
+to form bile salts,
+
+339
+00:25:45,170 --> 00:25:48,750
+as you can see here
+in the top image.
+
+340
+00:25:49,610 --> 00:25:55,070
+Bile is composed of both
+bile acids and bile salts.
+
+341
+00:25:55,390 --> 00:25:59,210
+Which one is more
+effective as a detergent.
+
+342
+00:25:59,490 --> 00:26:03,090
+The bile salts
+because the bile salts
+
+343
+00:26:03,090 --> 00:26:06,570
+are more soluble
+than the bile acids.
+
+344
+00:26:07,970 --> 00:26:11,730
+Lipids are hydrophobic
+so they are not
+
+345
+00:26:11,730 --> 00:26:15,210
+soluble in water and
+are poorly soluble in
+
+346
+00:26:15,210 --> 00:26:18,750
+aqueous environment of
+the digestive tract.
+
+347
+00:26:19,310 --> 00:26:24,170
+The bile salts are
+amphipathic meaning they
+
+348
+00:26:24,170 --> 00:26:28,390
+have both hydrophobic and
+hydrophilic properties
+
+349
+00:26:30,490 --> 00:26:35,070
+so bile salts work
+as a detergent as
+
+350
+00:26:35,070 --> 00:26:38,030
+you can see in the
+lower image over here
+
+351
+00:26:38,850 --> 00:26:44,590
+this is a schematic showing
+how bile salts break down
+
+352
+00:26:44,590 --> 00:26:51,490
+fat You can see in this
+figure the bile salts have two
+
+353
+00:26:51,490 --> 00:26:58,250
+portions. In yellow is the
+hydrophobic portion and that
+
+354
+00:26:58,250 --> 00:27:05,590
+will be attached to the
+fat and on the outside are
+
+355
+00:27:05,590 --> 00:27:10,610
+green parts that are hydrophilic,
+like right over here.
+
+356
+00:27:11,110 --> 00:27:18,630
+So when the bile salts
+contact fat globule,
+
+357
+00:27:18,630 --> 00:27:23,110
+they'll chop this
+big chunk of fat into
+
+358
+00:27:23,110 --> 00:27:27,350
+smaller pieces which
+are emulsified droplets.
+
+359
+00:27:27,870 --> 00:27:32,470
+So now there is this
+green hydrophilic
+
+360
+00:27:32,470 --> 00:27:38,070
+part outside of the
+droplet and it's called
+
+361
+00:27:38,070 --> 00:27:42,830
+mice, the small lipid
+droplets with the
+
+362
+00:27:42,830 --> 00:27:45,970
+hydrophobic core and
+hydrophilic surface.
+
+363
+00:27:46,290 --> 00:27:49,630
+This process is
+called emulsification
+
+364
+00:27:49,630 --> 00:27:52,930
+and it happens in the duodenum.
+
+365
+00:27:54,790 --> 00:27:58,570
+Here are some key
+functions of the bile.
+
+366
+00:27:59,990 --> 00:28:04,170
+Bile is important
+for digestion and
+
+367
+00:28:04,170 --> 00:28:07,810
+absorption of lipids
+and fat soluble
+
+368
+00:28:07,810 --> 00:28:14,090
+vitamins such as
+vitamin A, D, E and K.
+
+369
+00:28:15,570 --> 00:28:19,310
+Bile provides
+emulsification of lipids
+
+370
+00:28:19,310 --> 00:28:24,230
+and also cholesterol
+excretion because
+
+371
+00:28:24,310 --> 00:28:27,510
+bile acids are formed
+from cholesterol
+
+372
+00:28:27,510 --> 00:28:29,290
+as we already talked about.
+
+373
+00:28:29,950 --> 00:28:36,210
+Bile also provides antimicrobial
+activity by membrane
+
+374
+00:28:36,210 --> 00:28:42,690
+disruption and also
+immunoglobulin A in bile can
+
+375
+00:28:42,690 --> 00:28:46,490
+inhibit bacterial growth
+in the small intestine.
+
+376
+00:28:47,430 --> 00:28:52,070
+Another function important
+function of the bile is
+
+377
+00:28:52,070 --> 00:28:59,690
+it contains bicarb ions
+which neutralizes the acid
+
+378
+00:28:59,690 --> 00:29:05,070
+stomach acid and this
+creates the optimum pH in the
+
+379
+00:29:05,070 --> 00:29:11,150
+duodenum for pancreatic
+enzymes to work in the proper
+
+380
+00:29:11,150 --> 00:29:16,490
+pH environment and another
+important fact about
+
+381
+00:29:16,490 --> 00:29:21,740
+the bile is that it does
+not contain enzymes almost
+
+382
+00:29:23,110 --> 00:29:30,570
+98% of the dietary lipids
+are triglycerides as their
+
+383
+00:29:30,570 --> 00:29:33,930
+structure is shown in these
+figures on this slide.
+
+384
+00:29:35,690 --> 00:29:40,590
+Triglycerides as we
+can see here are one
+
+385
+00:29:40,590 --> 00:29:45,250
+molecule of glycerol
+and three fatty acids.
+
+386
+00:29:47,050 --> 00:29:50,770
+This is an overview
+of the lipid
+
+387
+00:29:50,770 --> 00:29:53,970
+digestion in the
+digestive tract.
+
+388
+00:29:55,250 --> 00:30:01,270
+So it's also a reminder
+that lipids are
+
+389
+00:30:01,270 --> 00:30:03,990
+not only digested in
+the small intestines,
+
+390
+00:30:04,810 --> 00:30:11,490
+but their digestive process
+starts in the mouth.
+
+391
+00:30:13,030 --> 00:30:17,330
+If you remember our first
+lecture in the GI physiology
+
+392
+00:30:17,330 --> 00:30:23,250
+series we mention the
+lingual lipase so this
+
+393
+00:30:23,250 --> 00:30:27,470
+enzyme starts breaking
+down the fat in the mouth.
+
+394
+00:30:28,510 --> 00:30:32,610
+Then further down we
+also have gastric lipase
+
+395
+00:30:32,610 --> 00:30:36,430
+that also contributes
+to fat digestion.
+
+396
+00:30:37,070 --> 00:30:41,980
+And in the small intestine
+we have the final act
+
+397
+00:30:42,550 --> 00:30:48,950
+where the bile emulsifies
+the lipids creates my
+
+398
+00:30:48,950 --> 00:30:54,650
+cells and this allows
+the pancreatic lipase to
+
+399
+00:30:54,650 --> 00:30:59,110
+finish off the process
+and digestion of lipids.
+
+400
+00:31:00,810 --> 00:31:03,950
+This figure is a cartoon of
+
+401
+00:31:03,950 --> 00:31:06,230
+lipid digestion and absorption.
+
+402
+00:31:06,710 --> 00:31:11,930
+At the top is the big
+fat droplet that gets
+
+403
+00:31:11,930 --> 00:31:16,730
+emulsified and broken down
+in the lumen of the small
+
+404
+00:31:16,730 --> 00:31:22,090
+intestine by bile salts
+and pancreatic lipase.
+
+405
+00:31:23,430 --> 00:31:29,070
+My cells are generated
+and they provide a large
+
+406
+00:31:29,070 --> 00:31:32,810
+surface area for lipase
+to further break down
+
+407
+00:31:32,810 --> 00:31:37,430
+the fat into free fatty
+acids and monoglycerides.
+
+408
+00:31:38,530 --> 00:31:43,090
+Only these forms of
+lipids can now freely
+
+409
+00:31:43,090 --> 00:31:48,590
+diffuse into the enterocytes
+which are intestinal
+
+410
+00:31:48,590 --> 00:31:52,030
+epithelial cells on
+the luminal surface.
+
+411
+00:31:52,550 --> 00:31:57,410
+In the enterocytes the
+free fatty acids and
+
+412
+00:31:57,410 --> 00:32:00,520
+monoglycerides get
+assembled into three
+
+413
+00:32:00,520 --> 00:32:04,730
+triglycerides and packaged
+into color microns.
+
+414
+00:32:04,890 --> 00:32:08,790
+They get released by
+the enterocytes and
+
+415
+00:32:08,790 --> 00:32:12,450
+taken up by the
+lacteal which are the
+
+416
+00:32:12,450 --> 00:32:15,850
+lymphatic vessels of
+the small intestine.
+
+417
+00:32:16,770 --> 00:32:21,530
+Let's see now more
+details about micelles.
+
+418
+00:32:22,670 --> 00:32:29,410
+Micelles allow lipid
+access to enter sites they
+
+419
+00:32:29,410 --> 00:32:33,390
+provide a large surface
+area for the action of
+
+420
+00:32:33,390 --> 00:32:39,310
+pancreatic lipids they
+are 200 times smaller than
+
+421
+00:32:39,310 --> 00:32:45,190
+emulsion droplets and
+they contain fat soluble
+
+422
+00:32:45,190 --> 00:32:52,290
+vitamins and cholesterol here
+is another representative
+
+423
+00:32:52,290 --> 00:32:57,390
+figure showing that
+the fat in the duodenum
+
+424
+00:32:57,390 --> 00:33:03,650
+over here and the lumen
+of the duodenum gets
+
+425
+00:33:03,650 --> 00:33:08,810
+broken down into fatty
+acids and monoglycerides.
+
+426
+00:33:09,690 --> 00:33:13,970
+And that happens by the action
+
+427
+00:33:13,970 --> 00:33:18,090
+of bile salts and lipase.
+
+428
+00:33:19,250 --> 00:33:24,990
+These forms of fatty acids
+monoglycerides enter the
+
+429
+00:33:24,990 --> 00:33:31,310
+enterocytes and once they are
+inside of enterocytes they
+
+430
+00:33:31,310 --> 00:33:37,810
+will form again triglycerides
+and are getting packed
+
+431
+00:33:37,810 --> 00:33:44,230
+with proteins into structures
+that we call callomicrons
+
+432
+00:33:44,900 --> 00:33:51,470
+and these callomicrons can
+now be released into the
+
+433
+00:33:51,470 --> 00:33:54,890
+lymphatic vessel of the small
+intestine called lacteal
+
+434
+00:33:54,890 --> 00:33:59,590
+and they get transferred
+to the thoracic duct into
+
+435
+00:33:59,590 --> 00:34:04,190
+the systemic circulation
+before they reach the liver.
+
+436
+00:34:06,030 --> 00:34:10,530
+After the bile salts are
+released in the duodenum
+
+437
+00:34:10,530 --> 00:34:15,390
+and they participate in
+the fat digestion they
+
+438
+00:34:15,390 --> 00:34:22,610
+get reabsorbed into in
+the distal ileum 95% of
+
+439
+00:34:22,610 --> 00:34:26,110
+the bile salts are
+reabsorbed in the terminal
+
+440
+00:34:26,110 --> 00:34:30,810
+part of the small intestine
+which is the ileum and
+
+441
+00:34:30,830 --> 00:34:35,990
+other 5% will be lost
+in feces so keep in mind
+
+442
+00:34:35,990 --> 00:34:42,770
+that here this 5% is
+also loss of cholesterol.
+
+443
+00:34:43,450 --> 00:34:48,510
+So the bile salts are
+actively absorbed in
+
+444
+00:34:48,510 --> 00:34:52,310
+the ileum and they get
+into portal circulation
+
+445
+00:34:52,310 --> 00:34:55,950
+and eventually taken
+up by the liver.
+
+446
+00:34:56,230 --> 00:34:59,290
+This process again is called
+
+447
+00:34:59,290 --> 00:35:01,390
+enterohepatic circulation.
+
+448
+00:35:03,070 --> 00:35:07,570
+How are bile salts
+absorbed in the intestine?
+
+449
+00:35:08,030 --> 00:35:09,390
+Well,
+
+450
+00:35:09,650 --> 00:35:11,190
+there are two mechanisms.
+
+451
+00:35:12,310 --> 00:35:15,750
+First, we have the
+active transport
+
+452
+00:35:15,750 --> 00:35:18,250
+and the passive diffusion.
+
+453
+00:35:18,590 --> 00:35:24,870
+The bile salts in the
+ileum are first absorbed by
+
+454
+00:35:24,870 --> 00:35:28,630
+active transport, as we
+can see here in number one.
+
+455
+00:35:31,250 --> 00:35:36,870
+And And these are sodium
+bile cell co-transformers.
+
+456
+00:35:36,870 --> 00:35:39,670
+So again, this is
+the active transport.
+
+457
+00:35:40,060 --> 00:35:43,560
+This is how the bile
+will be reabsorbed,
+
+458
+00:35:43,670 --> 00:35:50,710
+but also reabsorption
+of unconjugated
+
+459
+00:35:50,710 --> 00:35:55,010
+bile acids happens
+by passive diffusion.
+
+460
+00:35:55,910 --> 00:35:56,770
+However,
+
+461
+00:35:56,950 --> 00:35:59,810
+of these two
+processes, the most
+
+462
+00:35:59,810 --> 00:36:01,970
+important is active transport.
+
+463
+00:36:02,750 --> 00:36:09,770
+An important note to
+remember is that in the small
+
+464
+00:36:09,770 --> 00:36:14,370
+intestine bile acids
+and salts are primarily
+
+465
+00:36:14,370 --> 00:36:18,350
+absorbed via active transport
+in the distal ileum,
+
+466
+00:36:18,350 --> 00:36:22,410
+specifically through
+a sodium-dependent co
+
+467
+00:36:22,410 --> 00:36:27,250
+-transporter. while passive
+diffusion of unconjugated
+
+468
+00:36:27,250 --> 00:36:31,290
+bile acids can occur along
+the entire length of the
+
+469
+00:36:31,290 --> 00:36:35,670
+small intestine with the
+majority of this passive
+
+470
+00:36:35,670 --> 00:36:38,950
+absorption happening in
+the proximal regions.
+
+471
+00:36:41,150 --> 00:36:45,730
+Here we can see another
+schematic of enterohepatic
+
+472
+00:36:45,730 --> 00:36:49,930
+circulation of bile
+acids showing the
+
+473
+00:36:49,930 --> 00:36:53,850
+individual transport
+proteins responsible for bile
+
+474
+00:36:53,850 --> 00:36:57,690
+acid transport across
+the epithelia of various
+
+475
+00:36:57,690 --> 00:37:02,690
+cells including
+hepatocytes, cholangiocytes,
+
+476
+00:37:02,990 --> 00:37:08,230
+ileal enterocytes and renal
+proximal tubule cells.
+
+477
+00:37:09,190 --> 00:37:14,110
+This figure is just to show
+that all these processes
+
+478
+00:37:14,110 --> 00:37:19,770
+require transporters for
+bile acids to translocate
+
+479
+00:37:19,770 --> 00:37:24,490
+the plasma membrane and
+this is all regulated.
+
+480
+00:37:24,710 --> 00:37:26,910
+How is it exactly regulated?
+
+481
+00:37:26,910 --> 00:37:29,130
+We'll see in the next slide.
+
+482
+00:37:31,050 --> 00:37:38,370
+Here we can see a crosstalk
+between ileal epithelial
+
+483
+00:37:38,370 --> 00:37:42,730
+cells and hepatocytes
+that leads to the feedback
+
+484
+00:37:42,730 --> 00:37:48,150
+suppression of bile acid synthesis
+when levels of conjugated
+
+485
+00:37:48,150 --> 00:37:54,390
+bile acids rise in the
+lumen of the terminal ileum.
+
+486
+00:37:55,210 --> 00:38:00,090
+Bile acids transported
+into epithelial
+
+487
+00:38:00,090 --> 00:38:05,070
+cells in the terminal
+ileum via apical sodium
+
+488
+00:38:05,070 --> 00:38:09,390
+coupled bile cell co
+-transporter that we
+
+489
+00:38:09,390 --> 00:38:12,490
+already talked about
+in previous slides.
+
+490
+00:38:13,010 --> 00:38:19,230
+And these bile acids bind
+to their receptor which is
+
+491
+00:38:19,230 --> 00:38:24,930
+the Farnesoid X receptor or
+FXR which translocates to
+
+492
+00:38:24,930 --> 00:38:31,570
+the nucleus and binds with
+its partner RXR and we'll talk
+
+493
+00:38:31,570 --> 00:38:34,650
+about this in the in the
+next slide more in detail.
+
+494
+00:38:35,490 --> 00:38:40,410
+This dimer acts as a transcription
+factor that increases
+
+495
+00:38:40,410 --> 00:38:47,030
+expression of fiberglass
+growth factor 19 and this
+
+496
+00:38:47,030 --> 00:38:51,210
+factor is then secreted into
+the portal circulation and
+
+497
+00:38:51,730 --> 00:38:57,950
+can access the receptor its
+receptor on the basilateral
+
+498
+00:38:57,950 --> 00:39:03,950
+membrane of hepatocytes and
+this results in signaling
+
+499
+00:39:03,950 --> 00:39:08,490
+that limits the expression
+of cholesterol 7 alpha
+
+500
+00:39:08,490 --> 00:39:16,670
+hydroxylase acytochrome P450
+enzyme that is a rate-limiting
+
+501
+00:39:16,670 --> 00:39:21,890
+enzyme in the bile acid
+synthetic pathway. So this
+
+502
+00:39:21,890 --> 00:39:26,950
+is how the bile acid absorption
+in the terminal ileum
+
+503
+00:39:26,950 --> 00:39:32,570
+can affect the bile acid
+synthesis in the hepatocytes.
+
+504
+00:39:32,770 --> 00:39:37,730
+Let's now talk
+more about the FXR.
+
+505
+00:39:39,560 --> 00:39:43,750
+This figure on the top
+shows the basic structure
+
+506
+00:39:43,750 --> 00:39:47,990
+of the nuclear pharnesoid
+X receptor or FXR,
+
+507
+00:39:48,470 --> 00:39:52,530
+highlighting the DNA
+binding domain and the
+
+508
+00:39:52,530 --> 00:39:57,830
+ligand binding domain,
+which combine bile acids.
+
+509
+00:39:58,430 --> 00:39:59,810
+Below,
+
+510
+00:40:00,290 --> 00:40:04,810
+we can see that the
+farnesoid X receptor forms
+
+511
+00:40:04,810 --> 00:40:13,670
+a heterodimer with retinoid
+X receptor, or RxR,
+
+512
+00:40:14,110 --> 00:40:20,270
+and they bind to the FXR
+responsive element, or FXRE,
+
+513
+00:40:20,290 --> 00:40:25,290
+which is typically an
+inverse repeat spaced by one
+
+514
+00:40:25,290 --> 00:40:30,010
+nucleotide. in the regulatory
+regions of the target
+
+515
+00:40:30,010 --> 00:40:38,420
+genes and in this way they
+repress expression following
+
+516
+00:40:38,420 --> 00:40:47,250
+ligand binding to the RXR
+FXR the heterodimer changes
+
+517
+00:40:47,250 --> 00:40:51,510
+conformation which leads
+to the release of core
+
+518
+00:40:51,510 --> 00:40:56,870
+repressors and the recruitment
+of core activators, and
+
+519
+00:40:56,870 --> 00:41:01,470
+this results in the transcription
+of the target genes.
+
+520
+00:41:02,550 --> 00:41:06,320
+So what is the function
+of this receptor?
+
+521
+00:41:10,130 --> 00:41:16,710
+FXR has many functions,
+and here we can see how it
+
+522
+00:41:16,710 --> 00:41:20,190
+mediates effects on
+multiple metabolic pathways
+
+523
+00:41:20,190 --> 00:41:28,030
+in a tissue-specific manner.
+In the liver, FXR reduces
+
+524
+00:41:28,030 --> 00:41:31,450
+the conversion of
+cholesterol to the bile acids
+
+525
+00:41:31,450 --> 00:41:35,190
+by down-regulating the
+expression of enzymes
+
+526
+00:41:35,190 --> 00:41:40,770
+involved in the bile acid
+synthesis, such as cytochrome
+
+527
+00:41:40,920 --> 00:41:45,850
+P450 proteins, as we
+already mentioned earlier.
+
+528
+00:41:46,670 --> 00:41:52,890
+FXR also reduces bile
+acid toxicity in the liver
+
+529
+00:41:52,890 --> 00:41:56,670
+by increasing other bile
+acid modifying enzymes.
+
+530
+00:41:57,390 --> 00:42:02,170
+We know that bile acids
+are conjugated to either
+
+531
+00:42:02,170 --> 00:42:05,930
+glycine or taurine before
+secretion into the bile
+
+532
+00:42:05,930 --> 00:42:11,890
+and FXR enhances bile acid
+conjugation and promotes
+
+533
+00:42:11,890 --> 00:42:15,510
+the transport of bile
+acids to the gallbladder.
+
+534
+00:42:16,310 --> 00:42:18,830
+In the intestine,
+
+535
+00:42:19,230 --> 00:42:24,950
+FXR reduces bile acid
+absorption via down regulation
+
+536
+00:42:24,950 --> 00:42:29,530
+of the apical sodium dependent
+bile acid transporter,
+
+537
+00:42:29,950 --> 00:42:33,750
+the main transporter
+responsible for
+
+538
+00:42:33,750 --> 00:42:37,530
+reuptake of bile acids
+in the terminal ileum.
+
+539
+00:42:38,810 --> 00:42:42,710
+FXR also promotes
+bile acid movement
+
+540
+00:42:42,710 --> 00:42:45,530
+across the enterocyte
+and promotes
+
+541
+00:42:45,530 --> 00:42:49,430
+recycling of the bile
+acids to the liver.
+
+542
+00:42:51,130 --> 00:42:57,270
+In addition, FXR reduces
+hepatic uptake of bile
+
+543
+00:42:57,270 --> 00:43:02,810
+acids and it also promotes
+release of fiber gas growth
+
+544
+00:43:02,810 --> 00:43:10,330
+factor 19 which is in
+humans or 15 mentioned here
+
+545
+00:43:10,330 --> 00:43:15,350
+it's in mice and they as
+we already mentioned in
+
+546
+00:43:15,350 --> 00:43:19,250
+the previous slides travel
+to the liver and act on
+
+547
+00:43:19,250 --> 00:43:24,810
+its receptors to reduce
+the expression of the rate
+
+548
+00:43:24,810 --> 00:43:29,630
+limiting stat enzyme for
+the bile acid synthesis.
+
+549
+00:43:30,950 --> 00:43:32,450
+In the liver However,
+
+550
+00:43:32,930 --> 00:43:37,090
+FXR also acts on glucose
+metabolism by reducing
+
+551
+00:43:37,090 --> 00:43:42,210
+gluconeogenesis and reduces
+lipogenesis as well.
+
+552
+00:43:44,030 --> 00:43:47,510
+Lastly, this figure
+provides a simplified
+
+553
+00:43:47,510 --> 00:43:51,490
+overview of the mechanisms
+through which FXR
+
+554
+00:43:51,490 --> 00:43:54,950
+agonists can impact
+gastrointestinal diseases.
+
+555
+00:43:55,630 --> 00:44:00,190
+The metabolic effects
+of FxR agonists
+
+556
+00:44:00,190 --> 00:44:02,730
+can be divided into
+three categories,
+
+557
+00:44:02,910 --> 00:44:05,310
+bile acid metabolism, lipid
+
+558
+00:44:05,310 --> 00:44:07,910
+metabolism, and
+glucose metabolism.
+
+559
+00:44:08,430 --> 00:44:12,090
+Activation of FxR results in
+
+560
+00:44:12,090 --> 00:44:14,730
+suppression of the
+bile acid synthesis,
+
+561
+00:44:14,850 --> 00:44:19,630
+promotion of bile acid
+excretion, and reduced toxic
+
+562
+00:44:19,630 --> 00:44:23,800
+bile acid accumulation in
+the liver. Additionally,
+
+563
+00:44:25,410 --> 00:44:29,170
+FXR activation reduces
+hepatocyte cholesterol
+
+564
+00:44:29,170 --> 00:44:34,490
+accumulation, promotes free
+fatty acid beta-oxidation,
+
+565
+00:44:34,490 --> 00:44:40,590
+inhibits hepatic
+lipogenesis, reduces BLDL
+
+566
+00:44:40,590 --> 00:44:44,310
+production, and increases
+triglyceride clearance.
+
+567
+00:44:45,790 --> 00:44:48,510
+FxR activation also leads to
+
+568
+00:44:48,510 --> 00:44:50,330
+improved insulin sensitivity,
+
+569
+00:44:50,610 --> 00:44:52,730
+reduced circulating levels of
+
+570
+00:44:52,730 --> 00:44:55,150
+triglycerides and
+free fatty acids,
+
+571
+00:44:55,350 --> 00:44:57,910
+increased glycogen synthesis,
+
+572
+00:44:57,910 --> 00:45:00,310
+and reduced gluconeogenesis.
+
+573
+00:45:02,690 --> 00:45:06,450
+The immunoregulatory
+effects of FxR
+
+574
+00:45:06,450 --> 00:45:09,270
+agonists can
+impact macrophages,
+
+575
+00:45:09,410 --> 00:45:10,710
+dendritic cells,
+
+576
+00:45:10,930 --> 00:45:15,760
+NKT cells, and IBD
+patients. Activation
+
+577
+00:45:15,760 --> 00:45:18,990
+of FXR in macrophages
+causes a shift
+
+578
+00:45:18,990 --> 00:45:23,070
+toward the anti
+-inflammatory N2 phenotype,
+
+579
+00:45:23,450 --> 00:45:27,670
+upregulation of IL-10
+and downregulation of pro
+
+580
+00:45:27,670 --> 00:45:32,990
+-inflammatory cytokines IL-6
+and interferon gamma. Bile
+
+581
+00:45:32,990 --> 00:45:37,390
+acids can also down
+-regulate TNF-alpha and IL-12
+
+582
+00:45:37,390 --> 00:45:41,230
+in the adritic cells,
+leading to reduced activation
+
+583
+00:45:41,230 --> 00:45:46,790
+of Th1 cells and decreased
+inflammatory responses.
+
+584
+00:45:47,790 --> 00:45:49,630
+In summary,
+
+585
+00:45:50,010 --> 00:45:52,850
+please note the basic
+functional unit of
+
+586
+00:45:52,850 --> 00:45:56,350
+the liver and understand
+bile production.
+
+587
+00:45:56,870 --> 00:46:01,430
+then understand the
+regulation of bile storage and
+
+588
+00:46:01,430 --> 00:46:06,610
+secretion please be familiar
+with enter hepatic circulation
+
+589
+00:46:06,610 --> 00:46:11,310
+and how it is regulated
+and the degradation and
+
+590
+00:46:11,310 --> 00:46:16,190
+absorption of lipids also
+know the basic structure and
+
+591
+00:46:16,190 --> 00:46:21,930
+function of the farnesoid
+X receptor or FXR how it is
+
+592
+00:46:21,930 --> 00:46:25,710
+involved in the metabolic
+regulation immunoregulation
+
+593
+00:46:33,200 --> 00:46:36,080
+With that, I encourage
+you to use the
+
+594
+00:46:36,080 --> 00:46:39,000
+link here and provide
+feedback on this
+
+595
+00:46:39,000 --> 00:46:41,700
+session on the
+physiology of liver.
+
+596
+00:46:41,960 --> 00:46:44,760
+I hope you enjoyed
+this lecture and thank
+
+597
+00:46:44,760 --> 00:46:47,000
+you for listening
+and your attention.
