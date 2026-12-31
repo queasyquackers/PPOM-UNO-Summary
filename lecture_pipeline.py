@@ -280,30 +280,45 @@ CARDIO_WEEKS = ((1, 10, 1), (11, 20, 2), (21, 31, 3), (32, 41, 4), (42, 54, 5),
                 # CPR Block 3 (week 12 is the comp week)
                 (113, 121, 13), (122, 132, 14), (133, 142, 15), (143, 153, 16), (154, 163, 17))
 
-CARDIO_MAX = max(hi for _, hi, _ in CARDIO_WEEKS)
+
+# GI block (semester 3, PPOM III). Lecture numbers restart at 1 again, so these
+# carry a "gi" prefix (gi7 -> "GI7"). Raw files live in ppom3/, not _incoming/,
+# because _incoming/ still holds the CPR files with the same numbers.
+GI_WEEKS = ((1, 16, 1), (17, 25, 2), (26, 42, 3), (43, 53, 4))
+
+# Blocks with their own number space: id prefix, raw-file folder, week map,
+# config.js routing prefix, and the names GENERATE.md uses.
+NUMBERED_BLOCKS = {
+    "cardio": {"slug": "cv", "token": "CV", "folder": "_incoming", "weeks": CARDIO_WEEKS,
+               "weeks_name": "CARDIO_WEEKS", "route": "Cardio", "name": "Cardiovascular"},
+    "gi": {"slug": "gi", "token": "GI", "folder": "ppom3", "weeks": GI_WEEKS,
+           "weeks_name": "GI_WEEKS", "route": "GI", "name": "Gastrointestinal"},
+}
 
 
-def cardio_week(n):
-    """Curriculum week for cardio lecture n, or None if outside the mapped range."""
-    for lo, hi, week in CARDIO_WEEKS:
+def block_week(n, block):
+    """Curriculum week for lecture n of a numbered block, or None if outside its map."""
+    for lo, hi, week in NUMBERED_BLOCKS[block]["weeks"]:
         if lo <= n <= hi:
             return week
     return None
 
 
 def block_ids(n, block):
-    if block == "cardio":
+    if block in NUMBERED_BLOCKS:
+        slug, token = NUMBERED_BLOCKS[block]["slug"], NUMBERED_BLOCKS[block]["token"]
         return {
-            "block": "cardio",
+            "block": block,
             "num": n,
-            "slug": f"cv{n}",                 # Summary lecture id + file stem
-            "summary_file": f"cv{n}.file.js",
-            "summary_token": f'"id": "cv{n}"',  # validation token (receiveLectureContent format)
-            "test_var": f"Test_CV{n}",        # stem; v6 ships _Recall + _Boards
-            "pdf_key": f"CV{n}",              # key in Problems/scripts/pdf_mapping.js
-            "id_token": f"CV{n}",            # "(CV22)" token in the config test name
-            "bundle_name": f"CV{n}",
-            "separate_numbering": True,      # cv1-41 is its own number space; sort among cv entries
+            "slug": f"{slug}{n}",                 # Summary lecture id + file stem
+            "summary_file": f"{slug}{n}.file.js",
+            "summary_token": f'"id": "{slug}{n}"',  # validation token (receiveLectureContent format)
+            "test_var": f"Test_{token}{n}",        # stem; v6 ships _Recall + _Boards
+            "pdf_key": f"{token}{n}",              # key in Problems/scripts/pdf_mapping.js
+            "id_token": f"{token}{n}",            # "(CV22)" token in the config test name
+            "bundle_name": f"{token}{n}",
+            "slug_prefix": slug,             # each prefix is its own number space; sort within it
+            "token_prefix": token,
         }
     return {
         "block": "main",
@@ -315,7 +330,8 @@ def block_ids(n, block):
         "pdf_key": f"L{n}",
         "id_token": f"L{n}",
         "bundle_name": f"L{n}",
-        "separate_numbering": False,
+        "slug_prefix": None,
+        "token_prefix": None,
     }
 
 
@@ -334,8 +350,8 @@ def config_test_name(ids, week, topic, tag):
     getTestSection() routes it to CPR Block 1 or 2 by lecture number regardless
     of week. The set tag sits in square brackets BEFORE the "(CVn)" id, because
     app.js reads the last parenthetical as the lecture id."""
-    if ids["block"] == "cardio":
-        return f"Cardio-{topic} {tag} ({ids['id_token']})"
+    if ids["block"] in NUMBERED_BLOCKS:
+        return f"{NUMBERED_BLOCKS[ids['block']]['route']}-{topic} {tag} ({ids['id_token']})"
     return f"{week}-{topic} {tag} ({ids['id_token']})"
 
 
@@ -357,8 +373,8 @@ def extract_pdf_text_plain(pdf_path):
         die(f"Could not extract PDF text from {pdf_path}: {e}")
 
 
-def find_cardio_inputs(n):
-    """Cardio raw files live in Summary/_incoming with their original (1-41)
+def find_numbered_inputs(n, block):
+    """Cardio raw files live in Summary/_incoming (GI ones in Summary/ppom3) with their original (1-41)
     numbers, so they can't share the numbered transcripts/ + pdfs/ folders with
     Neuro. Transcripts are .srt/.txt files or PDFs named '(Transcript)';
     slides are the '(PPT)' PDFs.
@@ -369,7 +385,7 @@ def find_cardio_inputs(n):
     accepts zero-padded downloads like 'Lecture #01_', '#?' accepts decks saved
     without the hash like 'Lecture 119 G. Saggio', and 'Session' covers student-led
     recordings like 'Session # 138_ Microbiology'."""
-    incoming = SUMMARY_REPO / "_incoming"
+    incoming = SUMMARY_REPO / NUMBERED_BLOCKS[block]["folder"]
     pat = re.compile(rf"^(?:Lecture|Session)[\s_]*#?\s*0*{n}(?!\d)", re.IGNORECASE)
     transcripts, slides = [], None
     if incoming.exists():
@@ -385,7 +401,7 @@ def find_cardio_inputs(n):
                 slides = slides or f
     # Some lectures ship extra recordings (Part 2, Question Review, Rapid Pharm
     # Concept Review). Keep them all, main recording first.
-    extra = re.compile(r"question review|concept review|supplement|summary", re.IGNORECASE)
+    extra = re.compile(r"question review|concept review|rapid review|supplement|summary", re.IGNORECASE)
     transcripts.sort(key=lambda f: (bool(extra.search(f.name)), f.name))
     return transcripts, slides
 
@@ -493,15 +509,16 @@ def cmd_prep(args):
     if not QUESTION_PROMPT.exists():
         die(f"Question prompt not found: {QUESTION_PROMPT}")
 
-    if block == "cardio":
-        transcripts, pdf = find_cardio_inputs(n)
+    if block in NUMBERED_BLOCKS:
+        raw_dir = SUMMARY_REPO / NUMBERED_BLOCKS[block]["folder"]
+        transcripts, pdf = find_numbered_inputs(n, block)
         if not transcripts:
             die(
-                f"No transcript for cardio lecture {n} in {SUMMARY_REPO / '_incoming'}\n"
+                f"No transcript for {block} lecture {n} in {raw_dir}\n"
                 f"    (expected .srt/.dfxp/.txt, or a PDF named '(Transcript)')"
             )
         if not pdf:
-            die(f"No slide PDF for cardio lecture {n} in {SUMMARY_REPO / '_incoming'}")
+            die(f"No slide PDF for {block} lecture {n} in {raw_dir}")
         if pdf.suffix.lower() != ".pdf":
             die(f"Slide file for lecture {n} is {pdf.suffix} ({pdf.name}); convert to PDF first.")
         for t in transcripts:
@@ -569,7 +586,7 @@ def cmd_prep(args):
     generate_md = build_generate_instructions(n, title_hint, lecturer_hint, ids)
     (bundle / "GENERATE.md").write_text(generate_md, encoding="utf-8")
 
-    install_flag = " --block cardio" if block == "cardio" else ""
+    install_flag = f" --block {block}" if block in NUMBERED_BLOCKS else ""
     tword = len(transcript_text.split())
     print(
         f"\n[OK] Bundle ready: {bundle}\n"
@@ -587,6 +604,8 @@ def diagram_instructions(ids):
     generating agent reads them here, and check_diagrams.py enforces the same
     list mechanically at install."""
     slug = ids["slug"]
+    # cv/main keep the bare number; later blocks add their prefix so classes stay unique
+    dg = slug if ids["block"] not in ("main", "cardio") else ids["num"]
     return f"""### 4. `{slug}.diagrams.js`  -- animated concept diagrams (skip only if nothing warrants one)
 
 Some concepts do not survive being written down: anything with sequence,
@@ -623,7 +642,7 @@ RULES -- `python scripts/check_diagrams.py` enforces these and the install fails
 3. Every <svg> needs a viewBox, NO width/height attributes, plus role and aria-label.
 4. Nothing essential may be hover-only -- a touch screen has no hover.
 5. It must still teach when frozen (reduced-motion stops all animation).
-6. Prefix every CSS class per diagram (.dg{ids['num']}a-, .dg{ids['num']}b-, ...) so diagrams cannot style each other.
+6. Prefix every CSS class per diagram (.dg{dg}a-, .dg{dg}b-, ...) so diagrams cannot style each other.
 7. NO CSS comments inside the diagram's <style> -- the summary renderer turns the
    asterisks into <em> tags and shreds the stylesheet. Explain in `caption` instead.
 8. Keep the viewBox ~600-660 wide and <= ~320 tall so it stays legible in a narrow column.
@@ -674,10 +693,11 @@ def build_generate_instructions(n, title_hint, lecturer_hint, ids=None):
     rel_question_prompt = QUESTION_PROMPT
     bundle = WORK_DIR / ids["bundle_name"]
 
-    if ids["block"] == "cardio":
-        return f"""# Generate cardiovascular lecture {n}  ({ids['id_token']})
+    if ids["block"] in NUMBERED_BLOCKS:
+        blk = NUMBERED_BLOCKS[ids["block"]]
+        return f"""# Generate {blk['name'].lower()} lecture {n}  ({ids['id_token']})
 
-You (Claude Code) are producing the summary + question files for **Cardiovascular
+You (Claude Code) are producing the summary + question files for **{blk['name']}
 Lecture {n}** (displayed as **{ids['id_token']}**). Inputs are in: `{bundle}`
 
 ## Inputs (read these)
@@ -693,7 +713,7 @@ Filename hints (verify against content -- the transcript wins):
 ### 1. `{ids['summary_file']}`  -- the high-yield summary
 Follow the full spec in:
     {rel_summary_prompt}
-CARDIO id scheme -- use the `receiveLectureContent` loader format with a "cv" id
+BLOCK id scheme -- use the `receiveLectureContent` loader format with a "{blk['slug']}" id
 (NOT `window.L{n}`, which would collide with Neuro's l{n}):
     window.receiveLectureContent({{
       "id": "{ids['slug']}",
@@ -717,14 +737,14 @@ inside them. Keep clinical-correlate titles plain (no ** or ###).
 ### 3. `meta.json`  -- registration metadata
     {{
       "lecture": {n},
-      "block": "cardio",
+      "block": "{ids['block']}",
       "module": "<e.g. Physiology, Pharmacology, Pathology, Anatomy, DPR, ...>",
       "week": 1,
       "topic": "<Module: Short Topic>  e.g. 'Physiology: Cardiac Cycle'",
       "readingTime": <estimate: summary words / {WORDS_PER_MINUTE}, min 2>
     }}
 `topic` is "<Discipline>: <Lecture Title>" and becomes the two config.js labels
-"Cardio-<topic> [Recall] ({ids['id_token']})" and "Cardio-<topic> [Boards] ({ids['id_token']})".
+"{blk['route']}-<topic> [Recall] ({ids['id_token']})" and "{blk['route']}-<topic> [Boards] ({ids['id_token']})".
 Those names are permanent progress keys, so keep the title short and plain.
 `week` is derived from the lecture number at install; any value here is overwritten.
 
@@ -732,7 +752,7 @@ Those names are permanent progress keys, so keep the title short and plain.
 
 ## When done
 Tell the user to run:
-    python lecture_pipeline.py install {n} --block cardio --commit
+    python lecture_pipeline.py install {n} --block {ids['block']} --commit
 """
 
     return f"""# Generate lecture {n}
@@ -950,7 +970,7 @@ def insert_into_lectures_index(index_path, ids, entry_block):
         return
     # Cardio lectures live in their own 1-41 number space, so they sort among the
     # other cv entries (which sit after the main block) rather than among l ones.
-    pat = r'"id":\s*"cv(\d+)"' if ids["separate_numbering"] else r'"id":\s*"l(\d+)[a-z]?"'
+    pat = rf'"id":\s*"{ids["slug_prefix"]}(\d+)"' if ids["slug_prefix"] else r'"id":\s*"l(\d+)[a-z]?"'
     nums = [(int(m.group(1)), m.start()) for m in re.finditer(pat, text)]
     target = next((pos for num, pos in nums if num > n), None)
     if target is not None:
@@ -988,7 +1008,7 @@ def insert_into_config(config_path, ids, week, topic):
         for (_, var, _), (_, tag) in zip(question_files(ids), QUESTION_SETS))
     # Each numbering space sorts within itself: main lectures among Test_L*, cardio
     # among Test_CV* (which sit after the main entries and the Pathoma block).
-    pat = (r"window\.Test_CV(\d+)(?:_[A-Za-z]+)?\b" if ids["separate_numbering"]
+    pat = (rf"window\.Test_{ids['token_prefix']}(\d+)(?:_[A-Za-z]+)?\b" if ids["token_prefix"]
            else r"window\.Test_L(\d+)(?:_[A-Za-z]+)?\b")
     nums = [
         (int(m.group(1)), m.start() + start)
@@ -1019,7 +1039,7 @@ def insert_script_tag(index_html, ids):
     tag = "".join(f'    <script src="{f}"></script>\n' for f in files)
     # Load order is functionally irrelevant here, but keep each number space in
     # numeric order so the tag list stays readable alongside config.js.
-    pat = (r'<script src="Test_CV(\d+)(?:_[A-Za-z]+)?\.js"></script>' if ids["separate_numbering"]
+    pat = (rf'<script src="Test_{ids["token_prefix"]}(\d+)(?:_[A-Za-z]+)?\.js"></script>' if ids["token_prefix"]
            else r'<script src="Test_L(\d+)(?:_[A-Za-z]+)?\.js"></script>')
     nums = [(int(m.group(1)), m.start()) for m in re.finditer(pat, text)]
     target = next((pos for num, pos in nums if num > n), None)
@@ -1237,17 +1257,17 @@ def cmd_install(args):
     topic = meta.get("topic")
     if week is None or not topic:
         die("meta.json must include numeric 'week' and string 'topic'.")
-    if block == "cardio":
+    if block in NUMBERED_BLOCKS:
         # The curriculum week follows from the lecture number, so trust the map
         # over whatever the generator guessed.
-        derived = cardio_week(n)
+        derived = block_week(n, block)
         if derived is None:
             die(
-                f"cardio lecture {n} is outside the 1-{CARDIO_MAX} week map.\n"
-                f"     Add its range to CARDIO_WEEKS in lecture_pipeline.py."
+                f"{block} lecture {n} is outside the block's week map.\n"
+                f"     Add its range to {NUMBERED_BLOCKS[block]['weeks_name']} in lecture_pipeline.py."
             )
         if derived != week:
-            info(f"meta.json week {week} -> {derived} (CPR week map for lecture {n})")
+            info(f"meta.json week {week} -> {derived} ({block} week map for lecture {n})")
         week = derived
 
     # Match a whole JSON string, so a title containing escaped quotes survives.
@@ -1351,16 +1371,17 @@ def main():
     p_prep = sub.add_parser("prep", help="Extract inputs + build the generation bundle")
     p_prep.add_argument("number", type=int, help="Lecture number, e.g. 193")
     p_prep.add_argument(
-        "--block", choices=["main", "cardio"], default="main",
+        "--block", choices=["main", *NUMBERED_BLOCKS], default="main",
         help="cardio: read raw files from _incoming/ and emit the cv/CV slug "
-             "(Cardiovascular block, numbers kept 1-41). Default: main.",
+             "(Cardiovascular block). gi: read them from ppom3/ and emit gi/GI "
+             "(PPOM III). Default: main.",
     )
     p_prep.set_defaults(func=cmd_prep)
 
     p_inst = sub.add_parser("install", help="Place + register generated files in both sites")
     p_inst.add_argument("number", type=int, help="Lecture number, e.g. 193")
     p_inst.add_argument(
-        "--block", choices=["main", "cardio"], default="main",
+        "--block", choices=["main", *NUMBERED_BLOCKS], default="main",
         help="Must match how the bundle was prepped (recorded in sources.json).",
     )
     p_inst.add_argument("--commit", action="store_true", help="git commit in both repos")

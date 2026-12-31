@@ -2758,5 +2758,125 @@ window.receiveLectureIndex([
     "tags": "Lecture #163",
     "path": "content/json/cv163.file.js",
     "readingTime": 13
+  },
+  {
+    "id": "gi1",
+    "title": "Lecture #1: Application of Osteopathy in the Cranial Field: Cranial Nerve Entrapment",
+    "module": "OMM",
+    "tags": "Lecture #1",
+    "path": "content/json/gi1.file.js",
+    "readingTime": 14
+  },
+  {
+    "id": "gi2",
+    "title": "Lecture #2: Osteopathic Considerations of Dizziness",
+    "module": "OMM",
+    "tags": "Lecture #2",
+    "path": "content/json/gi2.file.js",
+    "readingTime": 11
+  },
+  {
+    "id": "gi4",
+    "title": "Lecture #4: Gastrointestinal System Clinical Decision Making",
+    "module": "DPR",
+    "tags": "Lecture #4",
+    "path": "content/json/gi4.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi5",
+    "title": "Lecture #5: Histology of the Upper GI System",
+    "module": "Histology",
+    "tags": "Lecture #5",
+    "path": "content/json/gi5.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi6",
+    "title": "Lecture #6: Physiology of Oropharynx and Esophagus",
+    "module": "Physiology",
+    "tags": "Lecture #6",
+    "path": "content/json/gi6.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi7",
+    "title": "Lecture #7: Physiology of the Stomach",
+    "module": "Physiology",
+    "tags": "Lecture #7",
+    "path": "content/json/gi7.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi8",
+    "title": "Lecture #8: Pathology of the Oropharyngeal Region",
+    "module": "Pathology",
+    "tags": "Lecture #8",
+    "path": "content/json/gi8.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi9",
+    "title": "Lecture #9: Esophageal and Gastric Neoplasms",
+    "module": "Pathology",
+    "tags": "Lecture #9",
+    "path": "content/json/gi9.file.js",
+    "readingTime": 16
+  },
+  {
+    "id": "gi10",
+    "title": "Lecture #10: Disorders of Esophageal Function",
+    "module": "Clinical",
+    "tags": "Lecture #10",
+    "path": "content/json/gi10.file.js",
+    "readingTime": 14
+  },
+  {
+    "id": "gi11",
+    "title": "Lecture #11: Peptic Ulcer, Gastritis and Related Conditions",
+    "module": "Clinical Medicine",
+    "tags": "Lecture #11",
+    "path": "content/json/gi11.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi12",
+    "title": "Lecture #12: Pharmacologic Agents for Gastric Acidity, PUD and GERD",
+    "module": "Pharmacology",
+    "tags": "Lecture #12",
+    "path": "content/json/gi12.file.js",
+    "readingTime": 16
+  },
+  {
+    "id": "gi13",
+    "title": "Lecture #13: Histology: Liver, Gallbladder and Pancreas",
+    "module": "Histology",
+    "tags": "Lecture #13",
+    "path": "content/json/gi13.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi14",
+    "title": "Lecture #14: Physiology of the Liver",
+    "module": "Physiology",
+    "tags": "Lecture #14",
+    "path": "content/json/gi14.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi15",
+    "title": "Lecture #15: Heme Metabolism and Jaundice",
+    "module": "Biochemistry",
+    "tags": "Lecture #15",
+    "path": "content/json/gi15.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi16",
+    "title": "Lecture #16: Physiology of Exocrine Pancreas",
+    "module": "Physiology",
+    "tags": "Lecture #16",
+    "path": "content/json/gi16.file.js",
+    "readingTime": 11
   }
 ]);
