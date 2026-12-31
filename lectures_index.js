@@ -2758,5 +2758,53 @@ window.receiveLectureIndex([
     "tags": "Lecture #163",
     "path": "content/json/cv163.file.js",
     "readingTime": 13
+  },
+  {
+    "id": "gi4",
+    "title": "Lecture #4: Gastrointestinal System Clinical Decision Making",
+    "module": "DPR",
+    "tags": "Lecture #4",
+    "path": "content/json/gi4.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi5",
+    "title": "Lecture #5: Histology of the Upper GI System",
+    "module": "Histology",
+    "tags": "Lecture #5",
+    "path": "content/json/gi5.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi6",
+    "title": "Lecture #6: Physiology of Oropharynx and Esophagus",
+    "module": "Physiology",
+    "tags": "Lecture #6",
+    "path": "content/json/gi6.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi7",
+    "title": "Lecture #7: Physiology of the Stomach",
+    "module": "Physiology",
+    "tags": "Lecture #7",
+    "path": "content/json/gi7.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi8",
+    "title": "Lecture #8: Pathology of the Oropharyngeal Region",
+    "module": "Pathology",
+    "tags": "Lecture #8",
+    "path": "content/json/gi8.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi9",
+    "title": "Lecture #9: Esophageal and Gastric Neoplasms",
+    "module": "Pathology",
+    "tags": "Lecture #9",
+    "path": "content/json/gi9.file.js",
+    "readingTime": 16
   }
 ]);
