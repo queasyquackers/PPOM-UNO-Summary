@@ -1,0 +1,533 @@
+{
+  "techniques": [
+    {
+      "name": "V-spread of the OM suture",
+      "family": "Head & neck",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19",
+        "GI26",
+        "GI17"
+      ],
+      "move": "Index finger on the mastoid, middle finger on the occiput; the other hand sends a light fluid wave from the diagonally opposite side until it stops bouncing back",
+      "use": "Opens the jugular foramen for venous outflow and CN IX-XI; if time is short, do at least this before draining the head",
+      "caution": "A DIRECT technique: it opens the joint line behind the ear rather than following ease"
+    },
+    {
+      "name": "Transverse sinus drainage",
+      "family": "Head & neck",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Supine, head resting on your finger pads laid across the superior nuchal line; wait for both sides to soften",
+      "use": "The book's first contact in the sequence, once thoracic inlet, neck, OA and OM suture are open"
+    },
+    {
+      "name": "Confluence of sinuses drainage",
+      "family": "Head & neck",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Supine, middle fingers under the inion carrying the head's weight until the tissue softens",
+      "use": "Four dural channels meet under this single bony landmark"
+    },
+    {
+      "name": "Occipital sinus drainage",
+      "family": "Head & neck",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Fingers 2-4 of both hands meet in the midline between the inion and the foramen magnum; wait for softening",
+      "use": "Posterior midline channel that runs with the falx cerebelli; the Ettlinger video starts here"
+    },
+    {
+      "name": "Superior sagittal sinus drainage",
+      "family": "Head & neck",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Crossed thumbs gently separate the midline suture, advancing a finger's breadth from lambda to bregma as it softens",
+      "use": "Drains the channel in the upper edge of the falx cerebri, after the back of the head is done"
+    },
+    {
+      "name": "Anterior (metopic) sagittal drainage",
+      "family": "Head & neck",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Fingers 2-4 of both hands along the midline of the forehead, working down to the brow ridge",
+      "use": "The LAST contact in the venous sequence, after the crown of the head has softened"
+    },
+    {
+      "name": "OA decompression",
+      "family": "Head & neck",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17",
+        "GI26",
+        "GI19"
+      ],
+      "use": "Frees the joint between skull and C1, where dura, small deep muscles and vagal tone meet; done BEFORE cranial strain patterns"
+    },
+    {
+      "name": "Suboccipital inhibition & release",
+      "family": "Head & neck",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26",
+        "GI17"
+      ],
+      "move": "Sustained soft-tissue pressure on the small muscles just below the skull until they let go",
+      "use": "Spasm there squeezes the greater and lesser occipital nerves; also used to normalize vagal tone"
+    },
+    {
+      "name": "Temporal bone balancing",
+      "family": "Head & neck",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI2",
+        "GI26"
+      ],
+      "use": "Dizziness from left-right mismatch, facial canal congestion, or a poorly draining eustachian tube",
+      "caution": "Confirm both sides are even before the patient stands, or they may get dizzy and fall"
+    },
+    {
+      "name": "Cervical OMT for dizziness",
+      "family": "Head & neck",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2",
+        "GI1"
+      ],
+      "use": "Corrects bad position signals after whiplash, when hearing is intact",
+      "caution": "Never hyperextend the upper segments: the vertebrobasilar supply to the balance system is fragile"
+    },
+    {
+      "name": "Palatine treatment",
+      "family": "Head & neck",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "use": "V2 facial pain: this small bone at the nerve's first bend takes up and gives slack as the maxilla turns"
+    },
+    {
+      "name": "Sphenopalatine ganglion stimulation",
+      "family": "Head & neck",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "use": "Severe inflammation of the deepest paranasal sinus with dizziness: boosts parasympathetic tone to clear secretions"
+    },
+    {
+      "name": "Epley maneuver (particle repositioning)",
+      "family": "Head & neck",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "use": "Returns loose otoconia to the vestibule; can also be taught for home use",
+      "caution": "Underused mainly for lack of skill, not doubt; meclizine does not replace it"
+    },
+    {
+      "name": "Trigger point treatment",
+      "family": "Head & neck",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17",
+        "GI27"
+      ],
+      "move": "Stretch while applying cold spray, hold inhibitory pressure, or inject",
+      "use": "A spot that sends pain SOMEWHERE ELSE when pressed, such as the upper trapezius"
+    },
+    {
+      "name": "Sternocleidomastoid treatment",
+      "family": "Head & neck",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26"
+      ],
+      "use": "This tight neck muscle pulls on the mastoid and can disturb drainage of the ear on that side",
+      "caution": "Muscle energy only in an older child or adult who can follow instructions; BLT for the 5-year-old"
+    },
+    {
+      "name": "Cranial strain pattern treatment (SBS)",
+      "family": "Head & neck",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17",
+        "GI26"
+      ],
+      "use": "Mobility of the sphenoid-occiput junction, for headache or a compressed skull base in a child with ear disease",
+      "caution": "Comes AFTER the thoracic inlet, OA and OM suture have been treated"
+    },
+    {
+      "name": "Galbreath technique",
+      "family": "Jaw & ear",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26",
+        "GI2"
+      ],
+      "move": "A pumping motion that opens and closes the eustachian tube",
+      "use": "Middle ear fluid: parents do it 4 times a day, and at each diaper change in a younger child when a cold begins"
+    },
+    {
+      "name": "Cervical counterstrain for the eustachian tube",
+      "family": "Jaw & ear",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "use": "Jones tender points in the neck that help both find and treat poor middle ear ventilation"
+    },
+    {
+      "name": "Masseter counterstrain",
+      "family": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "use": "Tender points over the cheek's clenching muscle in jaw pain and tooth grinding",
+      "caution": "There may be more or fewer than two points, on one or both sides; watch for a blink or grimace as you palpate"
+    },
+    {
+      "name": "AC1 counterstrain",
+      "family": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "move": "Find tender spots at the C1 transverse process and, at the same height, behind the ramus of the mandible",
+      "use": "Anterior neck points so near the TMJ that every jaw complaint deserves a check of them"
+    },
+    {
+      "name": "Jaw motion screen",
+      "family": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "move": "Seated, active opening: measure between the incisors, finger pads over both joints, and watch the path of the lower teeth",
+      "use": "First visit for TMJ pain: about 40 mm and a straight vertical line are normal; also check OA to C3"
+    },
+    {
+      "name": "Diagnostic OMT trial",
+      "family": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "move": "Treat the tight masseter or referring spot, then reassess the symptoms",
+      "use": "Relief means that structure was probably contributing",
+      "caution": "No quick relief does not clear the structure; more treatment may be needed. It never replaces other workup"
+    },
+    {
+      "name": "MFR of the pubic symphysis",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "move": "Supine; thenar eminences on either side of the front pelvic joint, thumbs up and forward; firm, slow rocking or hold until mild oscillations appear",
+      "use": "Uneven pull of adductors, rectus fascia and pelvic diaphragm at the front of the pelvis",
+      "caution": "Direct force LESSENS the asymmetry, indirect exaggerates it: push a high right bone down for direct"
+    },
+    {
+      "name": "Sacral rocking",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45",
+        "GI17"
+      ],
+      "move": "Prone; heel of the cephalad hand on the base, fingers to the coccyx, other hand on top; straight elbows follow the breath for several minutes",
+      "use": "Painful periods, pelvic congestion and SI dysfunction",
+      "caution": "Not with undiagnosed pelvic pain or pelvic malignancy"
+    },
+    {
+      "name": "Lumbar diskogenic FPR",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "move": "Prone, pillow under the abdomen, thigh across your legs; raise your heel, push your knee out, turn the leg to the floor; release in 3-5 seconds",
+      "use": "Pain shooting down the leg from a herniation or a narrowed canal, or pain left after laminectomy",
+      "caution": "One finger stays on the herniation site, so you add lift, traction and rotation only until each is felt there"
+    },
+    {
+      "name": "SI articulation",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "move": "Supine; stand opposite the bad side and pin the ASIS NEAREST you; compress through the far flexed thigh, then adduct and flex, abduct, extend until the heel meets the table",
+      "use": "General mobilization of ilium on sacrum, as in sciatica from that joint; not tied to one sacral diagnosis",
+      "caution": "Keep the hold on the ASIS of the side you are NOT treating the whole time"
+    },
+    {
+      "name": "Muscle energy Patrick's figure four",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "use": "Tight adductors that weaken the abduction step while you circle the thigh to free the SI joint"
+    },
+    {
+      "name": "Sacral C HVLA",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "move": "Supine; slide the pelvis right to left, sidebend the trunk right, fix the right ASIS, then thrust by turning the trunk further left",
+      "use": "Right-on-left backward torsion or a right unilateral extension: moves the stuck right base forward",
+      "caution": "Do not lose the right sidebending as you rotate; mirror every step for the opposite torsion"
+    },
+    {
+      "name": "MFR of the sacrum (Ward)",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Prone; one hand across the PSISs, the other along the bone's long axis; rock and glide to diagnose, then hold at ease or at the barrier",
+      "use": "Restores the base's relation to L4-L5 and the iliolumbar ligaments in headache, constipation or postoperative stasis"
+    },
+    {
+      "name": "SI decompression, joint-line version",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Supine; BOTH sets of finger pads just medial to the PSIS; lean back slowly with straight arms, take up slack as it releases",
+      "use": "Slow traction on one side of the pelvis to reach S2-S4 and the spinal dura, with both hands along the same joint",
+      "avoid": {
+        "move": [
+          "SI decompression, sit-bone version"
+        ]
+      }
+    },
+    {
+      "name": "SI decompression, sit-bone version",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Supine; one hand medial to the PSIS, the other just medial to the ischial tuberosity; lean back slowly with straight arms",
+      "caution": "Explain the lower hand contact to the patient first"
+    },
+    {
+      "name": "ASIS compression test",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "move": "Supine; press the front hip points toward the back joints and compare resistance side to side",
+      "use": "Picks the side before traction, and is repeated after it: freer means success"
+    },
+    {
+      "name": "Pelvic floor & sacral treatment in a child",
+      "family": "Pelvis & sacrum",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43"
+      ],
+      "move": "Treat the lower diaphragm and tailbone region with the patient sitting on a parent's lap",
+      "use": "Chronic constipation of early life; stool often follows within minutes to hours"
+    },
+    {
+      "name": "Supine rib raising",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45",
+        "GI26"
+      ],
+      "move": "Seated beside the patient, finger pads near the costotransverse joints on the near side; lean elbows down, lift, and draw the pads toward you",
+      "use": "Stretches paravertebral tissue laterally; at 11 and 12 it also helps release the diaphragm"
+    },
+    {
+      "name": "Doming of the diaphragm (supine)",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45",
+        "GI17"
+      ],
+      "move": "Face up, knees bent; thumbs just below the xiphoid press back and slightly up on exhalation, then HOLD on inhalation",
+      "use": "Better excursion for breathing and lymph, reached from the front; the crura and arches need separate work"
+    },
+    {
+      "name": "MFR of the scapula",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "move": "Side-lying, facing you; one hand over the shoulder to the superior medial angle, the other under the arm to the inferior border; hold 20-60 seconds",
+      "use": "Tight levator and rhomboid insertions",
+      "caution": "Direct works best here; add full inhalation held 5-10 seconds, then follow to the new barrier"
+    },
+    {
+      "name": "Thoracic inlet release",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26",
+        "GI17",
+        "GI19"
+      ],
+      "move": "MFR or BLT of clavicle, first rib, upper chest vertebrae and the fascia between them",
+      "use": "The final gate: all fluid leaving the head and ear passes here, so it is opened first"
+    },
+    {
+      "name": "Sigmoid mesenteric lift",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "move": "Raise the left lower bowel along an OBLIQUE line, about 45 degrees",
+      "use": "Unkinks a diagonal root on the back wall where lymph is trapped"
+    },
+    {
+      "name": "Cecal mesenteric lift",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "move": "Raise the first part of the colon along a HORIZONTAL line of attachment",
+      "use": "Frees lymph at a level, crosswise root on the back wall"
+    },
+    {
+      "name": "Drawing the stomach down",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "move": "Find the strain under the diaphragm and ease the organ caudally",
+      "use": "Reflux or hiatal hernia: lines the weak inner sphincter up again with the crural sling"
+    },
+    {
+      "name": "Posterior diaphragm treatment",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "use": "Crura and lumbocostal arches, the fulcrum of a deep breath; the last rib is the handle for judging them",
+      "caution": "These attachments lie in front of the spine; fingers tucked under the costal margin never reach them"
+    },
+    {
+      "name": "Gentle thoracic pump",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26"
+      ],
+      "use": "The FINISHING lymphatic step for a child with an ear infection, once inlet and diaphragm are free",
+      "caution": "Keep the compressions light in a child, and save this for last"
+    },
+    {
+      "name": "Psoas treatment",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26",
+        "GI44",
+        "GI43"
+      ],
+      "use": "Frees the diaphragm from below through the medial arch, from lesser trochanter and hip upward"
+    },
+    {
+      "name": "T1-T4 reflex treatment",
+      "family": "Diaphragm, ribs & lymph",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26",
+        "GI27"
+      ],
+      "move": "BLT or paraspinal inhibition over boggy upper back tissue",
+      "use": "The neurologic-model target in an ear infection; also calms sympathetic tone to the jaw"
+    },
+    {
+      "name": "Occipital condylar release",
+      "family": "Newborn & child",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18"
+      ],
+      "use": "Poor latch from CN XII squeezed between unfused parts of bone; the suck can improve while you work"
+    },
+    {
+      "name": "Suck assessment",
+      "family": "Newborn & child",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18"
+      ],
+      "move": "Place a finger in the baby's mouth and feel how the tongue draws back",
+      "use": "Detects a weak or biting feed that is often missed unless the mother reports trouble"
+    },
+    {
+      "name": "Core-link hold",
+      "family": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "move": "One hand under the occiput and one under the sacrum, following the motion already present",
+      "use": "Treats both ends of the newborn's dura at once, often while the baby feeds"
+    },
+    {
+      "name": "Direct spreading & decompression",
+      "family": "Newborn & child",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43",
+        "GI26"
+      ],
+      "use": "The preferred style before age 6, while tissues are pliable; after that, indirect work is also an option"
+    },
+    {
+      "name": "Tummy time",
+      "family": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "move": "Awake and prone with every diaper change, not five minutes once a day",
+      "use": "Limits a flat or turned head and strengthens the core before crawling",
+      "caution": "Only while awake; sleep stays on the back"
+    },
+    {
+      "name": "Helmet therapy",
+      "family": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "move": "A worn shell restricts growth in some areas so that flatter ones catch up",
+      "use": "Usually offered for SEVERE skull asymmetry, mostly for appearance",
+      "caution": "While it is worn, hands-on treatment continues but is less rigorous"
+    }
+  ]
+}

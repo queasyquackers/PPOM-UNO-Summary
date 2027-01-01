@@ -1,0 +1,65 @@
+# B plan: item | nearest differential | separating feature
+- Cleft palate | esophageal atresia / feeding trouble | visible midline gap, nasal milk, ear infections
+- Thyroglossal duct cyst | neck node, dermoid | midline, moves with swallowing, thyroid remnants in wall
+- Peritonsillar abscess | diphtheria, strep | one-sided bulge, uvula pushed over, pus on needle; drain
+- Pharyngeal diphtheria | peritonsillar abscess, strep | unvaccinated, gray adherent film, heart block
+- Oropharyngeal squamous papilloma | HPV carcinoma | <1 cm frond, years stable, no atypia
+- Oral leukoplakia | erythroplakia, thrush | white, will not scrape, thick keratin
+- Oral erythroplakia | leukoplakia | red, flat, no surface keratin, full-thickness atypia
+- HPV carcinoma | keratinizing SCC, lymphoma | nonsmoker, neck node first, p16+, no keratin
+- Keratinizing SCC oral cavity | leukoplakia, HPV ca | smoker+drinker, ulcer, whorls of keratin, invasion
+- NHL | HPV ca | discohesive large CD20+ lymphocytes, no squamous nests
+- Mucoepidermoid | adenoid cystic | three cell types with mucus cysts
+- Adenoid cystic | mucoepidermoid | nerve tracking, numb/pain, late recurrence
+- Sjogren | sialadenitis | dry eyes + mouth, bilateral parotid
+- GERD | MI mimic, functional dyspepsia (C) | burning lying down, no alarm signs, normal ECG
+- MI mimicking reflux (added, GI12) | GERD | vascular risks, ECG/troponin
+- Achalasia | spasm, stricture, scleroderma | solids+liquids, years, high LES pressure no relaxation
+- Diffuse esophageal spasm | hypercontractile | intermittent, simultaneous waves
+- Hypercontractile (nutcracker) | spasm | orderly waves, amplitude too high, pain dominates
+- Scleroderma esophagus | achalasia | skin, LOW LES pressure, upper third spared
+- Zenker | achalasia | old food hours later, pouch above cricopharyngeus
+- Peptic stricture | adenocarcinoma, caustic stricture | decades of burning, smooth, no cancer on biopsy
+- Schatzki ring | food impaction, EoE | intermittent, thin shelf at junction, no reflux history
+- Web + iron deficiency | Schatzki, SCC | proximal anterior shelf, ferritin low
+- EoE | Schatzki | young atopic man, biopsy counts
+- Mallory-Weiss | Boerhaave, varices | blood, no air
+- Boerhaave | Mallory-Weiss, perforated ulcer | air in neck/mediastinum after vomiting
+- Varices | Mallory-Weiss, ulcer bleed | liver disease features, no retching
+- Barrett | GERD, adenocarcinoma | metaplasia, no invasion
+- Adenocarcinoma esophagus | SCC, stricture | distal, glands, reflux
+- SCC esophagus | adenocarcinoma | middle third, tobacco/alcohol, keratin
+- Alkali ingestion | acid ingestion | drain cleaner, deep wall injury, liquefied; stridor
+- Acid ingestion | alkali | firm dark crust, antral pooling, pylorus shut
+- Caustic stricture | peptic stricture | weeks-months after ring-shaped burn
+- Food impaction | Schatzki, EoE | acute complete block now, drooling
+- Battery lodged in esophagus | coin, battery past pylorus | disc at cricopharyngeus, symptomatic
+- Battery past pylorus (split) | lodged battery | no symptoms, disc beyond stomach, watch
+- Aorto-esophageal fistula | varices, lodged battery | weeks after removal, massive bleed
+- Duodenal ulcer | gastric ulcer | food relieves, night pain
+- Gastric ulcer | duodenal ulcer, NSAID gastropathy | food worsens, deep crater, biopsy
+- Ulcer hemorrhage | varices, Mallory-Weiss, GIST | ulcer pain history, visible vessel
+- Perforation | penetration, peritonitis (C) | sudden, rigid, free air
+- Penetration | acute pancreatitis (E) | ulcer pain becomes constant to back, posterior crater
+- Gastric outlet obstruction | gastroparesis, SBO | pyloric scar, alkalosis, sloshing
+- H. pylori gastritis | duodenal/gastric ulcer, NSAID gastropathy | no crater, antral neutrophils+lymphocytes, curved rods
+- Autoimmune gastritis | ZES, H. pylori gastritis | body/fundus, high gastrin with HIGH pH, B12 low
+- NSAID gastropathy | gastric ulcer | shallow erosions, little inflammation
+- Curling | Cushing ulcer | burn, hypovolemia, ischemia
+- Cushing ulcer | Curling | head injury, vagal acid
+- ZES | duodenal ulcer, autoimmune gastritis | many refractory ulcers + diarrhea, gastrin high with LOW pH
+- Menetrier | ZES, protein-losing gut | giant folds, low albumin, little acid
+- Intestinal-type ca | diffuse | mass, glands, atrophic gastritis
+- Diffuse-type ca | intestinal, MALT | stiff wall, single cells, young
+- MALT | H. pylori gastritis, diffuse ca | monomorphic small B cells, antibiotics cure
+- Gastric NET | GIST | multiple small, chromogranin, atrophic gastritis
+- Carcinoid syndrome | IBS-D, VIPoma | flushing, wheeze, right valves, liver masses
+- GIST | gastric NET | single large submucosal, spindle, CD117
+- Fundic gland polyps | hyperplastic | PPI, parietal/chief, no inflammation
+- Hyperplastic polyp | fundic, adenoma | foveolar, inflamed
+- Gastric adenoma | hyperplastic | antrum, dysplasia
+- Gastroparesis | outlet obstruction, bezoar | long diabetes, no blockage, slow emptying
+- Bezoar | gastroparesis, outlet obstruction | eats indigestible matter, mobile mass
+- CINV | NVP | 24 h after cisplatin
+- NVP | CINV, motion | 8 weeks, mild
+- Motion sickness | CINV | passenger, stops on land

@@ -1,0 +1,10 @@
+- HBV window marker: GI21 recording says "pre-core"; slide = IgM anti-HBc. Cards use IgM core.
+- Biliary atresia, withdrawal, ascites, HRS, HPS management: standard care, lecture silent.
+- GI22 ranks alcohol first for acute pancreatitis; GI24/GI20 gallstones first. No card depends on rank.
+- GI22 early CT / GI24 CT after 48-72 h: cards follow GI24.
+- PSC IgM (GI22) left out; p-ANCA used (both lectures).
+- Serous cystadenoma site and IPMN sex conflict within GI20: site omitted; IPMN patient male per lecturer.
+- Pseudocyst 6 cm/6 wk rule dated: card uses symptoms/infection/growth.
+- CDKN2A 30% (GI20) is low: percentage omitted.
+- FNH "most common in adult women", hemangioma enhancement = standard imaging, lecture silent.
+- GI38 slide "APOB defect" vs MTTP: MTTP used.

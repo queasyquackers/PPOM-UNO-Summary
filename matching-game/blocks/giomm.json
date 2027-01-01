@@ -1,0 +1,145 @@
+{
+  "title": "Canals, Cradles &amp; Colons",
+  "description": "GI Block OMM matching game — cranial nerves, autonomic levels, techniques, mechanisms, the five models and clinical correlates.",
+  "issue": "Block VIII · OMM",
+  "slogan": "OMM Lectures GI1&ndash;GI45",
+  "footer": "Built from GI Block OMM lectures (GI1, GI2, GI17, GI18, GI19, GI26, GI27, GI43, GI44, GI45; GI3 has no files and is not included) &middot; verify against source material",
+  "store": "mggiomm",
+  "data": "giomm/matching_data.json",
+  "out": "gi_omm_matching_game.html",
+  "cats": {
+    "nerves": {
+      "label": "Nerves",
+      "anchorLabel": "Nerve",
+      "attrs": [
+        {
+          "field": "exit",
+          "label": "Where it gets caught"
+        },
+        {
+          "field": "deficit",
+          "label": "What goes wrong"
+        },
+        {
+          "field": "treat",
+          "label": "What to treat"
+        }
+      ]
+    },
+    "levels": {
+      "label": "Autonomic Map",
+      "anchorLabel": "Organ / region",
+      "attrs": [
+        {
+          "field": "sympathetic",
+          "label": "Sympathetic"
+        },
+        {
+          "field": "parasympathetic",
+          "label": "Parasympathetic"
+        },
+        {
+          "field": "clue",
+          "label": "Reflex clue"
+        }
+      ]
+    },
+    "techniques": {
+      "label": "Techniques",
+      "anchorLabel": "Technique",
+      "filter": {
+        "field": "family",
+        "label": "Families",
+        "summary": "Filter by technique family",
+        "order": [
+          "Head & neck",
+          "Jaw & ear",
+          "Pelvis & sacrum",
+          "Diaphragm, ribs & lymph",
+          "Newborn & child"
+        ]
+      },
+      "attrs": [
+        {
+          "field": "move",
+          "label": "How it's done"
+        },
+        {
+          "field": "use",
+          "label": "What it's for"
+        },
+        {
+          "field": "caution",
+          "label": "Cautions"
+        }
+      ]
+    },
+    "concepts": {
+      "label": "Mechanisms",
+      "anchorLabel": "Concept",
+      "filter": {
+        "field": "kind",
+        "label": "Topics",
+        "summary": "Filter by topic",
+        "order": [
+          "Cranial & dura",
+          "Headache & dizziness",
+          "Jaw & ear",
+          "Newborn & child",
+          "Gut reflexes & lymph",
+          "Pelvis & sacrum"
+        ]
+      },
+      "attrs": [
+        {
+          "field": "fact",
+          "label": "Key fact"
+        },
+        {
+          "field": "why",
+          "label": "Why it matters"
+        }
+      ]
+    },
+    "models": {
+      "label": "Five Models",
+      "anchorLabel": "Model",
+      "attrs": [
+        {
+          "field": "dizzy",
+          "label": "Dizzy patient"
+        },
+        {
+          "field": "headache",
+          "label": "Headache patient"
+        },
+        {
+          "field": "ear",
+          "label": "Child with ear infection"
+        },
+        {
+          "field": "gut",
+          "label": "GI patient"
+        }
+      ]
+    },
+    "correlates": {
+      "label": "Clinical Correlates",
+      "anchorLabel": "Diagnosis",
+      "attrs": [
+        {
+          "field": "presentation",
+          "label": "Presentation"
+        },
+        {
+          "field": "exam",
+          "label": "Findings & mechanism"
+        },
+        {
+          "field": "omt",
+          "label": "Osteopathic plan"
+        }
+      ]
+    }
+  }
+}

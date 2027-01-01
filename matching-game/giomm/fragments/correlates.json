@@ -1,0 +1,484 @@
+{
+  "correlates": [
+    {
+      "name": "Trigeminal neuralgia (V2)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "presentation": "A 60-year-old man has had stabbing right cheek pain for 8 months, set off by chewing. A dentist pulled one abscessed upper tooth and then four more on that side; each extraction made the pain worse. Facial strength and hearing are normal.",
+      "exam": "Palatine dysfunction, with the maxilla strained by the extractions; check the temporal bone too",
+      "omt": "Treat palatine, maxilla and temporal bone to restore even tension on the nerve; medication only dampens the pain"
+    },
+    {
+      "name": "Bell palsy",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "presentation": "A 35-year-old woman had an ear infection last week. This morning coffee runs out of the left side of her mouth, and she cannot close her left eye or wrinkle the left forehead. Arms, legs and speech are normal.",
+      "exam": "Fluid and inflammation compress a nerve inside a tight, vein-filled passage in the temporal bone",
+      "omt": "Drain first at OA, upper neck, SCM and cervical fascia, then restore temporal bone motion, which adds much more than the neck alone"
+    },
+    {
+      "name": "Medial strabismus (CN VI entrapment)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI19"
+      ],
+      "presentation": "A 1-year-old's right eye has turned toward his nose for 2 months. It follows a toy up, down and inward but stops at the midline when the toy moves to his right. Pupils are equal and the lids are normal.",
+      "exam": "Restricted temporal bone and a tense tentorium, with a nerve caught beneath a dural band",
+      "omt": "Temporal bone and tentorial tension, after a standard eye and neurologic evaluation of the new deviation"
+    },
+    {
+      "name": "Traumatic anosmia",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "presentation": "A 44-year-old woman fainted, fell straight backward and fractured her occiput. Three months later her headaches are easing, but coffee, smoke and perfume have no scent at all. Her nose is clear and she has had no infection.",
+      "exam": "The skull stopped while the brain kept moving, shearing fine nerve roots at the cribriform plate",
+      "omt": "Treatment helped the headaches, but the lost sense did not come back"
+    },
+    {
+      "name": "Post-viral smell loss",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "presentation": "A 29-year-old man had fever, cough and a badly blocked nose 6 weeks ago. He has recovered, but food is bland and he cannot detect burnt toast. He has had no head injury, and his MRI is normal.",
+      "exam": "Swelling in the tight openings of the ethmoid, worse if internally rotated frontals crowd its notch",
+      "omt": "Improve drainage through the frontals and ethmoid; the lecturer believes this helped some patients recover"
+    },
+    {
+      "name": "Newborn sucking dysfunction (CN XII)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18"
+      ],
+      "presentation": "A 4-day-old born after a long second stage bites at the breast and tires without drawing much milk. The frenulum is normal and the tongue lifts freely to the palate, but the tongue feels stiff and pushes an examiner's finger out.",
+      "exam": "Compressed occipital condyles narrow the gap between two unfused parts of the occiput",
+      "omt": "Gentle condylar release, feeling the feed improve under your hands"
+    },
+    {
+      "name": "Ankyloglossia",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "presentation": "A 10-day-old chomps at the breast, and his mother has cracked, bleeding nipples and falling milk supply. When he cries, the tip of his tongue stays low and notched, held to the floor of his mouth by a short band.",
+      "exam": "A mechanical tether, not a nerve, keeps the tongue from reaching the palate; look for an upper lip tie too",
+      "omt": "ENT for release when needed, with lactation support; treat suck and swallow around it"
+    },
+    {
+      "name": "Infant torticollis",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18",
+        "GI1"
+      ],
+      "presentation": "A 6-week-old feeds well at the left breast but fusses at the right. She lies with her head tilted to one side, and her parents cannot coax her to turn the other way. Reflexes, hips and eye movements are normal.",
+      "exam": "Tight SCM or trapezius from CN XI irritation, or a shifted occiput and temporal bone moving the mastoid attachment",
+      "omt": "OA and OM suture first, not the muscle alone, plus repositioning and tummy time"
+    },
+    {
+      "name": "Infant reflux (spitting up)",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18",
+        "GI44",
+        "GI1"
+      ],
+      "presentation": "A 5-week-old boy brings up milk effortlessly after most bottles of 6 oz. He gags easily and hiccups often. He is gaining weight, his belly is soft, and the vomit is never green or forceful.",
+      "exam": "Vagal irritation at the jugular foramen and diaphragm tension, on top of a less angled junction with the stomach",
+      "omt": "Cranial base and diaphragm, smaller feeds; forceful vomiting needs a surgical cause excluded first"
+    },
+    {
+      "name": "Colic, gastrointestinal type",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18",
+        "GI44"
+      ],
+      "presentation": "A 4-week-old girl draws up her legs and cries for about 3 hours most evenings. Her belly is round and full of gas, and she settles after passing wind. Birth was quick and easy. She is afebrile, fed and dry.",
+      "exam": "Findings at the occipital condyles and temporal bones, left lower ribs, diaphragm, sacrum and pelvic floor",
+      "omt": "Treat the vagus at the craniocervical junction and the lower thorax; ask about dairy and other sensitivities"
+    },
+    {
+      "name": "Colic, irritability type",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "presentation": "A 3-week-old boy delivered by vacuum after 30 hours of labor cries for about 3 hours a day. His belly is flat and soft, he passes stool normally and has no fever. Light, noise and handling all set him off.",
+      "exam": "Irritated central nervous system and its membranes, with cranial strain from the birth",
+      "omt": "Gentle cranial treatment, after fever, hunger and a wet diaper are ruled out; nothing is seriously wrong"
+    },
+    {
+      "name": "Positional plagiocephaly",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "presentation": "A 4-month-old who sleeps on her back has a skull that is flat at the right rear and left front when viewed from above. The joint lines feel open and mobile. She is meeting her milestones.",
+      "exam": "Parallelogram shape of a lateral strain; joint lines may overlap but are not fused",
+      "omt": "Treat within the first 6 months, with tummy time at every diaper change; keep her on her back for sleep"
+    },
+    {
+      "name": "Craniosynostosis",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "presentation": "A 5-month-old's head has become steadily more misshapen despite repositioning. A firm ridge runs along one side between the frontal and parietal bones, and nothing there moves. Head growth is slowing.",
+      "exam": "One or more sutures closed early; imaging tells true fusion from overlap",
+      "omt": "Neurosurgeon and x-ray or CT first; manual treatment is only an adjunct, because brain development is at stake"
+    },
+    {
+      "name": "Cervicogenic dizziness",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "presentation": "A 68-year-old man was hit from behind at a red light 6 weeks ago. Since then the room whirls for seconds to 2 hours when he moves his head, and his right upper neck is stiff. Hearing is normal for age, and BP is steady on standing.",
+      "exam": "Suboccipital and right upper cervical tenderness; eyes jerk when the body is turned under a still head",
+      "omt": "Resolving the neck's somatic dysfunction is the treatment of choice, because it corrects the faulty position signals; do not hyperextend it"
+    },
+    {
+      "name": "Benign paroxysmal positional vertigo",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "presentation": "A 61-year-old woman has 20-second bursts of spinning each time she rolls to her right in bed or looks up at a shelf. Between spells she is well. Hearing is normal, and she has had no injury, infection or headache.",
+      "exam": "Otoconia out of place in the inner ear",
+      "omt": "The Epley maneuver to return particles to the vestibule, taught for home use; meclizine and diazepam are not effective"
+    },
+    {
+      "name": "Meniere disease",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "presentation": "A 47-year-old woman has had five attacks of spinning in a year, each lasting about 3 hours with a roaring, full left ear. An audiogram now shows low-pitched loss on that side. Brain MRI is normal.",
+      "exam": "Excess fluid and congestion in the inner ear",
+      "omt": "Cranial treatment has had some success; suppressants only during attacks, and betahistine did no better than placebo"
+    },
+    {
+      "name": "Stroke presenting as dizziness",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "presentation": "A 72-year-old man with hypertension became unsteady 2 hours ago. His right arm overshoots a target, his speech is slurred and he sees double. He has no neck pain, and his symptoms do not change with head position.",
+      "exam": "Neurologic signs point to a lesion in the central nervous system",
+      "omt": "No manipulation now: unsteadiness with other neurologic signs needs urgent imaging",
+      "avoid": {
+        "omt": [
+          "Subarachnoid hemorrhage",
+          "Giant cell arteritis"
+        ]
+      }
+    },
+    {
+      "name": "Drug ototoxicity",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "presentation": "A 58-year-old woman on day 12 of an IV antibiotic for a resistant gram-negative infection feels the floor sway and cannot walk in the dark. Both ears hear poorly at high pitch. Neck motion is full and painless.",
+      "exam": "Permanent harm to both inner ears from an aminoglycoside; aspirin's effect would fade after stopping",
+      "omt": "Review every medication and stop the culprit; build on vision and position sense"
+    },
+    {
+      "name": "Tension-type headache",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "presentation": "A 33-year-old accountant has dull pressure around her whole head for about 5 hours on most workdays. Light and noise do not bother her, she eats normally and she keeps working. She sleeps 5 hours a night.",
+      "exam": "Sensitized muscles and fascia around the skull, added strain at the atlantoaxial joint, poor sleep",
+      "omt": "Pericranial and upper neck muscles, posture and stress; NSAIDs or acetaminophen for the day, TCAs to prevent"
+    },
+    {
+      "name": "Migraine",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17",
+        "GI19"
+      ],
+      "presentation": "A 24-year-old woman has throbbing left-sided head pain lasting a full day, about twice a month, often before her period or after red wine. She vomits and lies in a dark, quiet room. Her mother has the same.",
+      "exam": "Irritated V1 fibers and dural vessels releasing CGRP and substance P; neurologic exam normal",
+      "omt": "Inlet, OA and OM first, then venous sinus drainage and sacrum; triptans acutely, log the triggers"
+    },
+    {
+      "name": "Cluster headache",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "presentation": "A 38-year-old man wakes at 2 a.m. with an hour of excruciating pain behind his right eye, nightly for 2 weeks. He paces the room. The right eye is red and watery, that nostril runs, and the right lid droops slightly.",
+      "exam": "V1 input switches on the superior salivatory nucleus, so CN VII drives the tearing and runny nose; the droopy lid is sympathetic loss",
+      "omt": "100% oxygen and sumatriptan now, verapamil to prevent; then balance T1-T5 and the skull base"
+    },
+    {
+      "name": "Cervicogenic headache",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "presentation": "A 52-year-old man with cervical disc disease has right-sided pain that starts below the skull and spreads to his forehead and eye for days. Looking over his shoulder brings it on. He has no nausea or watering eye.",
+      "exam": "Limited, tender C1-C3, whose input converges with facial pain fibers",
+      "omt": "Physical therapy including manual treatment is FIRST line; nerve block or muscle relaxer later"
+    },
+    {
+      "name": "Subarachnoid hemorrhage",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "presentation": "A 49-year-old woman is lifting a box when severe head pain reaches its peak within seconds. She has never had headaches. She vomits, grows drowsy and resists having her chin moved to her chest. Temperature is 98.6 F.",
+      "exam": "Abrupt, severe onset with altered consciousness: two red flags for a secondary cause",
+      "omt": "Hands off the neck: a sudden, worst-ever pain goes to emergency workup, not an OMT visit"
+    },
+    {
+      "name": "Giant cell arteritis",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "presentation": "A 74-year-old woman has 3 weeks of new right-sided head pain. Her scalp hurts when she combs her hair, her jaw tires halfway through a meal, and she has lost 8 lb. She has never had headaches before.",
+      "exam": "New headache after age 50 with systemic symptoms, from an inflamed artery rather than the jaw joint",
+      "omt": "New head pain after 50 with weight loss gets a prompt medical workup before any treatment of head, neck or TMJ",
+      "avoid": {
+        "omt": [
+          "Subarachnoid hemorrhage"
+        ]
+      }
+    },
+    {
+      "name": "Post-concussion headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17",
+        "GI19"
+      ],
+      "presentation": "A 17-year-old soccer player banged heads with another player 4 weeks ago. He still has daily head pain, feels unsteady and loses his place when reading. CT was normal, and his neurologic exam is now normal.",
+      "exam": "Whiplash-like strain with impaired C1-C3 position sense",
+      "omt": "OMT to head and neck once red flags are excluded; a controlled study showed improvement in both symptoms",
+      "avoid": {
+        "exam": [
+          "Cervicogenic dizziness"
+        ]
+      }
+    },
+    {
+      "name": "Acute otitis media",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26",
+        "GI43"
+      ],
+      "presentation": "A 5-year-old boy has 3 days of left ear pain, runny nose and temperature 101.6 F. Yellow fluid sits behind a dull, inflamed left eardrum that does not move. Tugging the ear is painless. An uncle who smokes moved in 2 years ago.",
+      "exam": "Boggy T1-T4, tender points at clavicle and C1, left temporal bone internally rotated, tight left SCM",
+      "omt": "Amoxicillin plus inlet, temporal bone, OM suture and Galbreath 4 times a day; smoke-free home, recheck about 10 days"
+    },
+    {
+      "name": "Otitis media with effusion",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2",
+        "GI26"
+      ],
+      "presentation": "A 6-year-old boy finished antibiotics for an ear infection 4 weeks ago. He has no pain or fever, but he turns up the television and seems clumsy. Clear amber fluid lies behind a retracted eardrum that barely moves.",
+      "exam": "Fluid left behind by a poorly opening eustachian tube, without active infection",
+      "omt": "Galbreath and care of the nasopharynx; added OMT may clear the fluid faster than standard care alone"
+    },
+    {
+      "name": "Pediatric obstructive apnea",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43"
+      ],
+      "presentation": "A 7-year-old boy is being evaluated for poor attention at school. He snores, sleeps restlessly with his mouth open and is hard to wake. His parents say he never gets up at night. His tonsils nearly touch.",
+      "exam": "Look for forward head, a narrow palate and nose blockage; arousals occur that parents never notice",
+      "omt": "Sleep study before settling on ADHD; osteopathic, pulmonary and orthodontic care together"
+    },
+    {
+      "name": "Jaw disk displacement without reduction",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "presentation": "A 31-year-old woman's jaw clicked for a year. Two days ago the clicking stopped, and she now opens only 22 mm, with her chin swinging to the right. There is no swelling, fever or injury, and an x-ray is normal.",
+      "exam": "The condyle stays BEHIND its cushion, so the joint is locked; MRI shows it best",
+      "omt": "Treat masticatory muscles, OA to C3 and temporal bones, rest the jaw, and reassess the response"
+    },
+    {
+      "name": "Bruxism",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "presentation": "A 42-year-old lawyer has aching cheeks on waking during a difficult trial. He chews gum all day. His molars are worn flat, his mouth opens 40 mm in a straight line without clicks, and pressing his cheeks makes him wince.",
+      "exam": "Hypertonic masseters with tender points; screen for anxiety and depression",
+      "omt": "Masseter counterstrain, self-massage and warm compresses; no gum or hard food; work on the anxiety that drives it"
+    },
+    {
+      "name": "Child with asthma",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43",
+        "GI1"
+      ],
+      "presentation": "A 9-year-old boy has coughed and wheezed for 2 days after a cold. RR is 30, and he uses his neck muscles and holds his mouth open. O2 sat is 95%, and he improves after an inhaler. His chest wall feels tight.",
+      "exam": "Restricted diaphragm makes the ribs work harder; facilitation at OA, jugular foramen and C2",
+      "omt": "Lower the work of breathing and free the thoracic cage, WEEKLY until it resolves, alongside usual care"
+    },
+    {
+      "name": "Constipation in a young child",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43",
+        "GI19"
+      ],
+      "presentation": "A 3-year-old girl has passed hard stool every 5 days since potty training began. She crosses her legs and hides when she feels the urge. She drinks mostly milk and refuses vegetables. Growth and leg reflexes are normal.",
+      "exam": "Diet history matters most; assess pelvic diaphragm and sacrum, whose S2-S4 fibers reach the distal colon",
+      "omt": "Water, fruit and vegetables, plus sacral and pelvic floor work on a parent's lap"
+    },
+    {
+      "name": "Metatarsus adductus",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43"
+      ],
+      "presentation": "A 13-month-old who began walking last month trips often. From below, the front of each foot curves toward the other while the heel is straight. Kneecaps and shins point forward, and the feet are flexible.",
+      "exam": "The turn is at the FOREFOOT, not at the tibia or femur",
+      "omt": "Tends to resolve with growth; barefoot time, toe pick-up games, and consider inserts"
+    },
+    {
+      "name": "Gastritis",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "A 36-year-old woman on prednisone for lupus has a week of aching between her shoulder blades. She has no belly pain, cough or injury. She asks for ibuprofen. ECG is normal, and pressing the tissue there brings on the ache.",
+      "exam": "T5-T9 reflex, more on the left: a visceral source rather than a strained back",
+      "omt": "Try an antacid or famotidine BEFORE an NSAID; a missed case came back perforated"
+    },
+    {
+      "name": "Pancreatitis with diabetic neuropathy",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "A 66-year-old man with diabetes for 25 years and numb feet has had a day of vomiting and severe upper belly pain. Lipase is 4,200 U/L, and CT shows a swollen gland behind the stomach. Pressing along his mid-back finds soft, painless tissue.",
+      "exam": "Almost no palpable reflex despite severe disease, because small unmyelinated fibers are damaged",
+      "omt": "Do not trust a quiet back in this patient; the same false negative hides a heart attack"
+    },
+    {
+      "name": "Postoperative ileus",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "Three days after repair of a perforated bowel through a long midline cut, a 59-year-old man is bloated and has passed no gas. Bowel sounds are absent. CT shows gas throughout the small and large bowel with no blockage.",
+      "exam": "Pain input from the abdominal wall inhibits motility, and costal breathing adds pump failure",
+      "omt": "Treat the segments facilitated by the long midline incision; two small retrospective studies of this were promising, not proof"
+    },
+    {
+      "name": "Choledocholithiasis",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "A 48-year-old woman has had steady right upper belly pain and dark urine since last night. Bilirubin is 5.1 mg/dL, and ultrasound shows a 9 mm wide duct. She is afebrile with a normal lipase.",
+      "exam": "Strong RIGHT-sided T5-T9 reflex; sympathetic firing tightens the ampulla",
+      "omt": "ERCP is standard; quieting the reflex may help passage, but that evidence is anecdotal"
+    },
+    {
+      "name": "Irritable bowel syndrome",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "A 28-year-old woman has 2 years of cramps eased by passing stool, loose for some weeks and hard for others. Weight, blood count, CRP and colonoscopy with biopsies are normal. She is worse during exams.",
+      "exam": "An overreactive, facilitated gut, often with changes in diaphragm, pelvic floor and mesenteries",
+      "omt": "Calm the overreactive segments behind the swings between loose and hard stool, then treat diaphragm, pelvic floor and mesenteries as found"
+    },
+    {
+      "name": "Adhesions after a ruptured appendix",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "A 71-year-old woman has crampy pain, vomiting and a swollen belly, with dilated small bowel narrowing at one point on CT. She has had 10 operations for this. The first came 10 years after emergency abdominal surgery in her 20s.",
+      "exam": "Each operation distorts lymph pathways further, so attacks come closer together",
+      "omt": "After surgery, deepen breathing and stimulate lymph drainage to lower risk; the obstruction itself needs surgeons"
+    },
+    {
+      "name": "Crohn disease",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "A 25-year-old man has had three flares of right lower belly pain, diarrhea and weight loss, each worse than the last. Colonoscopy shows deep ulcers with normal bowel between them, and imaging shows a thick, narrowed end of the small bowel.",
+      "exam": "Proposed cycle: uncleared inflammation scars and narrows lymphatics, so the next flare drains less well",
+      "omt": "Inlet, diaphragm, crura and mesenteric roots, to clear lymph between flares so the next attack drains better; continue usual medical care"
+    },
+    {
+      "name": "Reflux with hiatal hernia",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "A 55-year-old man has burning behind his breastbone after meals and when lying down. He takes naproxen for his back. A swallowed-contrast study shows the top of his stomach sitting above the diaphragm.",
+      "exam": "Check T5-T7, craniocervical junction and strain under the diaphragm: two sphincters are out of line",
+      "omt": "Draw the stomach down and release the crura; this often lowers medication needs without ending them"
+    },
+    {
+      "name": "Fascial drag after pregnancy",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "presentation": "Since a hard delivery 18 months ago, a 34-year-old woman has had back pain, constant exhaustion and facial pressure. Seven antibiotic courses for her sinuses have failed. Thyroid tests and blood count are normal.",
+      "exam": "Turned pelvis, low pelvic floor, diaphragm pulled down, and tension up to the temporal bones",
+      "omt": "Restore support from below; the sinuses are not draining for a mechanical reason"
+    },
+    {
+      "name": "Dysmenorrhea",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45",
+        "GI19"
+      ],
+      "presentation": "A 22-year-old woman misses class for 2 days each month with cramping low in her belly as bleeding starts. Pelvic exam and ultrasound are normal, and a pregnancy test is negative. Her sacrum moves poorly with breathing.",
+      "exam": "The uterus receives S2-S4 parasympathetic fibers through the sacral region",
+      "omt": "Sacral rocking for several minutes, only after malignancy and unexplained pain are excluded"
+    },
+    {
+      "name": "Lumbar disk herniation",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "presentation": "A 45-year-old mover has had pain shooting from his low back to his left big toe for 3 weeks. Raising the straight left leg to 35 degrees brings it on. Strength, bladder and saddle sensation are normal.",
+      "exam": "An irritated nerve root in the low back, not a stuck SI joint, explains symptoms below the knee",
+      "omt": "Prone FPR over a pillow with a finger at the affected level: lift, traction, rotation, 3-5 seconds"
+    },
+    {
+      "name": "Sacroiliac dysfunction",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45",
+        "GI19"
+      ],
+      "presentation": "A 30-year-old runner has 2 weeks of right buttock pain, just beside the dimple at her low back, after stepping off a curb. It may spread to the thigh, never below the knee. Straight leg raise is painless.",
+      "exam": "Resistance to ASIS compression on one side; limited abduction suggests tight adductors",
+      "omt": "SI articulation or decompression, with sacral rocking as another option; retest afterward"
+    }
+  ]
+}

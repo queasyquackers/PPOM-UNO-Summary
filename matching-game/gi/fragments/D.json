@@ -1,0 +1,2019 @@
+{
+  "metabolism": [
+    {
+      "name": "X-linked sideroblastic anemia",
+      "pathway": "Heme & bilirubin",
+      "defect": "Recessive loss of the red-cell-precursor isozyme (ALAS2) that joins glycine to succinyl CoA; iron reaches the mitochondria but has no ring to enter. Passed from carrier mothers to sons.",
+      "presentation": "16-year-old boy, tired and pale since childhood. Diet is varied, he takes no medicines and lives in a new house. His mother's brother has needed transfusions since youth. Hemoglobin 8.1 g/dL with small pale red cells; stool is negative for blood.",
+      "labs": "MCV 66, ferritin 720 ng/mL, plasma ALA not raised. Marrow: red cell precursors with iron granules circling the nucleus. Pyridoxine intake and level normal.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Lead poisoning",
+      "pathway": "Heme & bilirubin",
+      "defect": "A heavy metal displaces zinc from ALA dehydratase and also stops ferrochelatase from inserting Fe2+, so two separate steps of ring synthesis stall. Acquired, not inherited.",
+      "presentation": "41-year-old man who strips old paint from houses has 2 months of fatigue, poor concentration and belly cramps. Exam: pale conjunctivae, weak wrist extension on the right. Coworkers have similar complaints. Hemoglobin 9.4 g/dL.",
+      "labs": "MCV 72; plasma ALA high while porphobilinogen is normal; red cell protoporphyrin high. Findings follow an exposure and were absent on bloods taken 2 years ago.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Acute intermittent porphyria",
+      "pathway": "Heme & bilirubin",
+      "defect": "Inherited lack of porphobilinogen deaminase, the third step, which links four small pyrroles into a linear chain. The block sits before any ring forms.",
+      "presentation": "24-year-old woman has 2 days of severe abdominal pain with a soft belly, then leg weakness and hallucinations. She began an oral contraceptive 3 weeks ago and has been dieting. HR 122. Urine left in the light turned dark. Skin is clear, even in summer.",
+      "labs": "During the attack urine ALA and porphobilinogen are both many times normal. CT abdomen and lipase normal. Ring-shaped pigments are not the main product.",
+      "treatment": "Stop the trigger drug, then give IV hemin and glucose: both quiet the first enzyme of the pathway so fewer small precursors are made.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Congenital erythropoietic porphyria",
+      "pathway": "Heme & bilirubin",
+      "defect": "Lack of uroporphyrinogen III synthase (step 4): the linear tetrapyrrole closes on its own into the wrong, type I isomer, which cannot go on to heme. Marrow is the main site.",
+      "presentation": "5-month-old boy blisters and scars on his face and hands after minutes outdoors. Parents have noticed reddish stains in his diapers since birth. He has no belly pain or seizures. No one else at home is affected.",
+      "labs": "Urine holds large amounts of uroporphyrinogen I and coproporphyrinogen I; the type III forms are scarce. Porphobilinogen normal.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Porphyria cutanea tarda",
+      "pathway": "Heme & bilirubin",
+      "defect": "Low activity of uroporphyrinogen decarboxylase (step 5) in the liver. The ring has formed but its acid side chains are not trimmed, so it cannot enter the mitochondrion.",
+      "presentation": "54-year-old man who drinks and smokes daily and has untreated hepatitis C gets fragile skin and fluid-filled blisters on the backs of his hands each summer, healing with scars. Urine is brownish. No abdominal pain, weakness or confusion.",
+      "labs": "Plasma and urine uroporphyrin high; urine porphobilinogen normal. Ferritin 840 ng/mL, ALT 88.",
+      "treatment": "Repeated phlebotomy, or low-dose hydroxychloroquine; cut out alcohol, smoking and estrogens and keep hands covered outdoors.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Hereditary coproporphyria",
+      "pathway": "Heme & bilirubin",
+      "defect": "Sixth step fails: back inside the mitochondrion, the oxidase that turns the trimmed type III ring into protoporphyrinogen IX is deficient. Hepatic form; acute attacks plus light-sensitive skin.",
+      "labs": "Urine type III ring pigments with four acid side chains (the product of step 5) are high, along with ALA and porphobilinogen; protoporphyrinogen IX is not raised.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Variegate porphyria",
+      "pathway": "Heme & bilirubin",
+      "defect": "Seventh step fails: protoporphyrinogen oxidase, which makes the last iron-free ring just before iron is added, is deficient. Hepatic form; acute attacks plus light-sensitive skin.",
+      "labs": "Protoporphyrinogen IX is high together with every earlier intermediate back to ALA. Ferrochelatase activity and blood lead are normal, so the fault lies one step before iron is added.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Erythropoietic protoporphyria",
+      "pathway": "Heme & bilirubin",
+      "defect": "Inherited lack of ferrochelatase, the final step: Fe2+ cannot be placed in the finished ring, which collects in marrow, red cells and plasma.",
+      "presentation": "8-year-old girl cries with burning, stinging hands and cheeks within 15 minutes of playing in the sun. Skin is red and swollen for a day, then clears without blisters or scars. Urine color is normal. She has no belly pain.",
+      "labs": "Red cell level of the last, iron-free ring compound is 15 times normal. Blood lead undetectable, urine ALA and porphobilinogen normal.",
+      "treatment": "Oral beta-carotene and strict sun avoidance.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Methemoglobinemia",
+      "pathway": "Heme & bilirubin",
+      "defect": "The iron at the center of the ring is oxidized from Fe2+ to Fe3+, so the protein around it is intact but cannot pick up oxygen.",
+      "presentation": "30-year-old woman turns slate-blue 20 minutes after a numbing throat spray for endoscopy. She has a headache and feels breathless. RR 24, HR 112, lungs clear, no murmur. Pulse oximetry 85% and does not rise on a 100% oxygen mask.",
+      "labs": "Arterial PaO2 98 mmHg, yet measured oxygen saturation is low. Hemoglobin 13.5 g/dL. Co-oximetry: 28% of the pigment carries ferric iron.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Gilbert syndrome",
+      "pathway": "Heme & bilirubin",
+      "defect": "The enzyme that attaches glucuronic acid to bilirubin works at about 30% of normal: enough for everyday needs, not for stress or a fast.",
+      "presentation": "21-year-old student notices slightly yellow eyes during exam week after skipping meals for a day. It has happened twice before and cleared by itself. He feels well. Liver and spleen are not enlarged; stool and urine color are normal.",
+      "labs": "Total bilirubin 2.4 mg/dL, direct 0.3. ALT, alkaline phosphatase, hemoglobin and reticulocytes all normal. Repeat after eating normally: 1.3.",
+      "treatment": "None. Explain that it is harmless and that the color may return with illness or missed meals.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Crigler-Najjar syndrome type I",
+      "pathway": "Heme & bilirubin",
+      "defect": "UGT1A1 mutation with no working conjugating enzyme at all, so bilirubin never becomes water soluble.",
+      "presentation": "4-week-old girl has been deeply yellow since day 2 despite round-the-clock light therapy. She now feeds poorly, arches her back and has a high-pitched cry. Stool is pale yellow. Her parents are cousins. Blood types match and there is no hemolysis.",
+      "labs": "Total bilirubin 29 mg/dL, direct 0.2, at 4 weeks of age. Hemoglobin and ALT normal. Level does not change after a trial of phenobarbital.",
+      "treatment": "Light therapy as a bridge, then liver transplant; without it, death from brain injury by about 18 months.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI15"
+      ]
+    },
+    {
+      "name": "Crigler-Najjar syndrome type II",
+      "pathway": "Heme & bilirubin",
+      "defect": "UGT1A1 mutation that leaves a small amount of conjugating enzyme, which can be boosted by drugs that expand the smooth endoplasmic reticulum.",
+      "presentation": "19-year-old man has had obviously yellow skin every day since infancy. He finished school normally and has no neurologic problems. Exam: deep icterus, no enlarged liver or spleen. A brother looks the same.",
+      "labs": "Total bilirubin 14 mg/dL, nearly all indirect, unchanged for years. Hemoglobin and ALT normal. Falls to 5 after 2 weeks of phenobarbital.",
+      "treatment": "Phenobarbital, which induces the remaining enzyme; transplant is not needed.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI15"
+      ]
+    },
+    {
+      "name": "Dubin-Johnson syndrome",
+      "pathway": "Heme & bilirubin",
+      "defect": "ABCC2 mutation: the canalicular pump MRP2 is missing, so bilirubin is conjugated normally but cannot leave the hepatocyte into bile. Autosomal recessive.",
+      "presentation": "26-year-old woman has mild yellow eyes that come and go. During a laparoscopy for an unrelated ovarian cyst the surgeon notes a smooth liver that is almost black. She feels well and does not itch.",
+      "labs": "Total bilirubin 4.1 mg/dL, direct 2.8. ALT, alkaline phosphatase and ducts on ultrasound normal. Biopsy: coarse dark pigment inside hepatocytes, no inflammation.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Rotor syndrome",
+      "pathway": "Heme & bilirubin",
+      "defect": "Several faults in how the liver cell takes up bilirubin from blood and excretes it; the conjugating enzyme and the gene ABCC2 are intact. Autosomal recessive.",
+      "presentation": "17-year-old boy is found to have faintly yellow eyes at a sports physical. His urine is often brown, and fasting makes no difference. He has no itching or pain. During an appendectomy at age 9 his liver looked a normal reddish brown.",
+      "labs": "Total bilirubin 3.9 mg/dL, direct 2.5. ALT and alkaline phosphatase normal. Biopsy: liver of normal color with no stored pigment.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Physiologic jaundice of the newborn",
+      "pathway": "Heme & bilirubin",
+      "defect": "Hepatic UGT is present but immature in the first weeks of life and has not reached adult activity. Developmental, not inherited.",
+      "presentation": "3-day-old term boy is yellow on the face and chest. He breastfeeds eagerly, wakes for feeds and has yellow stools. Mother and baby are both O positive. Exam is otherwise normal. By day 10 the color has faded.",
+      "labs": "Day 3: total bilirubin 10 mg/dL, direct 0.3; hemoglobin, smear and antiglobulin test normal. Day 12: 2 mg/dL with no drug given.",
+      "treatment": "Keep feeding and recheck; if the level climbs too high, blue light turns bilirubin into a soluble isomer that is excreted.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hemolytic jaundice",
+      "pathway": "Heme & bilirubin",
+      "defect": "Red cells break down faster than a healthy liver can conjugate the bilirubin they release: overproduction, with every enzyme intact.",
+      "presentation": "19-year-old with sickle cell disease has 3 days of fatigue and yellow eyes after a chest cold. Stool is brown, darker than usual. He does not itch. Exam: pale palms, icteric sclerae, no abdominal tenderness.",
+      "labs": "Total bilirubin 4.8 mg/dL, direct 0.5. Urine: no bilirubin, urobilinogen high. Hemoglobin 6.9 g/dL, reticulocytes 14%. ALT 24.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatocellular jaundice",
+      "pathway": "Heme & bilirubin",
+      "defect": "Injured liver cells conjugate too little bilirubin, leak what they do conjugate, and fail to recapture urobilinogen coming back from the gut.",
+      "presentation": "33-year-old man has a week of nausea, fatigue and aching under the right ribs, then yellow eyes and darker urine. He ate raw shellfish abroad a month ago. Exam: tender, smooth liver edge 3 cm below the ribs.",
+      "labs": "Total bilirubin 7.2 mg/dL, direct 3.9. Urine: bilirubin present and urobilinogen raised. ALT 1,850, AST 1,400, alkaline phosphatase 160. Ducts of normal width.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Obstructive jaundice",
+      "pathway": "Heme & bilirubin",
+      "defect": "Bilirubin is made and conjugated normally, but the common bile duct is blocked, so none reaches gut bacteria.",
+      "presentation": "66-year-old woman has 3 weeks of itching, yellow skin, dark brown urine and putty-colored stools. She has lost 5 kg. Exam: scratch marks on arms and legs, deep icterus. Temperature is normal.",
+      "labs": "Total bilirubin 11 mg/dL, direct 8.9. Urine: bilirubin strongly positive, urobilinogen absent. Alkaline phosphatase 780, ALT 95. Ultrasound: wide bile ducts.",
+      "treatment": "Relieve the blockage: clear the duct endoscopically or place a stent, then treat its cause.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "MCAD deficiency",
+      "pathway": "Fatty acids & ketones",
+      "defect": "The first, FAD-linked step of beta-oxidation fails for chains of 6 to 10 carbons. Long chains are shortened only part way, so little acetyl CoA is made.",
+      "presentation": "14-month-old girl had a stomach bug and ate nothing overnight. In the morning she is limp and hard to wake, then has a seizure. Glucose 31 mg/dL. She improves within minutes of IV dextrose. A brother died in his sleep at age 1.",
+      "labs": "Glucose 31 mg/dL with urine ketones absent. Chains of 6 to 10 carbons accumulate. Insulin is appropriately low.",
+      "treatment": "Never go long without food: frequent meals, and IV dextrose early in any illness with poor intake.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30"
+      ]
+    },
+    {
+      "name": "Zellweger syndrome",
+      "pathway": "Fatty acids & ketones",
+      "defect": "Peroxisomes are not assembled, so chains longer than 20 carbons are never shortened to a size the mitochondria can burn.",
+      "presentation": "Newborn girl is profoundly floppy and cannot suck. She does not turn to light or startle to loud sound. Newborn glucose is normal. She needs tube feeding and declines steadily, dying at 5 months.",
+      "labs": "Plasma chains of 24 and 26 carbons are markedly raised. Liver biopsy on electron microscopy lacks the organelles that hold catalase.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30"
+      ]
+    },
+    {
+      "name": "Refsum disease",
+      "pathway": "Fatty acids & ketones",
+      "defect": "Alpha-oxidation fails: the carboxyl carbon of a methyl-branched dietary fatty acid cannot be clipped off as CO2, so beta-oxidation cannot start.",
+      "presentation": "28-year-old man has had poor night vision since his teens and now walks with a wide, unsteady gait. Exam: absent ankle reflexes, reduced vibration sense, clumps of dark pigment in the peripheral retina. Hemoglobin and B12 normal.",
+      "labs": "Plasma phytanic acid 40 times normal. Chains of 24 and 26 carbons are normal.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30"
+      ]
+    },
+    {
+      "name": "Diabetic ketoacidosis",
+      "pathway": "Fatty acids & ketones",
+      "defect": "With no insulin, the adipose lipase stays phosphorylated and active; the flood of fatty acids reaches liver mitochondria and leaves as two strong acids and acetone.",
+      "presentation": "15-year-old boy has lost 6 kg in 3 weeks and wakes to urinate. Today he is vomiting and drowsy. BP 96/58, HR 128, RR 32 with deep breaths that smell of fruit. Mucous membranes are dry.",
+      "labs": "Glucose 540 mg/dL, pH 7.12, bicarbonate 8 mEq/L, anion gap 26. Beta-hydroxybutyrate 9 mmol/L; urine strongly positive for acetoacetate.",
+      "treatment": "IV fluids and insulin, which lets a phosphatase switch off the fat-cell lipase; watch potassium as it falls.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30"
+      ]
+    },
+    {
+      "name": "Neonatal respiratory distress syndrome",
+      "pathway": "Complex lipids",
+      "defect": "Too little dipalmitoylphosphatidylcholine is made or secreted. Surface tension stays high and the air sacs collapse at the end of each breath.",
+      "presentation": "Boy born at 28 weeks grunts and flares his nostrils within minutes of birth. RR 78, ribs draw in with each breath, SpO2 82% on room air. His mother had no fever and the amniotic fluid was clear.",
+      "labs": "Amniotic fluid lecithin-to-sphingomyelin ratio 1.2 before delivery (above 2.0 is desirable). Chest film: small lungs with a fine, diffuse haze.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Niemann-Pick disease",
+      "pathway": "Complex lipids",
+      "defect": "Lysosomal sphingomyelinase is missing, so phosphorylcholine is not removed to leave ceramide. Autosomal recessive.",
+      "presentation": "7-month-old boy feeds poorly and has stopped rolling over and reaching. Abdomen is large: liver 6 cm and spleen 7 cm below the ribs. Ankle reflexes absent, no seizures, no startle to noise. Retina is pale with a red center. Spine and long bone films normal.",
+      "labs": "The phosphate-containing myelin lipid fills lysosomes of liver, spleen and marrow. Hexosaminidase A and B activity normal.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ],
+      "avoid": {
+        "presentation": [
+          "Sandhoff disease"
+        ]
+      }
+    },
+    {
+      "name": "Gaucher disease",
+      "pathway": "Complex lipids",
+      "defect": "Lysosomal beta-glucosidase is missing, so the single glucose is not cut from ceramide. Autosomal recessive; the most common of its group.",
+      "presentation": "29-year-old woman has years of easy bruising and a dragging weight in the left abdomen. She broke her femur stepping off a curb. Spleen 12 cm below the ribs, liver enlarged. Gait, memory and eye exam are normal.",
+      "labs": "Platelets 62,000. Leukocyte beta-glucosidase 8% of normal. Marrow macrophages are swollen with glucocerebroside. Films: thinned long-bone cortex.",
+      "treatment": "IV recombinant beta-glucosidase every 2 weeks; the spleen shrinks and bone density recovers.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Fabry disease",
+      "pathway": "Complex lipids",
+      "defect": "Lysosomal alpha-galactosidase is missing, so the terminal galactose of a three-sugar ceramide is not removed. The only X-linked member of its group.",
+      "presentation": "17-year-old boy has burning pain in his feet and legs, worse with exercise and fevers, and clusters of small red-purple spots between navel and knees. His mother's brother died at 44 on dialysis with a thick heart. Spleen not enlarged.",
+      "labs": "Globotriaosylceramide raised in plasma and urine; alpha-galactosidase activity 2% of normal. Urine protein 1.1 g/day, creatinine 1.6 mg/dL.",
+      "treatment": "IV recombinant alpha-galactosidase to protect the kidneys and heart.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Tay-Sachs disease",
+      "pathway": "Complex lipids",
+      "defect": "Hexosaminidase A (alpha subunit) is missing while hexosaminidase B still works, so one amino sugar is not cleaved from a ganglioside. Autosomal recessive.",
+      "presentation": "9-month-old girl who could sit at 6 months no longer can. She no longer follows faces, and has had two seizures. Retina is pale with a red center. Liver and spleen are not palpable; films of spine and limbs are normal.",
+      "labs": "GM2 ganglioside accumulates in neurons; globoside does not. Hexosaminidase A absent, hexosaminidase B normal.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Sandhoff disease",
+      "pathway": "Complex lipids",
+      "defect": "The beta subunit shared by two lysosomal hexosaminidases is missing, so both A and B fail. Autosomal recessive.",
+      "presentation": "8-month-old boy is losing head control, startles at every sound and has seizures. Retina is pale with a red center. Liver is 4 cm below the ribs and the spleen is palpable. Skeletal films are normal.",
+      "labs": "GM2 ganglioside and globoside both accumulate, in brain and in abdominal organs. Total hexosaminidase (A plus B) near zero; sphingomyelinase normal.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "GM1 gangliosidosis",
+      "pathway": "Complex lipids",
+      "defect": "The lysosomal beta-galactosidase that takes the terminal galactose off the largest sialic-acid glycolipid is missing. Autosomal recessive.",
+      "presentation": "5-month-old boy is floppy and no longer smiles. He has a large liver and spleen, a curved lower spine and short, thick fingers. Retina is pale with a red center. Skeletal films show misshapen vertebrae.",
+      "labs": "Keratan sulfate accumulates together with the intact sialic-acid glycolipid. Beta-galactosidase activity near zero; hexosaminidases and sphingomyelinase normal.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Krabbe disease",
+      "pathway": "Complex lipids",
+      "defect": "Galactocerebrosidase is missing, so galactose is not cut from the one-sugar lipid of myelin. Autosomal recessive.",
+      "presentation": "5-month-old girl, well until 3 months, is now irritable and stiff, does not respond to voices and no longer follows light. Ankle reflexes are absent. Liver and spleen are normal size and the retina has no red spot.",
+      "labs": "Galactocerebroside accumulates. Brain white matter has almost no myelin and holds large rounded macrophages packed with glycolipid. Arylsulfatase A normal.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Metachromatic leukodystrophy",
+      "pathway": "Complex lipids",
+      "defect": "Arylsulfatase A is missing, so the sulfate group is not removed from galactosylceramide. Autosomal recessive.",
+      "presentation": "2-year-old boy who walked at 13 months now falls often, then cannot stand, and over a year loses words and recognition of his parents. Hearing is intact. Liver and spleen are normal size. MRI shows symmetric white matter loss.",
+      "labs": "Sulfatide accumulates and is raised in urine. Peripheral nerve stains yellow-brown with cresyl violet. Galactocerebrosidase normal.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Farber disease",
+      "pathway": "Complex lipids",
+      "defect": "Lysosomal ceramidase is missing, so the fatty acid is not split from sphingosine, the last step of the chain. Autosomal recessive.",
+      "presentation": "6-month-old girl screams when her wrists and ankles are moved. The joints are swollen and bent, with firm lumps under the skin over them. Her cry has become weak and hoarse. Temperature and white count are normal.",
+      "labs": "Biopsy of a skin lump: granuloma with lipid-filled macrophages. Ceramide accumulates; rheumatoid factor and cultures negative.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Kwashiorkor",
+      "pathway": "Amino acids",
+      "defect": "Calories are adequate, mostly from starch, but protein is not. Essential amino acids are missing, so muscle is broken down and nitrogen balance turns negative.",
+      "presentation": "2-year-old girl was weaned 5 months ago onto cassava porridge three times a day. Her belly and feet are swollen and pit on pressure; arms are thin. Skin is peeling, and hair has faded to reddish brown. Liver 4 cm below the ribs.",
+      "labs": "Albumin 1.7 g/dL. Liver ultrasound: bright and enlarged from fat. Weight is 75% of expected even with the retained fluid.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Marasmus",
+      "pathway": "Amino acids",
+      "defect": "Prolonged lack of both calories and protein: body fat and muscle are burned together for fuel.",
+      "presentation": "11-month-old boy from a region with crop failure weighs 4.8 kg. Ribs and shoulder blades stand out, skin hangs in folds on the thighs and the cheeks are hollow. He is weak but alert and hungry. Feet show no swelling.",
+      "labs": "Weight 50% of expected, length also low. Hemoglobin 8.8 g/dL. Liver of normal size and texture on ultrasound.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Hartnup disease",
+      "pathway": "Amino acids",
+      "defect": "The gut and kidney carrier for large neutral amino acids such as tryptophan is defective, so less substrate is left to make NAD.",
+      "presentation": "9-year-old boy gets a rough, red rash on his face, neck and hands each spring and has spells of unsteady walking. He eats meat and eggs daily. His parents are well; an older sister has the same urine finding but no symptoms.",
+      "labs": "Urine: tryptophan and other neutral amino acids high, basic amino acids and cystine normal. Plasma tryptophan low.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49",
+        "GI33"
+      ],
+      "avoid": {
+        "presentation": [
+          "Niacin (B3) deficiency"
+        ]
+      }
+    },
+    {
+      "name": "Cystinuria",
+      "pathway": "Amino acids",
+      "defect": "The gut and kidney carrier for dibasic amino acids (lysine, arginine, ornithine) and a disulfide-linked dimer is defective. Transport fails, not breakdown.",
+      "presentation": "18-year-old man has sudden left flank pain moving to the groin and pink urine. He passed a stone at 13, and his sister has had two. He is well nourished with no rash, diarrhea or joint pain. Calcium and uric acid are normal.",
+      "labs": "Urine: lysine, arginine and ornithine high; flat six-sided crystals. X-ray: several faintly opaque stones in both kidneys.",
+      "treatment": "Drink enough to dilute the urine, raise its pH with citrate, and cut methionine-rich food; break up or remove existing stones.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Maple syrup urine disease",
+      "pathway": "Amino acids",
+      "defect": "The TPP-, lipoate-, CoA-, FAD- and NAD-dependent complex that decarboxylates branched-chain keto acids is deficient, so three essential amino acids stall after transamination.",
+      "presentation": "6-day-old girl from a Hutterite community fed well for 3 days, then became sleepy, stopped sucking and now alternates between limp and rigid. Her diapers smell sweet. Glucose and ammonia are near normal.",
+      "labs": "Plasma leucine 2,100 micromol/L with high isoleucine and valine. Their keto acids are excreted. Phenylalanine and citrulline normal.",
+      "treatment": "Strictly limit leucine, isoleucine and valine for life; try high-dose thiamine, which can boost leftover enzyme activity.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Phenylketonuria (classic)",
+      "pathway": "Amino acids",
+      "defect": "The hydroxylase that makes tyrosine is itself missing; its BH4 cofactor and the enzyme that recycles it are normal. Autosomal recessive.",
+      "presentation": "4-month-old girl born abroad was normal at birth. Over 6 weeks she has become less attentive, with tremor of the limbs, an eczema-like rash and lighter hair than her parents. Her diaper has an unusual stale smell.",
+      "labs": "Plasma phenylalanine 1,600 micromol/L, tyrosine low. Urine: phenylpyruvate, phenyllactate, phenylacetate. Dihydropteridine reductase activity normal.",
+      "treatment": "Low-phenylalanine diet started in the first month, added tyrosine, and no prolonged fasts.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ],
+      "avoid": {
+        "presentation": [
+          "Atypical PKU (BH4 recycling defect)"
+        ],
+        "treatment": [
+          "Maternal PKU syndrome"
+        ]
+      }
+    },
+    {
+      "name": "Atypical PKU (BH4 recycling defect)",
+      "pathway": "Amino acids",
+      "defect": "Dihydropteridine reductase is missing. The hydroxylase protein is normal but its tetrahydro cofactor, once oxidized, cannot be regenerated.",
+      "labs": "Plasma phenylalanine high and tyrosine low, yet hydroxylase activity is normal when fresh tetrahydrobiopterin is added to the sample.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Maternal PKU syndrome",
+      "pathway": "Amino acids",
+      "defect": "The fetus has a working hydroxylase but is exposed through the placenta to high phenylalanine from a parent who lacks it.",
+      "presentation": "27-year-old woman asks why her 1-year-old has a small head and slow development although his newborn screen was normal. She followed a special low-protein diet as a child and stopped it at 18. She feels well and finished college.",
+      "labs": "Mother: plasma phenylalanine 1,300 micromol/L. Child: phenylalanine and tyrosine normal since a week after birth.",
+      "treatment": "Bring the woman's phenylalanine down by diet before conception and hold it low through all of gestation.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Alkaptonuria",
+      "pathway": "Amino acids",
+      "defect": "Homogentisate oxidase is missing, so tyrosine breakdown stops just before the split into fumarate and acetoacetate.",
+      "presentation": "42-year-old man has 6 years of worsening low back and knee stiffness. He has no fever, rash or morning swelling of the hands. The cartilage of both ears looks blue-gray. His parents are cousins, and a sister had a hip replaced at 45.",
+      "labs": "Urine is normal colored when passed and dark after standing in light; homogentisate high. Plasma phenylalanine and tyrosine normal. Spine film: calcified discs.",
+      "treatment": "Low-protein diet that limits phenylalanine and tyrosine.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Carbamoyl phosphate synthetase I deficiency",
+      "pathway": "Urea cycle",
+      "defect": "The rate-limiting mitochondrial step, which joins NH4+ and CO2 using 2 ATP, is missing. Nothing enters the cycle and nothing spills into pyrimidine synthesis.",
+      "labs": "Ammonia 900 micromol/L, BUN 2, glutamine high. Citrulline and arginine low. Urine orotic acid not increased.",
+      "presentation": "2-day-old girl, normal at birth, feeds poorly, vomits and is comatose by evening. RR 70, afebrile, cultures negative. Ammonia 900 micromol/L. Her urine has no excess of pyrimidine intermediates. Parents are first cousins.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Ornithine transcarbamylase deficiency",
+      "pathway": "Urea cycle",
+      "defect": "X-linked loss of the second mitochondrial step, which makes citrulline. Unused carbamoyl phosphate leaks out and drives pyrimidine synthesis.",
+      "presentation": "3-day-old boy, normal at birth, becomes sleepy, vomits and then cannot be roused. RR 68, afebrile. Two of his mother's brothers died in the first week of life. His mother avoids meat because it makes her feel sick.",
+      "labs": "Ammonia 850 micromol/L, BUN 3, glutamine high. Citrulline and arginine low. Urine orotic acid markedly increased.",
+      "treatment": "IV phenylbutyrate and benzoate to carry nitrogen out as conjugates, then a low-protein diet in regular small feeds.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Citrullinemia (argininosuccinate synthetase deficiency)",
+      "pathway": "Urea cycle",
+      "defect": "The first cytosolic step fails: the second nitrogen, carried by aspartate, cannot be joined to the intermediate that leaves the mitochondrion.",
+      "labs": "Ammonia high, BUN low. Plasma citrulline over 1,000 micromol/L (normal 10-20). Arginine low.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Argininosuccinate lyase deficiency",
+      "pathway": "Urea cycle",
+      "defect": "The cytosolic step that releases fumarate and arginine fails. The trapped intermediate is excreted, so ornithine runs out and the second step stalls.",
+      "labs": "Ammonia high, BUN low. Citrulline about 200 micromol/L, ten times normal. A nitrogen-rich intermediate made from citrulline and aspartate is high in urine. Arginine low.",
+      "treatment": "Large oral doses of arginine with a low-protein diet: it refills ornithine and raises N-acetylglutamate.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Arginase deficiency",
+      "pathway": "Urea cycle",
+      "defect": "The last cytosolic step fails: urea is not split off and ornithine is not regenerated.",
+      "labs": "Ammonia only moderately high, BUN low. Plasma arginine is high, unlike in every earlier block of the same pathway.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Acquired hyperammonemia of liver disease",
+      "pathway": "Urea cycle",
+      "defect": "All the enzymes are inherited normally, but too few working hepatocytes remain to make urea, while gut bacteria keep splitting urea back to NH4+.",
+      "presentation": "58-year-old man who drinks a bottle of wine daily is drowsy and slurring after a large steak dinner. His hands shake. Exam: yellow eyes, tense abdomen with shifting dullness, small red vessels on the chest. He was well as a child.",
+      "labs": "Ammonia 160 micromol/L, BUN 5, creatinine 0.8. Glutamine high. Albumin 2.3 g/dL, INR 1.9, platelets 71,000.",
+      "treatment": "Lower the nitrogen load: moderate dietary protein, prevent fasting, and suppress the gut bacteria that make urease.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53",
+        "GI23",
+        "GI21"
+      ],
+      "avoid": {
+        "treatment": [
+          "Ornithine transcarbamylase deficiency"
+        ]
+      }
+    },
+    {
+      "name": "Thiamine (B1) deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "TPP is lacking, so pyruvate, alpha-ketoglutarate and branched-chain keto acid dehydrogenases lose their E1 coenzyme. Not stored in the body; absorbed in the upper small bowel.",
+      "presentation": "51-year-old man who drinks heavily and eats little is confused and staggers on a wide base. His eyes do not move outward fully and flicker on side gaze. Calves are numb and tender. Glucose 92, no tremor or fever.",
+      "treatment": "Give the missing coenzyme precursor by vein before raising calories or giving dextrose, then correct potassium, magnesium and phosphate.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI35",
+        "GI23",
+        "GI49"
+      ]
+    },
+    {
+      "name": "Riboflavin (B2) deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "Too little precursor of FAD, the E3 cofactor of the alpha-keto acid dehydrogenases. Seen in severe malnutrition.",
+      "presentation": "70-year-old woman living on toast and tea for months has cracked, sore corners of the mouth, dry scaling skin and a smooth purplish-red tongue. Slit lamp: fine new vessels growing into the cornea. Gait and sensation are normal.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI49"
+      ]
+    },
+    {
+      "name": "Niacin (B3) deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "Too little precursor of NAD and NADP, from a low-tryptophan diet, isoniazid, or a tumor that diverts tryptophan to serotonin. Transport of amino acids is normal.",
+      "presentation": "47-year-old man has eaten almost only untreated corn meal for a year. He has watery diarrhea, a sore beefy tongue, forgetfulness, and dark, thick, scaling skin on the backs of the hands and around the neck where the sun reaches.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI49"
+      ]
+    },
+    {
+      "name": "Pantothenic acid (B5) deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "Too little precursor of coenzyme A and of the swinging arm that holds the growing chain on fatty acid synthase. Extremely rare; severe malnutrition only.",
+      "presentation": "38-year-old man freed after a year of near starvation has patchy hair loss, a scaly rash and dizziness on standing. BP 88/54, sodium 128, potassium 5.6, morning cortisol low. He has not taken antibiotics or eaten raw eggs.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI31",
+        "GI35",
+        "GI49"
+      ]
+    },
+    {
+      "name": "Pyridoxine (B6) deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "Too little PLP, the coenzyme of ALA synthase, aminotransferases and many decarboxylases. Both ALA synthase genes are normal.",
+      "presentation": "34-year-old woman 5 months into isoniazid treatment has tingling feet, irritability and one convulsion. Exam: pale conjunctivae, reduced pinprick below the ankles, normal gait and eye movements. Hemoglobin 9.2 g/dL.",
+      "labs": "MCV 70, ferritin 510 ng/mL. Marrow: iron granules ring the nuclei of red cell precursors. Anemia corrects within weeks of an oral supplement.",
+      "treatment": "Oral supplement of the coenzyme's precursor, given along with isoniazid.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI33",
+        "GI38"
+      ]
+    },
+    {
+      "name": "Biotin (B7) deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "CO2-adding enzymes lose their cofactor: pyruvate, acetyl CoA and propionyl CoA carboxylases all slow.",
+      "presentation": "25-year-old bodybuilder drinks a dozen raw egg whites a day and has just finished a long antibiotic course. He has a scaly rash around the eyes and mouth, thinning hair and loose stools. BP and electrolytes are normal.",
+      "labs": "Lactate 5.1 mmol/L with pH 7.31; glucose normal. Morning cortisol, hemoglobin and MCV normal.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI30",
+        "GI31"
+      ]
+    },
+    {
+      "name": "Folate (B9) deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "One-carbon units for DNA synthesis run short; methionine synthesis slows but methylmalonyl CoA mutase is unaffected. Absorbed mainly in the jejunum.",
+      "presentation": "31-year-old woman, 20 weeks pregnant with no prenatal care, lives on fast food and alcohol. She is tired and pale with a smooth, sore tongue. Vibration sense, gait and reflexes are normal. Her last baby had an open spine defect.",
+      "labs": "Hemoglobin 8.3 g/dL, MCV 116, neutrophils with 6 or more lobes. Homocysteine high, methylmalonic acid normal.",
+      "treatment": "Oral supplement of the missing one-carbon carrier, after checking that cobalamin is not also low.",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38",
+        "GI33",
+        "GI35"
+      ]
+    },
+    {
+      "name": "Cobalamin (B12) deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "Methylmalonyl CoA mutase and methionine synthesis both stall. Causes: no intrinsic factor, loss of the terminal ileum, or a strict vegan diet.",
+      "presentation": "62-year-old woman had 60 cm of distal ileum removed 5 years ago. She has numb feet and trips in the dark. Exam: absent vibration sense at the toes, brisk knee reflexes, upgoing toes, pale conjunctivae.",
+      "labs": "Hemoglobin 8.9 g/dL, MCV 118, neutrophils with 6 or more lobes. Methylmalonic acid and homocysteine both high.",
+      "treatment": "Injections that bypass the ileum, for life if the cause cannot be fixed. Giving folic acid alone would let nerve damage progress.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI38",
+        "GI35",
+        "GI30",
+        "GI49",
+        "GI36",
+        "GI7",
+        "GI11",
+        "GI12"
+      ]
+    },
+    {
+      "name": "Vitamin D deficiency",
+      "pathway": "Vitamins & nutrition",
+      "defect": "Too little sunlight or intake, or poor fat absorption, leaves the gut unable to take up enough calcium for bone.",
+      "presentation": "78-year-old woman who has not left her apartment in a year has aching hips and trouble rising from a chair. She reports tingling around the mouth and hand cramps. Stools are normal. She drinks no milk.",
+      "labs": "Calcium 7.8 mg/dL, phosphate 2.1, alkaline phosphatase 240, 25-hydroxycholecalciferol 7 ng/mL. Bone density low. PT normal.",
+      "lecture": "GI35",
+      "lectures": [
+        "GI35",
+        "GI38",
+        "GI13",
+        "GI20"
+      ]
+    },
+    {
+      "name": "Vitamin K deficiency bleeding of the newborn",
+      "pathway": "Vitamins & nutrition",
+      "defect": "The colon is still sterile at birth, so no bacteria are present to make the cofactor for clotting factor carboxylation.",
+      "presentation": "4-day-old boy born at home oozes from the cord stump and heel prick and has passed black stool. He feeds well and is pink. Birth weight normal, liver not enlarged. He received no injections after delivery.",
+      "treatment": "One intramuscular injection given at birth prevents it.",
+      "labs": "In an infant 4 days old: PT 48 s and aPTT 70 s, platelets 260,000, bilirubin and ALT normal for age.",
+      "lecture": "GI34",
+      "lectures": [
+        "GI34",
+        "GI35"
+      ]
+    },
+    {
+      "name": "Vitamin K deficiency from fat malabsorption",
+      "pathway": "Vitamins & nutrition",
+      "defect": "A fat-soluble cofactor is lost in greasy stool, so factors II, VII, IX and X are made but not gamma-carboxylated.",
+      "presentation": "49-year-old man with years of upper abdominal pain from drinking has 4 bulky, floating stools a day and has lost 9 kg. Now his gums bleed and he bruises easily. Spleen not palpable, no spider-like vessels on the skin.",
+      "labs": "INR 2.6, falling to 1.1 a day after a single IV dose of the missing cofactor. Platelets and albumin normal. Stool fat 22 g/day.",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38",
+        "GI35",
+        "GI20"
+      ]
+    },
+    {
+      "name": "Iron deficiency anemia",
+      "pathway": "Vitamins & nutrition",
+      "defect": "The metal for the center of heme is short, from poor intake, blood loss or damage to the duodenum where it is absorbed. The ring itself is made normally.",
+      "presentation": "36-year-old woman is tired and short of breath on stairs. She has a bloated belly and loose stools, and oral supplements have not helped. Exam: pale, spoon-shaped nails, normal sensation. Stool is negative for blood. Periods are light.",
+      "labs": "Hemoglobin 9.0 g/dL, MCV 69, ferritin 5 ng/mL, transferrin saturation 6%.",
+      "treatment": "Replace the mineral, taken with vitamin C to help uptake, and look for bleeding or duodenal disease.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI38",
+        "GI35"
+      ]
+    }
+  ],
+  "players": [
+    {
+      "name": "Gastrin",
+      "kind": "Hormones & signals",
+      "source": "Released to the blood by antral and duodenal endocrine cells; acts on CCK2 (CCK-B) receptors.",
+      "control": "On: stomach distension, amino acids, calcium, vagal GRP. Off: luminal pH below 1.5 and somatostatin.",
+      "action": "Hormone that raises acid mainly by making ECL cells release histamine, and enlarges the mucosa; also drives mass movement of the colon after a meal.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI33",
+        "GI11",
+        "GI12",
+        "GI34",
+        "GI5"
+      ],
+      "avoid": [
+        "G cell"
+      ]
+    },
+    {
+      "name": "Cholecystokinin (CCK)",
+      "kind": "Hormones & signals",
+      "source": "I cells of the duodenum and jejunum.",
+      "control": "Released by fatty acids, amino acids and peptides in the duodenum; acid is not its main trigger.",
+      "action": "Squeezes the gallbladder, relaxes the sphincter of Oddi, drives acinar enzyme release (Ca2+ and a vagal reflex), and slows gastric emptying.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI16",
+        "GI14",
+        "GI13",
+        "GI7",
+        "GI32"
+      ]
+    },
+    {
+      "name": "Secretin",
+      "kind": "Hormones & signals",
+      "source": "S cells of the duodenum.",
+      "control": "Released when acid reaches the duodenum; its own effect removes the stimulus.",
+      "action": "Raises cAMP in pancreatic duct cells so CFTR opens and bicarbonate-rich fluid flows; also the main duodenal brake on stomach acid.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI33",
+        "GI13",
+        "GI7",
+        "GI32"
+      ]
+    },
+    {
+      "name": "GIP (glucose-dependent insulinotropic peptide)",
+      "kind": "Hormones & signals",
+      "source": "K cells of the duodenum and jejunum.",
+      "control": "Released by oral sugar and hyperosmolar chyme, plus fatty and amino acids; sugar given by vein does not release it.",
+      "action": "Makes the islets release more insulin after a swallowed sugar load than after the same dose by vein; mildly lowers stomach acid.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI7",
+        "GI32"
+      ]
+    },
+    {
+      "name": "GLP-1",
+      "kind": "Hormones & signals",
+      "source": "Made by gut enteroendocrine cells and released into blood, unlike the serotonin and synaptic signals those cells also use.",
+      "action": "Soluble peptide that diffuses into enteric vessels, circulates and acts on the central nervous system; drugs that copy it are used in fatty liver disease and diabetes.",
+      "lecture": "GI34",
+      "lectures": [
+        "GI34",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Motilin",
+      "kind": "Hormones & signals",
+      "source": "Mo cells of the small intestine.",
+      "control": "Rises in cycles during fasting, 1.5 to 4 hours after a meal; eating or snacking shuts it off. Erythromycin mimics it.",
+      "action": "Starts the housekeeping waves that sweep from the antrum to the terminal ileum and clear residue and bacteria.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI33",
+        "GI32",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Somatostatin",
+      "kind": "Hormones & signals",
+      "source": "Paracrine peptide of the stomach, gut mucosa and pancreatic islets; acts on SSTR2 through Gi.",
+      "control": "On: falling gastric pH, CGRP and VIP neurons. Off: vagal acetylcholine, and histamine at H3 receptors.",
+      "action": "General brake: lowers acid directly and by cutting histamine and gastrin; also reduces pancreatic secretion, insulin, glucagon and gallbladder contraction.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI33",
+        "GI12",
+        "GI32",
+        "GI46"
+      ],
+      "avoid": [
+        "D cell"
+      ]
+    },
+    {
+      "name": "Histamine",
+      "kind": "Hormones & signals",
+      "source": "Paracrine amine of the oxyntic mucosa, released next to parietal cells.",
+      "control": "Released by gastrin acting on CCK2 receptors; restrained by somatostatin.",
+      "action": "Binds H2 (Gs) to raise cAMP in parietal cells, the only one of the three acid stimulants that does not use calcium; H3 binding quiets D cells.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI12",
+        "GI11",
+        "GI5",
+        "GI32"
+      ],
+      "avoid": [
+        "Enterochromaffin-like (ECL) cell"
+      ]
+    },
+    {
+      "name": "Acetylcholine",
+      "kind": "Hormones & signals",
+      "source": "Vagal and enteric excitatory nerve endings; acts on M3 (Gq) receptors.",
+      "control": "Released by sight, smell or taste of food and by stretch of the stomach, through the vagus.",
+      "action": "Raises Ca2+ in parietal, salivary and acinar cells, moves slow waves toward threshold, and contracts gut muscle behind a bolus.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI6",
+        "GI16",
+        "GI33",
+        "GI14",
+        "GI12",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Gastrin-releasing peptide (GRP, bombesin)",
+      "kind": "Hormones & signals",
+      "source": "Vagally driven enteric neurons in the antrum, and neurons of the pancreatic ganglia.",
+      "control": "Nerve firing set off by the vagus and by luminal protein.",
+      "action": "Neuropeptide that makes G cells secrete in the long vagovagal reflex; atropine would not block it. In the pancreas it raises acinar Ca2+.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI16",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Vasoactive intestinal peptide (VIP)",
+      "kind": "Hormones & signals",
+      "source": "Released by parasympathetic ganglia and inhibitory enteric neurons.",
+      "control": "On: distension and vagal input. Off: adrenergic input.",
+      "action": "Relaxes the gastric fundus to make room for a meal and opens sphincters; raises epithelial cAMP so Cl- and water pour into the lumen. Excess causes watery diarrhea with low K+.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI7",
+        "GI6",
+        "GI16",
+        "GI14"
+      ],
+      "avoid": {
+        "control": [
+          "Acetylcholine",
+          "Myenteric (Auerbach) plexus"
+        ]
+      }
+    },
+    {
+      "name": "Nitric oxide",
+      "kind": "Hormones & signals",
+      "source": "Gas made from arginine by three synthase isoforms: endothelial, neuronal and inducible (macrophage).",
+      "control": "Two of its synthases are switched on by calcium; the macrophage form is induced by infection.",
+      "action": "Diffuses into smooth muscle and relaxes it: dilates vessels, opens the lower esophageal sphincter and relaxes bowel ahead of a bolus.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53",
+        "GI6",
+        "GI33",
+        "GI14",
+        "GI7"
+      ]
+    },
+    {
+      "name": "Substance P",
+      "kind": "Hormones & signals",
+      "source": "Excitatory enteric motor neurons and vagal afferents; acts on NK1 receptors.",
+      "action": "Peptide partner of acetylcholine that tightens the lower esophageal sphincter and contracts bowel above a bolus; also carries a chemotherapy vomiting signal to the brain.",
+      "lecture": "GI6",
+      "lectures": [
+        "GI6",
+        "GI33",
+        "GI29",
+        "GI16"
+      ]
+    },
+    {
+      "name": "Serotonin (5-HT)",
+      "kind": "Hormones & signals",
+      "source": "Made from tryptophan in the gut epithelium, which releases it into the mucosa.",
+      "control": "Released by distension, luminal chemicals and chemotherapy injury of the mucosa.",
+      "action": "Starts the peristaltic reflex by exciting intrinsic sensory neurons (5-HT1P, 5-HT4) and sends pain and nausea signals centrally through 5-HT3.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI34",
+        "GI46",
+        "GI29"
+      ],
+      "avoid": [
+        "Enterochromaffin cell"
+      ]
+    },
+    {
+      "name": "Prostaglandins E2 and I2",
+      "kind": "Hormones & signals",
+      "source": "Made in the gastric mucosa from arachidonic acid by COX-1 and COX-2.",
+      "control": "Synthesis is blocked by NSAIDs, and by glucocorticoids one step earlier at phospholipase A2.",
+      "action": "Protect the stomach on every level: lower parietal cAMP through Gi, raise mucus and bicarbonate, keep mucosal blood flowing and speed cell renewal.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI12",
+        "GI5"
+      ]
+    },
+    {
+      "name": "Guanylin and uroguanylin",
+      "kind": "Hormones & signals",
+      "source": "Intestinal peptides that bind a receptor on the luminal face of the enterocyte which is itself an enzyme.",
+      "action": "Natural ligands of guanylate cyclase C: cGMP rises, CFTR opens, and Cl- and water enter the lumen. Linaclotide copies them.",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "FGF19",
+      "kind": "Hormones & signals",
+      "source": "Made by ileal enterocytes and carried in portal blood to beta-Klotho/FGFR4 on hepatocytes.",
+      "control": "Secretion rises when bile acids are absorbed and bind a nuclear receptor in the ileal cell; falls when bile acids are lost.",
+      "action": "Messenger from ileum to liver that lowers CYP7A1 expression, so fewer new bile acids are made.",
+      "lecture": "GI14",
+      "lectures": [
+        "GI14"
+      ]
+    },
+    {
+      "name": "Farnesoid X receptor (FXR)",
+      "kind": "Hormones & signals",
+      "source": "Nuclear receptor in ileal enterocytes and hepatocytes; works as a pair with RXR on DNA.",
+      "control": "Bile acids are the ligand: corepressors leave and coactivators bind.",
+      "action": "Transcription factor that protects cells from bile acid excess: less synthesis and ileal uptake, more export, and less lipogenesis and gluconeogenesis.",
+      "lecture": "GI14",
+      "lectures": [
+        "GI14"
+      ]
+    },
+    {
+      "name": "Insulin",
+      "kind": "Hormones & signals",
+      "control": "Rises after a carbohydrate meal and is boosted by GIP; absent in untreated type 1 diabetes.",
+      "action": "Fed-state hormone that works through phosphatases: strips phosphate from the adipose lipase (off) and from acetyl CoA carboxylase (on), so fat is made and stored.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30",
+        "GI31",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Glucagon and epinephrine",
+      "kind": "Hormones & signals",
+      "control": "Rise with fasting or stress, when blood sugar is needed.",
+      "action": "Raise cAMP and protein kinase A, which phosphorylates the adipose lipase (on) and acetyl CoA carboxylase (off), so fat is released and burned.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30",
+        "GI31"
+      ]
+    },
+    {
+      "name": "Malonyl CoA",
+      "kind": "Hormones & signals",
+      "source": "Three-carbon intermediate in the cytosol of a fed liver cell.",
+      "control": "High after a carbohydrate meal; falls when protein kinase A or AMPK is active.",
+      "action": "Molecule that donates two carbons at a time to a growing fatty acid and, while it does, blocks CPT-I so new fat is not burned.",
+      "lecture": "GI31",
+      "lectures": [
+        "GI31",
+        "GI30"
+      ],
+      "avoid": {
+        "control": [
+          "Acetyl-CoA carboxylase"
+        ]
+      }
+    },
+    {
+      "name": "N-acetylglutamate",
+      "kind": "Hormones & signals",
+      "source": "Made in liver from an amino acid and acetyl CoA.",
+      "control": "Its synthesis is stimulated by arginine.",
+      "action": "Small allosteric activator that switches on carbamoyl phosphate synthetase I, the pace-setting step of urea synthesis.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Parotid gland",
+      "kind": "Cells & glands",
+      "source": "Largest of its group, in front of the ear between mastoid and ramus. Acini all serous: dark and granular. Drains by Stensen duct.",
+      "control": "Parasympathetic fibers in the glossopharyngeal nerve (CN IX).",
+      "action": "Makes watery, enzyme-rich saliva, about 25% of the daily volume.",
+      "lecture": "GI5",
+      "lectures": [
+        "GI5",
+        "GI6"
+      ]
+    },
+    {
+      "name": "Submandibular gland",
+      "kind": "Cells & glands",
+      "source": "Against the inner surface of the mandible. Mixed acini, mostly serous with plentiful pale mucous ones. Drains by Wharton duct.",
+      "action": "Makes about 70% of daily saliva although it is only the second largest of its group; fluid is part watery, part mucous.",
+      "lecture": "GI5",
+      "lectures": [
+        "GI5",
+        "GI6"
+      ]
+    },
+    {
+      "name": "Sublingual gland",
+      "kind": "Cells & glands",
+      "source": "Floor of the mouth, poorly encapsulated with prominent septa. Acini almost all pale and mucous.",
+      "action": "Smallest of its group: adds about 5% of saliva, thick and rich in mucin.",
+      "lecture": "GI5",
+      "lectures": [
+        "GI5",
+        "GI6"
+      ]
+    },
+    {
+      "name": "Taste receptor (neuroepithelial) cell",
+      "kind": "Cells & glands",
+      "source": "In pale, barrel-shaped bodies within tongue papillae, opening at an apical pore; replaced from basal stem cells.",
+      "control": "Responds to chemicals dissolved in saliva or in the fluid of von Ebner glands.",
+      "action": "Turns sweet, salty, bitter, sour and savory chemicals into signals for CN VII, IX and X.",
+      "lecture": "GI5",
+      "lectures": [
+        "GI5"
+      ]
+    },
+    {
+      "name": "Parietal cell",
+      "kind": "Cells & glands",
+      "source": "Oxyntic glands of fundus and body, mostly in the neck. Pink, triangular, many mitochondria, deep canaliculi.",
+      "control": "On: acetylcholine (M3), gastrin (CCK2), histamine (H2). Off: somatostatin and prostaglandins.",
+      "action": "Pumps H+ into the lumen while HCO3- leaves to the blood for Cl-, and secretes intrinsic factor.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI5",
+        "GI11",
+        "GI12"
+      ]
+    },
+    {
+      "name": "Chief cell",
+      "kind": "Cells & glands",
+      "source": "Basal half of oxyntic glands. Pyramidal, blue at the base from rough ER and pink at the apex from granules.",
+      "control": "Stimulated by acetylcholine, gastrin, secretin, CCK and acid.",
+      "action": "Stores and releases pepsinogen, which does nothing until it meets acid.",
+      "lecture": "GI5",
+      "lectures": [
+        "GI5",
+        "GI7",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Mucous neck cell",
+      "kind": "Cells & glands",
+      "source": "Just below the base of the gastric pit, between parietal cells. Cuboidal and more basophilic than the surface lining.",
+      "action": "Secretes a less alkaline mucus than the lining above it and is replaced only every 6 to 150 days.",
+      "lecture": "GI5",
+      "lectures": [
+        "GI5",
+        "GI7",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Surface mucous cell",
+      "kind": "Cells & glands",
+      "source": "Simple columnar sheet over the whole gastric lumen and its pits, sealed by tight junctions.",
+      "control": "Supported by prostaglandin E2; weakened by NSAIDs.",
+      "action": "Coats the stomach with alkaline, bicarbonate-rich gel and is itself replaced every 3 to 5 days.",
+      "lecture": "GI5",
+      "lectures": [
+        "GI5",
+        "GI7",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Enterochromaffin-like (ECL) cell",
+      "kind": "Cells & glands",
+      "source": "Endocrine cell of the oxyntic glands (fundus and body); gives rise to gastric carcinoid tumors.",
+      "control": "Driven by gastrin through CCK2 receptors; multiplies when gastrin stays high. Restrained by D cells.",
+      "action": "Releases histamine onto neighboring parietal cells.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI12",
+        "GI9",
+        "GI11"
+      ]
+    },
+    {
+      "name": "G cell",
+      "kind": "Cells & glands",
+      "source": "Hallmark endocrine cell of the pyloric (antral) glands; some lie in the duodenum.",
+      "control": "Excited by GRP neurons, acetylcholine, amino acids and calcium; restrained by nearby D cells.",
+      "action": "Releases gastrin into the blood, not into the lumen.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI5",
+        "GI33",
+        "GI12"
+      ]
+    },
+    {
+      "name": "D cell",
+      "kind": "Cells & glands",
+      "source": "Endocrine cell found in both oxyntic and pyloric glands, with long processes that end on its neighbors.",
+      "control": "Turned on by luminal acid through CGRP neurons; turned off by the vagus and by chronic H. pylori infection.",
+      "action": "Releases somatostatin next to parietal, ECL and G cells as a constant local brake.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Enterochromaffin cell",
+      "kind": "Cells & glands",
+      "source": "Sensor cell scattered in the intestinal epithelium, in contact with submucosal sensory nerve endings.",
+      "control": "Fires when the bowel wall is stretched or its lining is injured by chemotherapy.",
+      "action": "Converts tryptophan to serotonin and releases it into the mucosa to begin the peristaltic reflex.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI46",
+        "GI34",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Enterocyte",
+      "kind": "Cells & glands",
+      "source": "Most common cell on the villus: tall columnar with a striped apical edge of microvilli and tight junctions.",
+      "action": "Finishes digestion on its surface, takes up the products, rebuilds triglyceride and ships it to the lacteal in chylomicrons.",
+      "lecture": "GI32",
+      "lectures": [
+        "GI32",
+        "GI33",
+        "GI14"
+      ]
+    },
+    {
+      "name": "Goblet cell",
+      "kind": "Cells & glands",
+      "source": "Single-cell gland with a pale, swollen apex; numbers rise steadily from duodenum to rectum.",
+      "action": "Secretes mucin that lubricates stool and forms the first layer of the gut barrier.",
+      "lecture": "GI32",
+      "lectures": [
+        "GI32",
+        "GI33",
+        "GI34"
+      ]
+    },
+    {
+      "name": "Paneth cell",
+      "kind": "Cells & glands",
+      "source": "Base of the small bowel crypt, bright pink apical granules over a blue base; normally absent from the distal colon.",
+      "action": "Releases lysozyme and alpha-defensins to control the local bacteria.",
+      "lecture": "GI32",
+      "lectures": [
+        "GI32",
+        "GI33",
+        "GI34"
+      ]
+    },
+    {
+      "name": "M (microfold) cell",
+      "kind": "Cells & glands",
+      "source": "Modified absorptive cell lying over Peyer patches and other lymphoid nodules, mostly in the ileum.",
+      "action": "Carries microbes and large molecules from the lumen to the lymphoid tissue beneath, the first step toward secretory IgA.",
+      "lecture": "GI32",
+      "lectures": [
+        "GI32",
+        "GI33",
+        "GI34"
+      ]
+    },
+    {
+      "name": "Intestinal stem cell",
+      "kind": "Cells & glands",
+      "source": "Base of the crypt in small bowel; lower third of the gland in colon. No secretory product.",
+      "control": "Proliferation signals are strongest at the crypt base and fade toward the villus.",
+      "action": "Divides to supply every other epithelial type; daughters migrate up and are shed at the tip within about a week.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI32",
+        "GI34"
+      ]
+    },
+    {
+      "name": "Brunner glands",
+      "kind": "Cells & glands",
+      "source": "Coiled tubes in the submucosa of the duodenum, densest in its first part; their ducts empty into the crypts.",
+      "action": "Pour out very alkaline mucin (pH 8.1-9.3) that neutralizes chyme and suits pancreatic enzymes.",
+      "lecture": "GI32",
+      "lectures": [
+        "GI32",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Hepatocyte",
+      "kind": "Cells & glands",
+      "source": "Plates one cell thick. Large, polyhedral, round central nucleus, sometimes two; granular from about 1,000 mitochondria.",
+      "action": "Secretes albumin and clotting factors into blood on one face and bile into a canaliculus on the other; makes urea and conjugates bilirubin.",
+      "lecture": "GI13",
+      "lectures": [
+        "GI13",
+        "GI14",
+        "GI15",
+        "GI53"
+      ],
+      "avoid": [
+        "Zone 1 (periportal) hepatocytes",
+        "Zone 3 (centrilobular) hepatocytes"
+      ]
+    },
+    {
+      "name": "Kupffer cell",
+      "kind": "Cells & glands",
+      "source": "Resident macrophage inside the liver sinusoid.",
+      "control": "Activated by bacterial debris in portal blood and by alcohol injury.",
+      "action": "Clears gut microbial debris, breaks down old red cells, and signals neighbors to lay down scar.",
+      "lecture": "GI13",
+      "lectures": [
+        "GI13",
+        "GI14",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatic stellate (Ito) cell",
+      "kind": "Cells & glands",
+      "source": "Space of Disse, between endothelium and hepatocyte; filled with lipid droplets at rest.",
+      "control": "Activated by TGF-beta and macrophage signals, becoming a myofibroblast.",
+      "action": "Stores vitamin A in health; makes the collagen of liver fibrosis when injured.",
+      "lecture": "GI13",
+      "lectures": [
+        "GI13",
+        "GI14",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Liver sinusoidal endothelial cell",
+      "kind": "Cells & glands",
+      "source": "Thin lining of the hepatic capillary with open gaps and no basement membrane.",
+      "action": "Lets plasma and molecules as large as albumin pass freely to the hepatocyte surface while holding back blood cells.",
+      "lecture": "GI14",
+      "lectures": [
+        "GI14",
+        "GI13"
+      ]
+    },
+    {
+      "name": "Gallbladder epithelium",
+      "kind": "Cells & glands",
+      "source": "Lines the storage sac under the liver, fed through the cystic duct.",
+      "action": "Absorbs Na+, Cl-, bicarbonate and water, concentrating bile salts 10 to 20 times between meals.",
+      "lecture": "GI14",
+      "lectures": [
+        "GI14",
+        "GI13"
+      ]
+    },
+    {
+      "name": "Pancreatic acinar cell",
+      "kind": "Cells & glands",
+      "source": "Bulk of the pancreas: serous clusters at duct ends, with basal rough ER and acidophilic apical granules.",
+      "control": "CCK, acetylcholine and GRP raise Ca2+; VIP and secretin raise cAMP. Both together are synergistic.",
+      "action": "Secretes proteases as inactive precursors, and amylase and lipase in active form.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI13"
+      ]
+    },
+    {
+      "name": "Pancreatic duct cell (with centroacinar cells)",
+      "kind": "Cells & glands",
+      "source": "From the lumen of the acinus onward in the pancreas; many mitochondria, no zymogen granules.",
+      "control": "Driven mainly by secretin through cAMP; acetylcholine and CCK add to it.",
+      "action": "Adds watery bicarbonate by trading it for luminal Cl-, which CFTR recycles.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI13"
+      ]
+    },
+    {
+      "name": "Interstitial cells of Cajal",
+      "kind": "Cells & glands",
+      "source": "Between the muscle layers near the myenteric plexus, joined to smooth muscle by gap junctions; GIST is thought to arise here.",
+      "control": "Acetylcholine and stretch bring their rhythm to threshold; norepinephrine moves it away.",
+      "action": "Pacemakers that generate slow waves in stomach, small bowel and colon.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI7",
+        "GI34",
+        "GI9"
+      ]
+    },
+    {
+      "name": "Myenteric (Auerbach) plexus",
+      "kind": "Cells & glands",
+      "source": "Nerve network between the circular and longitudinal muscle layers.",
+      "control": "Vagus and pelvic nerves excite it, sympathetic fibers quiet it; still works when both are cut.",
+      "action": "Runs motility: contraction above a bolus, relaxation below it.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI5",
+        "GI6",
+        "GI7",
+        "GI34"
+      ]
+    },
+    {
+      "name": "Submucosal (Meissner) plexus",
+      "kind": "Cells & glands",
+      "source": "Nerve network in the connective tissue just beneath the muscularis mucosae.",
+      "action": "Controls epithelial secretion and local blood flow, with little role in moving contents along.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI5",
+        "GI6",
+        "GI7"
+      ]
+    },
+    {
+      "name": "Enteric glia",
+      "kind": "Cells & glands",
+      "source": "Neural crest cells in every layer of the gut wall that look like astrocytes but express SOX10.",
+      "action": "Keep gut neurons alive and adjust motility and secretory reflexes through calcium signals.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33"
+      ]
+    },
+    {
+      "name": "Zone 1 (periportal) hepatocytes",
+      "kind": "Cells & glands",
+      "source": "Liver cells next to the portal triad, with the highest oxygen supply in the acinus.",
+      "action": "Meet gut-derived infections and toxins first; last to suffer when blood flow falls.",
+      "lecture": "GI13",
+      "lectures": [
+        "GI13",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Zone 3 (centrilobular) hepatocytes",
+      "kind": "Cells & glands",
+      "source": "Liver cells around the terminal hepatic venule, with the lowest oxygen supply in the acinus.",
+      "action": "First to die in low flow states, and the site of acetaminophen injury.",
+      "lecture": "GI13",
+      "lectures": [
+        "GI13",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Salivary amylase",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Serous acini of the large paired glands around the mouth, chiefly the one in front of the ear; works in the bolus until stomach acid stops it.",
+      "action": "Begins starch digestion during chewing, before food is swallowed.",
+      "lecture": "GI6",
+      "lectures": [
+        "GI6",
+        "GI5"
+      ]
+    },
+    {
+      "name": "Lingual lipase",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Small serous glands under the circumvallate papillae; swallowed with the bolus and keeps working in stomach acid.",
+      "action": "Begins breakdown of triglyceride before any bile or pancreatic juice is present.",
+      "lecture": "GI6",
+      "lectures": [
+        "GI6",
+        "GI14"
+      ]
+    },
+    {
+      "name": "R protein (haptocorrin)",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Glycoprotein from the salivary glands that travels with food to the duodenum.",
+      "control": "Destroyed by pancreatic proteases in the duodenum, which frees its cargo.",
+      "action": "Binds vitamin B12 in the stomach and shields it from acid.",
+      "lecture": "GI6",
+      "lectures": [
+        "GI6",
+        "GI7",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Intrinsic factor",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Glycoprotein secreted into the lumen by parietal cells of the gastric fundus and body.",
+      "control": "Lost when parietal cells are destroyed by antibodies or the stomach is removed.",
+      "action": "Picks up vitamin B12 in the duodenum, not in the stomach, and carries it to be absorbed in the terminal ileum.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI33",
+        "GI5",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Pepsin",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Gastric lumen, from a precursor stored in chief cell granules.",
+      "control": "Precursor is cut when pH is low, then the product cuts more of it; best near pH 3, inactive in the duodenum.",
+      "action": "Cuts acid-denatured protein into peptides of varying length.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI5",
+        "GI16",
+        "GI49"
+      ]
+    },
+    {
+      "name": "H+/K+ ATPase (proton pump)",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Membrane of the parietal cell canaliculus, facing the lumen.",
+      "control": "cAMP and Ca2+ kinases fuse it into the surface membrane; omeprazole-type drugs block it.",
+      "action": "Uses ATP to drive acid into the gastric lumen in exchange for potassium.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI5",
+        "GI11",
+        "GI12"
+      ]
+    },
+    {
+      "name": "Carbonic anhydrase",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Cytoplasm of both parietal cells and pancreatic duct cells.",
+      "action": "Combines CO2 and water to supply H+ for the stomach and HCO3- for pancreatic juice.",
+      "lecture": "GI7",
+      "lectures": [
+        "GI7",
+        "GI16",
+        "GI12"
+      ]
+    },
+    {
+      "name": "Enteropeptidase (enterokinase)",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Brush border of the duodenum, not the pancreas.",
+      "action": "Makes the first trypsin from its precursor and so starts the whole protease cascade; without it amylase and lipase still work.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI24",
+        "GI20",
+        "GI49"
+      ]
+    },
+    {
+      "name": "Trypsin",
+      "kind": "Digestive enzymes & transporters",
+      "control": "Switched on by a duodenal brush border enzyme and then by itself; cathepsin B does so wrongly in pancreatitis.",
+      "action": "Converts chymotrypsinogen, proelastase, procarboxypeptidase and prophospholipase A2 to active forms.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI24",
+        "GI20",
+        "GI49"
+      ]
+    },
+    {
+      "name": "Chymotrypsin and elastase",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Pancreatic endopeptidases, active only in the duodenal lumen; in pancreatitis one of the pair digests vessel walls and causes hemorrhage.",
+      "action": "Cut peptide bonds in the middle of the chain to give oligopeptides, but do not activate the other precursors.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Carboxypeptidases A and B",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Exopeptidases of pancreatic juice, working in the duodenal lumen.",
+      "action": "Clip single amino acids off the C-terminal end of a peptide.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16"
+      ]
+    },
+    {
+      "name": "Pancreatic lipase",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Acinar cells, secreted already active; works on the surface of bile-coated droplets.",
+      "control": "Needs bile to spread the fat and bicarbonate to raise duodenal pH; no activation by trypsin.",
+      "action": "Splits two fatty acids from each triglyceride, leaving a monoglyceride.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI33",
+        "GI14",
+        "GI38"
+      ]
+    },
+    {
+      "name": "Pancreatic amylase",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Acinar cells, secreted already active because the gland holds no starch.",
+      "action": "Splits starch into maltose in the duodenal lumen, leaving the last cut to the brush border.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Phospholipase A2",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Secreted by the pancreas as a proenzyme; a related form in many cells frees arachidonic acid.",
+      "control": "Pancreatic form is activated by trypsin; the cellular form is inhibited by glucocorticoids.",
+      "action": "Cuts membrane phospholipids; loose in the blood in pancreatitis, it destroys lung surfactant.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI24",
+        "GI12",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Lactase",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Disaccharidase fixed to the microvilli of the small bowel; low in many healthy people whose biopsy is normal.",
+      "action": "Splits milk sugar into glucose and galactose; without it the sugar holds water in the lumen and colonic bacteria make hydrogen.",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "SGLT1",
+      "kind": "Digestive enzymes & transporters",
+      "control": "Powered by the low cell sodium that the basolateral Na+/K+ pump maintains.",
+      "action": "Carries glucose and galactose, never fructose, into the cell together with Na+.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33"
+      ]
+    },
+    {
+      "name": "GLUT5",
+      "kind": "Digestive enzymes & transporters",
+      "control": "Driven only by the concentration gradient; needs no sodium or ATP.",
+      "action": "Lets fructose alone enter the enterocyte.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33"
+      ]
+    },
+    {
+      "name": "GLUT2",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Basolateral membrane of the enterocyte, facing the blood: a passive carrier that burns no ATP.",
+      "action": "Passes glucose, galactose and fructose out of the cell toward portal blood by facilitated diffusion.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33"
+      ]
+    },
+    {
+      "name": "PEPT1",
+      "kind": "Digestive enzymes & transporters",
+      "control": "Powered by an H+ gradient, not directly by sodium.",
+      "action": "Brings in dipeptides and tripeptides, which are then split to amino acids inside the cell.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33"
+      ]
+    },
+    {
+      "name": "Na+/K+ ATPase",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Basolateral membrane of every enterocyte and colonocyte; the step where the cell spends its own energy for absorption.",
+      "action": "Keeps sodium low inside the cell, the gradient that powers uptake of glucose and most amino acids and, in the colon, water recovery.",
+      "lecture": "GI32",
+      "lectures": [
+        "GI32",
+        "GI33"
+      ]
+    },
+    {
+      "name": "CFTR",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Apical membrane of pancreatic duct and intestinal epithelial cells.",
+      "control": "Opened by cAMP (secretin, VIP) and by cGMP.",
+      "action": "Lets Cl- out to the lumen; in the duct this keeps bicarbonate exchange going and thins the juice.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI33",
+        "GI46"
+      ]
+    },
+    {
+      "name": "MRP2 (ABCC2)",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Canalicular membrane of the hepatocyte.",
+      "action": "Pumps bilirubin glucuronides into bile, the slowest step in bilirubin disposal.",
+      "lecture": "GI14",
+      "lectures": [
+        "GI14",
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "ASBT",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Apical membrane of enterocytes in the distal ileum only.",
+      "control": "Needs sodium; its expression falls when FXR is activated.",
+      "action": "Reclaims conjugated bile salts so about 95% return to the liver in portal blood.",
+      "lecture": "GI14",
+      "lectures": [
+        "GI14"
+      ]
+    },
+    {
+      "name": "Microsomal triglyceride transfer protein (MTTP)",
+      "kind": "Digestive enzymes & transporters",
+      "source": "Inside the enterocyte, where absorbed fat is packaged.",
+      "action": "Loads fat onto apolipoprotein B so chylomicrons can form; without it fat stays trapped in the cell.",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "ALA synthase 1 (ALAS1)",
+      "kind": "Metabolic enzymes",
+      "source": "Mitochondria of all tissues, most important in liver, where it supplies cytochrome P450.",
+      "control": "Hemin represses its gene, speeds decay of its mRNA and blocks its import into mitochondria. Rises when CYP inducers use up heme.",
+      "action": "Joins glycine and succinyl CoA, with PLP, in the rate-limiting step that overshoots in acute porphyria attacks.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "ALA synthase 2 (ALAS2)",
+      "kind": "Metabolic enzymes",
+      "source": "Mitochondria of erythroid cells only: fetal liver and adult marrow; gene on the X chromosome.",
+      "control": "Governed by intracellular Fe2+, not by hemin.",
+      "action": "Joins glycine and succinyl CoA, with PLP, to begin the heme that fills hemoglobin; its loss leaves iron stranded around the nucleus.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Ferrochelatase",
+      "kind": "Metabolic enzymes",
+      "source": "Mitochondrion, last of eight steps.",
+      "control": "Blocked by lead.",
+      "action": "Inserts Fe2+ into protoporphyrin IX to finish heme.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Heme oxygenase",
+      "kind": "Metabolic enzymes",
+      "source": "Macrophages that take up senescent red cells.",
+      "action": "Opens the porphyrin ring, freeing iron and leaving green biliverdin: the rate-limiting step of bilirubin production.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "UDP-glucuronosyltransferase (UGT1A1)",
+      "kind": "Metabolic enzymes",
+      "control": "Low at birth and mature within weeks to months; partly inducible by phenobarbital.",
+      "action": "Adds two glucuronic acids to bilirubin so it dissolves in bile.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21",
+        "GI14"
+      ]
+    },
+    {
+      "name": "Cholesterol 7 alpha-hydroxylase (CYP7A1)",
+      "kind": "Metabolic enzymes",
+      "control": "Turned down by FGF19 arriving from the ileum; rises when bile acids are lost in stool.",
+      "action": "Rate-limiting step in turning a membrane sterol into primary bile acids.",
+      "lecture": "GI14",
+      "lectures": [
+        "GI14"
+      ]
+    },
+    {
+      "name": "Hormone-sensitive lipase",
+      "kind": "Metabolic enzymes",
+      "control": "On when phosphorylated by protein kinase A (glucagon, epinephrine); off when insulin's phosphatase removes the phosphate.",
+      "action": "Frees fatty acids and glycerol from stored triglyceride: the first regulated step of fat breakdown.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30",
+        "GI31"
+      ]
+    },
+    {
+      "name": "Carnitine palmitoyltransferase I (CPT-I)",
+      "kind": "Metabolic enzymes",
+      "source": "Outer mitochondrial membrane.",
+      "control": "Blocked by malonyl CoA; medium and short chains do not need it.",
+      "action": "Hands a long-chain fatty acyl group from CoA to its shuttle molecule: the rate-limiting step of long-chain oxidation.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30",
+        "GI31"
+      ]
+    },
+    {
+      "name": "Acyl-CoA dehydrogenase",
+      "kind": "Metabolic enzymes",
+      "source": "Mitochondrial matrix, as separate forms for short, medium and long chains.",
+      "action": "First reaction of each beta-oxidation cycle: makes a double bond and one FADH2.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30"
+      ]
+    },
+    {
+      "name": "Methylmalonyl-CoA mutase",
+      "kind": "Metabolic enzymes",
+      "source": "Mitochondria; final step in handling the three carbons left from odd chains, valine, isoleucine, methionine and threonine.",
+      "control": "Cannot work without vitamin B12.",
+      "action": "Rearranges its substrate into succinyl CoA for the TCA cycle.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30",
+        "GI49"
+      ]
+    },
+    {
+      "name": "HMG-CoA synthase",
+      "kind": "Metabolic enzymes",
+      "control": "Speeds up when insulin is low relative to glucagon and acetyl CoA piles up.",
+      "action": "Rate-limiting step of ketone body production, combining three acetyl CoA in all.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30"
+      ]
+    },
+    {
+      "name": "Thiophorase",
+      "kind": "Metabolic enzymes",
+      "source": "Brain, heart, muscle and kidney; absent from liver.",
+      "action": "Lets tissues turn acetoacetate back into acetyl CoA for fuel.",
+      "lecture": "GI30",
+      "lectures": [
+        "GI30"
+      ]
+    },
+    {
+      "name": "Citrate lyase",
+      "kind": "Metabolic enzymes",
+      "source": "Cytosol, at the receiving end of the carrier that brings two-carbon units out of mitochondria.",
+      "action": "Splits the carrier exported from mitochondria back into acetyl CoA and oxaloacetate for fat synthesis.",
+      "lecture": "GI31",
+      "lectures": [
+        "GI31"
+      ]
+    },
+    {
+      "name": "Acetyl-CoA carboxylase",
+      "kind": "Metabolic enzymes",
+      "source": "Cytosol of the liver cell; biotin-dependent.",
+      "control": "On: insulin's phosphatase, citrate. Off: protein kinase A, AMPK, palmitoyl CoA.",
+      "action": "Makes malonyl CoA, the rate-limiting and committed step of fat synthesis.",
+      "lecture": "GI31",
+      "lectures": [
+        "GI31",
+        "GI30"
+      ]
+    },
+    {
+      "name": "Fatty acid synthase",
+      "kind": "Metabolic enzymes",
+      "source": "Cytosol of the liver cell: one polypeptide with seven activities and a swinging arm made from vitamin B5.",
+      "action": "Repeats condensation, reduction, dehydration and reduction with NADPH until a 16-carbon chain is complete.",
+      "lecture": "GI31",
+      "lectures": [
+        "GI31"
+      ]
+    },
+    {
+      "name": "Malic enzyme",
+      "kind": "Metabolic enzymes",
+      "source": "Cytosol, in the route that returns oxaloacetate carbon to the mitochondrion.",
+      "action": "Converts malate to pyruvate and CO2, giving a small share of the NADPH for fat synthesis.",
+      "lecture": "GI31",
+      "lectures": [
+        "GI31"
+      ]
+    },
+    {
+      "name": "Glycerol kinase",
+      "kind": "Metabolic enzymes",
+      "source": "Present in liver, absent from adipose tissue.",
+      "action": "Lets the liver reuse the three-carbon backbone freed by lipolysis for new triglyceride; fat cells must use glucose instead.",
+      "lecture": "GI31",
+      "lectures": [
+        "GI31"
+      ]
+    },
+    {
+      "name": "Carbamoyl phosphate synthetase I",
+      "kind": "Metabolic enzymes",
+      "control": "Needs N-acetylglutamate as its activator; made in larger amounts on a high-protein diet or in fasting.",
+      "action": "Combines free NH4+, CO2 and 2 ATP: the rate-limiting entry to the urea cycle.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Ornithine transcarbamylase",
+      "kind": "Metabolic enzymes",
+      "source": "Second step of the urea cycle, still inside the mitochondrion; X-linked gene.",
+      "action": "Makes citrulline, which then leaves the mitochondrion for the cytosol.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Argininosuccinate synthetase",
+      "kind": "Metabolic enzymes",
+      "source": "Cytosol of the liver cell, third step of the urea cycle.",
+      "action": "Joins citrulline to aspartate, adding the second nitrogen; ATP is split to AMP.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Argininosuccinate lyase",
+      "kind": "Metabolic enzymes",
+      "source": "Cytosol of the liver cell, fourth step of the urea cycle.",
+      "action": "Releases fumarate, which links the urea cycle to the TCA cycle, and arginine.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Arginase",
+      "kind": "Metabolic enzymes",
+      "source": "Cytosol of the liver cell, last step of the urea cycle.",
+      "action": "Splits off urea and regenerates ornithine for the next turn.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Glutamine synthetase",
+      "kind": "Metabolic enzymes",
+      "source": "Muscle and other peripheral tissues, at the sending end of nitrogen transport to the liver.",
+      "action": "Spends ATP to fix free NH4+ onto glutamate, making a safe nitrogen carrier for the blood.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Glutaminase",
+      "kind": "Metabolic enzymes",
+      "source": "Liver, at the receiving end of nitrogen transport from muscle.",
+      "action": "Hydrolyzes the side-chain nitrogen of a transported amino acid, giving glutamate and NH4+ without using ATP.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Glutamate dehydrogenase",
+      "kind": "Metabolic enzymes",
+      "source": "Mainly liver; second half of the two-stage route that removes most amino groups.",
+      "control": "Reversible: NAD+ is used to release ammonium, NADPH to capture it.",
+      "action": "Frees NH4+ and regenerates alpha-ketoglutarate.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53",
+        "GI49"
+      ]
+    },
+    {
+      "name": "Aminotransferases (ALT, AST)",
+      "kind": "Metabolic enzymes",
+      "source": "Muscle and liver cells; leak into blood when hepatocytes are injured.",
+      "control": "Need PLP from vitamin B6; freely reversible.",
+      "action": "Move an amino group to alpha-ketoglutarate without ever releasing free NH4+; pyruvate becomes alanine.",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53",
+        "GI49",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Branched-chain alpha-keto acid dehydrogenase",
+      "kind": "Metabolic enzymes",
+      "source": "Large complex, third sibling of the ones that act on pyruvate and within the TCA cycle; important in muscle.",
+      "control": "Needs five cofactors: TPP, lipoic acid, CoA, FAD and NAD.",
+      "action": "Second step for leucine, isoleucine and valine: oxidative decarboxylation after the amino group is gone.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Phenylalanine hydroxylase",
+      "kind": "Metabolic enzymes",
+      "source": "First step in breakdown of an essential aromatic amino acid.",
+      "control": "Needs O2 and tetrahydrobiopterin, which dihydropteridine reductase regenerates.",
+      "action": "Makes tyrosine; when it fails tyrosine becomes essential.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    }
+  ]
+}
