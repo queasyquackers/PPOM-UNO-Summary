@@ -2878,5 +2878,77 @@ window.receiveLectureIndex([
     "tags": "Lecture #16",
     "path": "content/json/gi16.file.js",
     "readingTime": 11
+  },
+  {
+    "id": "gi17",
+    "title": "Lecture #17: Osteopathic Considerations of Headaches",
+    "module": "OMM",
+    "tags": "Lecture #17",
+    "path": "content/json/gi17.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi18",
+    "title": "Lecture #18: OMM and the Newborn",
+    "module": "OMM",
+    "tags": "Lecture #18",
+    "path": "content/json/gi18.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi19",
+    "title": "Lecture #19: Venous Sinus Drainage and Sacral Techniques for Headache",
+    "module": "OMM",
+    "tags": "Lecture #19",
+    "path": "content/json/gi19.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi20",
+    "title": "Lecture #20: Pathology of the Pancreas",
+    "module": "Pathology",
+    "tags": "Lecture #20",
+    "path": "content/json/gi20.file.js",
+    "readingTime": 17
+  },
+  {
+    "id": "gi21",
+    "title": "Lecture #21: Hepatobiliary Disorders",
+    "module": "Pathology",
+    "tags": "Lecture #21",
+    "path": "content/json/gi21.file.js",
+    "readingTime": 20
+  },
+  {
+    "id": "gi22",
+    "title": "Lecture #22: Clinical Evaluation of Biliary Disease",
+    "module": "Clinical Medicine",
+    "tags": "Lecture #22",
+    "path": "content/json/gi22.file.js",
+    "readingTime": 14
+  },
+  {
+    "id": "gi23",
+    "title": "Lecture #23: Clinical Hepatitis",
+    "module": "Clinical Medicine",
+    "tags": "Lecture #23",
+    "path": "content/json/gi23.file.js",
+    "readingTime": 16
+  },
+  {
+    "id": "gi24",
+    "title": "Lecture #24: Clinical Pancreatitis",
+    "module": "Clinical",
+    "tags": "Lecture #24",
+    "path": "content/json/gi24.file.js",
+    "readingTime": 11
+  },
+  {
+    "id": "gi25",
+    "title": "Lecture #25: Medical Imaging of the GI Tract",
+    "module": "Radiology",
+    "tags": "Lecture #25",
+    "path": "content/json/gi25.file.js",
+    "readingTime": 13
   }
 ]);
