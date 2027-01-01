@@ -3070,5 +3070,93 @@ window.receiveLectureIndex([
     "tags": "Lecture #42",
     "path": "content/json/gi42.file.js",
     "readingTime": 14
+  },
+  {
+    "id": "gi43",
+    "title": "Lecture #43: OMM and Early Childhood",
+    "module": "OMM",
+    "tags": "Lecture #43",
+    "path": "content/json/gi43.file.js",
+    "readingTime": 11
+  },
+  {
+    "id": "gi44",
+    "title": "Lecture #44: Osteopathic Considerations of GI Issues in Children and Adults",
+    "module": "OMM",
+    "tags": "Lecture #44",
+    "path": "content/json/gi44.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi45",
+    "title": "Lecture #45: Pelvic and Sacral Osteopathic Applications",
+    "module": "OMM",
+    "tags": "Lecture #45",
+    "path": "content/json/gi45.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi46",
+    "title": "Lecture #46: Pharmacology of Disorders of Bowel Motility and Water Flux",
+    "module": "Pharmacology",
+    "tags": "Lecture #46",
+    "path": "content/json/gi46.file.js",
+    "readingTime": 19
+  },
+  {
+    "id": "gi47",
+    "title": "Lecture #47: Surgery: Acute Abdomen",
+    "module": "Surgery",
+    "tags": "Lecture #47",
+    "path": "content/json/gi47.file.js",
+    "readingTime": 17
+  },
+  {
+    "id": "gi48",
+    "title": "Lecture #48: Hernias",
+    "module": "Surgery",
+    "tags": "Lecture #48",
+    "path": "content/json/gi48.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi49",
+    "title": "Lecture #49: Amino Acid Metabolism I - Protein Digestion and Amino Acid Degradation",
+    "module": "Biochemistry",
+    "tags": "Lecture #49",
+    "path": "content/json/gi49.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi50",
+    "title": "Lecture #50: Vascular Diseases of the GI Tract",
+    "module": "Clinical Medicine",
+    "tags": "Lecture #50",
+    "path": "content/json/gi50.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi51",
+    "title": "Lecture #51: Approach to the Poisoned Patient and Gastric Decontamination",
+    "module": "Pharmacology",
+    "tags": "Lecture #51",
+    "path": "content/json/gi51.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi52",
+    "title": "Lecture #52: Toxicology: Caustic and Foreign Body Ingestions",
+    "module": "Pharmacology",
+    "tags": "Lecture #52",
+    "path": "content/json/gi52.file.js",
+    "readingTime": 14
+  },
+  {
+    "id": "gi53",
+    "title": "Lecture #53: Amino Acid Metabolism II and the Urea Cycle",
+    "module": "Biochemistry",
+    "tags": "Lecture #53",
+    "path": "content/json/gi53.file.js",
+    "readingTime": 12
   }
 ]);
