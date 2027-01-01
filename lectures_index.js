@@ -2950,5 +2950,125 @@ window.receiveLectureIndex([
     "tags": "Lecture #25",
     "path": "content/json/gi25.file.js",
     "readingTime": 13
+  },
+  {
+    "id": "gi26",
+    "title": "Lecture #26: Osteopathic Considerations of Otitis Media",
+    "module": "OMM",
+    "tags": "Lecture #26",
+    "path": "content/json/gi26.file.js",
+    "readingTime": 11
+  },
+  {
+    "id": "gi27",
+    "title": "Lecture #27: Osteopathic Considerations of TMJ",
+    "module": "OMM",
+    "tags": "Lecture #27",
+    "path": "content/json/gi27.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi29",
+    "title": "Lecture #29: Antiemetics and Agents Used in Pancreatic and Biliary Diseases",
+    "module": "Pharmacology",
+    "tags": "Lecture #29",
+    "path": "content/json/gi29.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi30",
+    "title": "Lecture #30: Fatty Acid Breakdown",
+    "module": "Biochemistry",
+    "tags": "Lecture #30",
+    "path": "content/json/gi30.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi31",
+    "title": "Lecture #31: Fatty Acid Synthesis",
+    "module": "Biochemistry",
+    "tags": "Lecture #31",
+    "path": "content/json/gi31.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi32",
+    "title": "Lecture #32: Histology of the Lower GI System",
+    "module": "Histology",
+    "tags": "Lecture #32",
+    "path": "content/json/gi32.file.js",
+    "readingTime": 11
+  },
+  {
+    "id": "gi33",
+    "title": "Lecture #33: Physiology of the Small Intestine",
+    "module": "Physiology",
+    "tags": "Lecture #33",
+    "path": "content/json/gi33.file.js",
+    "readingTime": 13
+  },
+  {
+    "id": "gi34",
+    "title": "Lecture #34: Physiology of the Large Intestine",
+    "module": "Physiology",
+    "tags": "Lecture #34",
+    "path": "content/json/gi34.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi35",
+    "title": "Lecture #35: Nutrition Requirements and Malnutrition",
+    "module": "Nutrition",
+    "tags": "Lecture #35",
+    "path": "content/json/gi35.file.js",
+    "readingTime": 17
+  },
+  {
+    "id": "gi36",
+    "title": "Lecture #36: Inflammatory Bowel Disease",
+    "module": "Pathology",
+    "tags": "Lecture #36",
+    "path": "content/json/gi36.file.js",
+    "readingTime": 16
+  },
+  {
+    "id": "gi38",
+    "title": "Lecture #38: Malabsorption Disorders",
+    "module": "Clinical Medicine",
+    "tags": "Lecture #38",
+    "path": "content/json/gi38.file.js",
+    "readingTime": 10
+  },
+  {
+    "id": "gi39",
+    "title": "Lecture #39: Pharmacology of Inflammatory Bowel Disease",
+    "module": "Pharmacology",
+    "tags": "Lecture #39",
+    "path": "content/json/gi39.file.js",
+    "readingTime": 16
+  },
+  {
+    "id": "gi40",
+    "title": "Lecture #40: Disorders of Gut-Brain Interaction",
+    "module": "Clinical Medicine",
+    "tags": "Lecture #40",
+    "path": "content/json/gi40.file.js",
+    "readingTime": 15
+  },
+  {
+    "id": "gi41",
+    "title": "Lecture #41: Biochemistry of Complex Lipids",
+    "module": "Biochemistry",
+    "tags": "Lecture #41",
+    "path": "content/json/gi41.file.js",
+    "readingTime": 12
+  },
+  {
+    "id": "gi42",
+    "title": "Lecture #42: Colonic Neoplasias",
+    "module": "Clinical",
+    "tags": "Lecture #42",
+    "path": "content/json/gi42.file.js",
+    "readingTime": 14
   }
 ]);
