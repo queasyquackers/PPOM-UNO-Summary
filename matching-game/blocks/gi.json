@@ -1,0 +1,170 @@
+{
+  "title": "Bile, Bowels &amp; Biochem",
+  "description": "GI Block board-prep matching game — buzzword-free clinical correlates, drugs by class, bugs, metabolic disorders, hormones, cells and enzymes, and genes from lectures GI4-GI53 (OMM excluded).",
+  "issue": "Block VIII",
+  "slogan": "Lectures GI4&ndash;GI53",
+  "footer": "Built from GI Block lecture summaries (GI4&ndash;GI53, OMM excluded; lectures 28 and 37 have no summary) &middot; verify against source material",
+  "store": "mggi",
+  "data": "gi/matching_data.json",
+  "out": "gi_matching_game.html",
+  "cats": {
+    "correlates": {
+      "label": "Clinical Correlates",
+      "anchorLabel": "Diagnosis",
+      "attrs": [
+        {
+          "field": "presentation",
+          "label": "Presentation"
+        },
+        {
+          "field": "workup",
+          "label": "Labs & Workup"
+        },
+        {
+          "field": "management",
+          "label": "Management"
+        }
+      ]
+    },
+    "drugs": {
+      "label": "Drugs",
+      "anchorLabel": "Drug",
+      "filter": {
+        "field": "groups",
+        "label": "Drug classes",
+        "summary": "Filter by drug class",
+        "order": [
+          "Acid & ulcer",
+          "Antiemetics",
+          "Pancreas & bile",
+          "IBD",
+          "Motility & diarrhea",
+          "Constipation & IBS",
+          "Metabolic",
+          "Poisoning & antidotes"
+        ]
+      },
+      "attrs": [
+        {
+          "field": "mechanism",
+          "label": "Mechanism"
+        },
+        {
+          "field": "adverseEffects",
+          "label": "Adverse Effects"
+        },
+        {
+          "field": "use",
+          "label": "Clinical Use"
+        }
+      ]
+    },
+    "bugs": {
+      "label": "Bugs",
+      "anchorLabel": "Bug",
+      "anchors": [
+        {
+          "field": "name",
+          "label": "Bug"
+        },
+        {
+          "field": "disease",
+          "label": "Disease"
+        }
+      ],
+      "attrs": [
+        {
+          "field": "micro",
+          "label": "Micro & Lab ID"
+        },
+        {
+          "field": "presentation",
+          "label": "Presentation"
+        },
+        {
+          "field": "disease",
+          "label": "Disease"
+        }
+      ]
+    },
+    "metabolism": {
+      "label": "Metabolism",
+      "anchorLabel": "Disorder",
+      "filter": {
+        "field": "pathway",
+        "label": "Pathways",
+        "summary": "Filter by pathway",
+        "order": [
+          "Heme & bilirubin",
+          "Fatty acids & ketones",
+          "Complex lipids",
+          "Amino acids",
+          "Urea cycle",
+          "Vitamins & nutrition"
+        ]
+      },
+      "attrs": [
+        {
+          "field": "defect",
+          "label": "What's Broken"
+        },
+        {
+          "field": "presentation",
+          "label": "Presentation"
+        },
+        {
+          "field": "labs",
+          "label": "Labs & Build-up"
+        },
+        {
+          "field": "treatment",
+          "label": "Treatment"
+        }
+      ]
+    },
+    "players": {
+      "label": "Hormones, Cells & Enzymes",
+      "anchorLabel": "Hormone / cell / enzyme",
+      "filter": {
+        "field": "kind",
+        "label": "Kinds",
+        "summary": "Filter by kind",
+        "order": [
+          "Hormones & signals",
+          "Cells & glands",
+          "Digestive enzymes & transporters",
+          "Metabolic enzymes"
+        ]
+      },
+      "attrs": [
+        {
+          "field": "action",
+          "label": "What It Does"
+        },
+        {
+          "field": "source",
+          "label": "Where It Is"
+        },
+        {
+          "field": "control",
+          "label": "Turned On / Off By"
+        }
+      ]
+    },
+    "genes": {
+      "label": "Genes",
+      "anchorLabel": "Disease",
+      "defaultAttr": 0,
+      "attrs": [
+        {
+          "field": "card",
+          "label": "Gene"
+        },
+        {
+          "field": "role",
+          "label": "What It Does"
+        }
+      ]
+    }
+  }
+}

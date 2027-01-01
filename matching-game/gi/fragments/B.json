@@ -1,0 +1,724 @@
+{
+  "correlates": [
+    {
+      "name": "Cleft palate",
+      "presentation": "3-week-old boy gains weight poorly; milk comes out of his nose during feeds. His mother took valproic acid through the first trimester. A midline gap is seen in the roof of the mouth. His older cousin with the same problem had repeated ear infections and unclear speech.",
+      "management": "Feeding support and growth checks first, then surgical closure of the gap; follow speech and watch for ear infections. In the next pregnancy, control diabetes, stop smoking and review antiseizure drugs before conception.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Thyroglossal duct cyst",
+      "presentation": "Healthy 6-year-old girl has a 2 cm painless, mobile lump in the midline of the neck, just below the hyoid. It has been there for months and rises when she swallows. Temperature is 36.9 C and she has no weight loss.",
+      "workup": "Ultrasound: fluid-filled 2 cm midline sac. Excised wall: pseudostratified columnar lining, lymphoid aggregates and scattered follicles holding colloid.",
+      "management": "Excise the sac with its tract up to the base of the tongue and the central part of the hyoid bone; taking out the lump alone leaves the tract behind.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Peritonsillar abscess",
+      "presentation": "17-year-old treated for a sore throat 5 days ago now has severe pain on the right side only, drooling and T 39.1 C. She can barely open her mouth. The right tonsil has a white exudate, the tissue beside it bulges, and the uvula is pushed to the left.",
+      "workup": "WBC 17,800 with neutrophils. Needle placed into the bulge beside the right tonsil returns 4 mL of pus.",
+      "management": "Drain the pus surgically, then antibiotics; antibiotics alone are not enough. Watch the airway and the ability to swallow.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Pharyngeal diphtheria",
+      "presentation": "8-year-old boy who has had no vaccines has 4 days of fever, malaise and cough, and is now short of breath. A thick gray film covers both tonsils and extends toward the larynx. On day 10 his pulse is 38; weeks later he cannot lift his feet when walking.",
+      "workup": "ECG: P waves and QRS complexes unrelated, ventricular rate 38. Throat membrane on microscopy: dead mucosa bound in fibrin and neutrophils. Troponin raised.",
+      "management": "Secure the airway and isolate. Give antitoxin at once without waiting for culture, add a macrolide, and keep on a cardiac monitor for block and heart failure. Give contacts antibiotics and vaccine.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Squamous papilloma of the oropharynx",
+      "presentation": "34-year-old woman is told by her dentist of a 6 mm growth on a short stalk on the soft palate. It is painless, finger-like on its surface and unchanged for 2 years. She has no neck nodes, weight loss or trouble swallowing.",
+      "workup": "Excised growth: finger-like fronds of mature keratinized epithelium over fibrovascular cores, no atypia and no invasion. HPV type 6 DNA found.",
+      "management": "Simple excisional biopsy both confirms and cures it. Reassure: it is not linked to later cancer, so no neck imaging or staging is needed.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Oral leukoplakia",
+      "presentation": "58-year-old man who has smoked a pack a day for 35 years has a painless patch inside his cheek, found at a dental visit. It is white, wrinkled and sharply bordered, and gauze does not wipe it away. There is no ulcer, lump or neck node.",
+      "workup": "Biopsy: very thick surface keratin over epithelium with mild disorder limited to the deepest layers; basement membrane intact. KOH scraping negative.",
+      "management": "Biopsy to grade any dysplasia, stop tobacco, and re-examine regularly; some of these patches progress to cancer, but most do not.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Oral erythroplakia",
+      "presentation": "63-year-old man who smokes has a flat, soft, bright red area 1.5 cm wide on the floor of his mouth. It has not healed in 3 months but is not ulcerated, and it blends into normal mucosa at one edge. No neck node is felt.",
+      "workup": "Biopsy: no surface keratin layer; large dark nuclei and crowded cells fill nearly the full thickness of the epithelium, with an intact basement membrane.",
+      "management": "Biopsy promptly and remove the whole area: 75-90% already show severe dysplasia, carcinoma in situ or invasive cancer.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "HPV-associated oropharyngeal carcinoma",
+      "presentation": "49-year-old man who never smoked and rarely drinks notices a firm 3 cm lump at the angle of the jaw while shaving. His mouth looks normal, with no white or red patches. A scope shows a small mass deep in the base of the tongue.",
+      "workup": "Biopsy: lobules of basaloid cells without keratin set in sheets of lymphocytes; tumor nests stain strongly for p16. CT: tongue-base mass, one enlarged neck node, lungs clear.",
+      "management": "Contrast CT or MRI to map spread, then surgery or chemoradiation. Tell the patient that survival is good and distant spread is rare; vaccination may prevent it in others.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Keratinizing squamous cell carcinoma of the oral cavity",
+      "presentation": "61-year-old man with 45 pack-years and six beers a day has a hard, painful ulcer on the side of his tongue for 4 months, growing where a red patch had been. He has lost 6 kg. Two fixed nodes are felt in the left neck.",
+      "workup": "Biopsy: nests of atypical cells with pink whorled centers pushing into skeletal muscle; p16 negative. CT: enlarged neck and mediastinal nodes, three lung nodules.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Non-Hodgkin lymphoma of the oropharynx",
+      "presentation": "66-year-old woman has 6 weeks of a full feeling in the throat. The left tonsil is three times the size of the right, smooth and pink with swelling around it and no exudate. She has never smoked, has no fever, and two courses of antibiotics did nothing.",
+      "workup": "Tonsil biopsy: sheets of large separate cells with scant cytoplasm, abnormal mitoses and necrosis; CD20 positive, cytokeratin negative.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Mucoepidermoid carcinoma",
+      "presentation": "44-year-old woman has a painless 1.5 cm soft, bluish swelling on the hard palate that has grown slowly for a year. Sensation over the palate and face is normal, and there are no neck nodes.",
+      "workup": "Biopsy: cysts lined by foamy cells with small squeezed nuclei, mixed with small basal-like cells and sheets of pink squamous-type cells. Few mitoses.",
+      "management": "Excise with clear margins, then plan by grade: low-grade tumors need little more, while high-grade ones in older men are often stage 3 or 4 and need neck treatment.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Adenoid cystic carcinoma",
+      "presentation": "52-year-old man has a firm 2 cm palatal lump with burning pain and numbness spreading over the cheek for 8 months. Neck nodes are not enlarged. It is excised, and 9 years later lung nodules with the same histology appear.",
+      "workup": "Biopsy: small dark cells arranged as rings and as islands full of round holes containing blue-pink material; tumor cells wrap around and track along nerves.",
+      "management": "Wide excision, following the nerves outward, often with radiation. Keep checking chest imaging for many years because spread by blood appears late.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Sjogren syndrome",
+      "presentation": "54-year-old woman has a year of gritty eyes and needs water to swallow crackers. She has six new cavities and sore gums. Both cheeks are full in front of the ears; her skin and fingers are normal.",
+      "workup": "Unstimulated saliva collected over 15 minutes is almost nil, with very little amylase or lipase in it. Filter paper under the eyelid wets only 2 mm in 5 minutes.",
+      "lecture": "GI6",
+      "lectures": [
+        "GI6"
+      ]
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "presentation": "39-year-old chef has 3 months of burning behind the breastbone when she lies down after late dinners, a sour taste and morning hoarseness. Chocolate and coffee make it worse. She has no weight loss, bleeding or trouble swallowing. BMI is 33; exam is normal.",
+      "workup": "ECG normal, hemoglobin 13.8. 24-hour probe in the lower esophagus: pH below 4 for 11% of the day, lining up with the times she pressed the symptom button.",
+      "management": "No alarm signs, so treat before testing: raise the head of the bed 6-8 inches, no food within 3 h of lying down, lose weight, twice-daily H2 blocker, recheck in 2 weeks. Scope if not better.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10",
+        "GI6",
+        "GI12",
+        "GI5",
+        "GI35"
+      ]
+    },
+    {
+      "name": "Myocardial infarction mistaken for heartburn",
+      "presentation": "57-year-old man with hypertension and LDL 178 has had 2 hours of burning behind the breastbone. He blames a spicy lunch, but antacids have not helped. He is sweating, BP 102/64, HR 104. His brother had a coronary stent at age 50.",
+      "workup": "ECG: 2 mm ST elevation in II, III and aVF. Troponin 15 times the upper limit. Chest film normal.",
+      "management": "ECG and serial troponins before any acid blocker is prescribed or the patient is sent home; if positive, aspirin and urgent coronary reperfusion.",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Achalasia",
+      "presentation": "56-year-old woman has 3 years of steadily worsening trouble swallowing both water and meat. She brings up bland, undigested food and saliva, and standing up helps it go down. She has lost 6.8 kg. Her skin and hands are normal.",
+      "workup": "Manometry: resting lower sphincter pressure 48 mmHg with no drop after a swallow, and no peristalsis in the body. Barium: wide esophagus with an air-fluid level and a smooth taper at the junction.",
+      "management": "Scope first to rule out a tumor at the junction and confirm with manometry; then open the lower sphincter with balloon dilation, myotomy or botulinum toxin.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10",
+        "GI6",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Diffuse esophageal spasm",
+      "presentation": "47-year-old woman has had episodes for a year in which both cold drinks and solids suddenly stop in mid-chest, sometimes with squeezing pain. They last minutes, and she eats normally for weeks between them. Weight is stable and a stress test is normal.",
+      "workup": "Manometry: 40% of swallows cause contractions at several levels at the same moment, so the bolus does not advance. Lower sphincter pressure is normal and it relaxes.",
+      "management": "Diltiazem or a nitrate to relax smooth muscle, plus a PPI; then a tricyclic or botulinum toxin injection. Cutting the muscle is kept for extreme cases.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10",
+        "GI6"
+      ],
+      "avoid": {
+        "management": [
+          "Hypercontractile (nutcracker) esophagus"
+        ]
+      }
+    },
+    {
+      "name": "Hypercontractile (nutcracker) esophagus",
+      "presentation": "51-year-old man has repeated bouts of severe central chest pain, some at rest. Coronary angiogram is clean. He swallows solids and liquids without food sticking, and his weight is steady.",
+      "workup": "Manometry: each swallow sends a wave from top to bottom in normal order, but peak pressure is 260 mmHg, more than 2 SD above normal. Barium passes normally.",
+      "management": "Calcium channel blocker, nitrate or low-dose tricyclic for the pain. Myotomy is often no help because the bolus already moves along normally.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10"
+      ]
+    },
+    {
+      "name": "Scleroderma of the esophagus",
+      "presentation": "48-year-old woman has severe heartburn and trouble swallowing solids and liquids for 2 years. Her fingers turn white in the cold, and she can no longer make a full fist or open her mouth wide. She has no trouble starting a swallow.",
+      "workup": "Manometry: upper sphincter and upper third normal; waves almost absent in the lower two-thirds; lower sphincter pressure 5 mmHg.",
+      "management": "The lost muscle cannot be restored, so suppress acid fully with a PPI and keep the head of the bed up. Do not stretch or cut the lower sphincter: it is already too weak.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10",
+        "GI6"
+      ]
+    },
+    {
+      "name": "Zenker diverticulum",
+      "presentation": "72-year-old man coughs after meals and finds food from lunch on his pillow at night. His breath is foul and food seems to stick in his throat. He has lost 5 kg and had pneumonia in the right lower lobe twice this year.",
+      "workup": "Video swallow study: barium collects in a 3 cm pouch on the back wall just above the cricopharyngeus and spills into the airway after the swallow.",
+      "management": "Barium video swallow before any scope or tube is passed blindly; then divide the cricopharyngeus and remove the pouch, or staple it open endoscopically.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10",
+        "GI6"
+      ]
+    },
+    {
+      "name": "Peptic stricture of the esophagus",
+      "presentation": "55-year-old man with 35 years of untreated heartburn cannot get steak down and now has trouble with bread, over about 2 years. Soft foods and liquids still pass. Weight is stable and there is no blood in his stool.",
+      "workup": "Barium: smooth, even 2 cm narrowing just above the junction. Endoscopic biopsies: inflamed scar, no glands and no malignant cells.",
+      "management": "Endoscopy with biopsy to exclude cancer, stretch the narrowing with a balloon, and give a long-term PPI so that the acid injury does not close it again.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10",
+        "GI52"
+      ]
+    },
+    {
+      "name": "Schatzki ring",
+      "presentation": "50-year-old man has had meat stick low in his chest four times in 3 years, always when eating fast at a restaurant. Each time it passed after a few minutes. Between episodes he eats everything. He has no heartburn, asthma, allergies or weight loss.",
+      "workup": "Barium: 2 mm thick shelf running around the lumen exactly where squamous meets columnar lining. Biopsy: mucosa and submucosa only, no muscle, no inflammation.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10"
+      ]
+    },
+    {
+      "name": "Esophageal web with iron deficiency (Plummer-Vinson)",
+      "presentation": "46-year-old woman with very heavy periods has a year of solid food catching high in her throat. She is tired and pale, with a smooth sore tongue and cracks at the corners of her mouth. Liquids pass easily.",
+      "workup": "Hemoglobin 8.1, MCV 68, ferritin 4. Barium: thin 2 mm shelf jutting from the front wall just behind the cricoid.",
+      "management": "Ferrous sulfate and a search for the source of blood loss; stretch the shelf if swallowing does not improve. Keep watch, because squamous cancer risk is raised.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9",
+        "GI10"
+      ]
+    },
+    {
+      "name": "Eosinophilic esophagitis",
+      "presentation": "26-year-old man with asthma and eczema comes in with chicken stuck in his chest for the third time in a year. Solids often go down slowly. Eight weeks of omeprazole made no difference. Weight is stable.",
+      "workup": "Biopsies from the upper and lower esophagus: 35 bilobed cells with bright red granules per high-power field among the squamous cells. Stomach and duodenum normal.",
+      "management": "Remove trigger foods, starting with milk, or give swallowed topical budesonide; dupilumab is a later option. Repeat biopsies to confirm that the cell count has fallen.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10"
+      ]
+    },
+    {
+      "name": "Mallory-Weiss tear",
+      "presentation": "28-year-old man retched many times after a night of drinking. The first vomits were food, then two were streaked with bright red blood. He has mild epigastric and back pain. BP 124/78, HR 92. Skin of the neck and chest feels normal.",
+      "workup": "Endoscopy: 2 cm lengthwise split in the lining at the junction, oozing slightly. Chest film: no air outside the lumen. Platelets 240,000, INR 1.0.",
+      "management": "Resuscitate, then endoscopy; most stop bleeding on their own with acid suppression and antiemetics. Clip or inject only if it is still bleeding.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10"
+      ]
+    },
+    {
+      "name": "Boerhaave syndrome",
+      "presentation": "45-year-old man with alcohol use disorder has sudden, severe pain behind the breastbone right after violent vomiting. T 38.6 C, HR 128, BP 88/50, RR 30. The skin above his collarbones crackles when pressed. He has vomited no blood.",
+      "workup": "CT: air around the trachea and aorta, left pleural fluid. Water-soluble contrast leaks out just above the diaphragm.",
+      "management": "Nothing by mouth, ICU care, IV broad-spectrum antibiotics and PPI, with urgent surgical repair or endoscopic stenting of the full-thickness hole.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Bleeding esophageal varices",
+      "presentation": "52-year-old man suddenly vomits a large basin of bright red blood without retching first. BP 84/50, HR 126. He has drunk a pint of vodka a day for 20 years. The spleen tip is felt and his abdomen is swollen with shifting dullness.",
+      "workup": "Hemoglobin 7.2, platelets 68,000, INR 1.8, albumin 2.4. Endoscopy: tortuous blue columns under the lining of the lower third, one spurting.",
+      "management": "Airway and careful transfusion, octreotide infusion to constrict splanchnic vessels and lower portal pressure, then urgent endoscopic banding.",
+      "lecture": "GI6",
+      "lectures": [
+        "GI6",
+        "GI21",
+        "GI23",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Barrett esophagus",
+      "presentation": "54-year-old white man has had heartburn most nights for 15 years. Swallowing is normal and his weight is steady. At endoscopy, tongues of red, soft lining reach 4 cm above the junction between areas of smooth pale lining. There is no mass.",
+      "workup": "Biopsy above the junction: columnar lining with pale-blue mucous vacuoles has replaced the squamous cells; nuclei are small and mature toward the surface.",
+      "management": "PPI plus repeat endoscopy with biopsies at intervals. Follow low-grade dysplasia, since it may regress; ablate high-grade dysplasia, since it does not.",
+      "lecture": "GI10",
+      "lectures": [
+        "GI10",
+        "GI9",
+        "GI12"
+      ]
+    },
+    {
+      "name": "Esophageal adenocarcinoma",
+      "presentation": "64-year-old white man with BMI 34 has had heartburn for 25 years. Over 4 months solids, then soft foods, have stuck low in his chest, and he has lost 11 kg. He vomited a little blood last week.",
+      "workup": "Endoscopy: 5 cm ulcerated mass in the distal third. Biopsy: irregular mucin-making glands invade the wall, with goblet cells in the lining next to them.",
+      "management": "Endoscopic biopsy, endoscopic ultrasound for depth and nodes, CT for spread; then resection, with chemoradiation for deeper disease. Regular scoping of the reflux-damaged lining finds it early.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9",
+        "GI10",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Esophageal squamous cell carcinoma",
+      "presentation": "62-year-old Black man who smokes, drinks whiskey daily and likes scalding tea has 3 months of food sticking in mid-chest. Swallowing hurts and he has lost 9 kg. He has never had heartburn.",
+      "workup": "Endoscopy: ulcerated, rigid narrowing 28 cm from the teeth, in the middle third. Biopsy: nests of polygonal cells with pink keratin; no glands, no mucin.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Alkali ingestion",
+      "presentation": "40-year-old man drank half a cup of drain cleaner an hour ago in a suicide attempt. He is drooling, hoarse and makes a high-pitched noise breathing in. HR 118, RR 30. His lips are swollen and soapy to touch; chest pain is severe.",
+      "workup": "CT: diffusely swollen esophageal wall with tiny air pockets around it. Early scope: soft, liquefied, sloughing lining with deep ulcers all the way around. Product pH 13.5.",
+      "management": "Secure the airway early, IV fluids, CT, then scope within 24 h with a surgeon ready. No charcoal, induced vomiting, vinegar or other neutralizer, and no steroids.",
+      "lecture": "GI52",
+      "lectures": [
+        "GI52"
+      ],
+      "avoid": {
+        "management": [
+          "Acid ingestion"
+        ]
+      }
+    },
+    {
+      "name": "Acid ingestion",
+      "presentation": "33-year-old plumber swallowed several mouthfuls of toilet-bowl descaler 3 hours ago after an argument. His worst pain is in the upper abdomen, not the chest, and he keeps vomiting. His voice and breathing are normal. The epigastrium is very tender.",
+      "workup": "Product pH 1. Scope: scattered firm dark crusts in the esophagus with normal lining between them; the antrum is worst, with fluid pooled behind a tightly shut pylorus.",
+      "management": "IV fluids and early CT, looking at the antrum for a leak; scope within 24 h because it was deliberate. Never give baking soda: the reaction makes heat. Open surgery if the back wall of the stomach must be seen.",
+      "lecture": "GI52",
+      "lectures": [
+        "GI52"
+      ],
+      "avoid": {
+        "management": [
+          "Alkali ingestion"
+        ]
+      }
+    },
+    {
+      "name": "Caustic esophageal stricture",
+      "presentation": "19-year-old woman has 2 months of worsening trouble with solids, and food now catches with every meal. Four months ago she was in hospital for 2 weeks after swallowing a hair straightener. She has never had heartburn.",
+      "workup": "Scope at the time: ulcers and exudate all the way around the mid-esophagus. Barium now: a 7 cm long, narrow, rigid segment at the same level.",
+      "management": "Repeated balloon dilation with nutritional support. Steroids given at the time of injury do not prevent it. Plan long-term scoping, since later cancer risk is high.",
+      "lecture": "GI52",
+      "lectures": [
+        "GI52",
+        "GI10"
+      ]
+    },
+    {
+      "name": "Esophageal food impaction",
+      "presentation": "58-year-old man has been unable to swallow anything, even saliva, since a bite of steak 3 hours ago. He is spitting into a cup and points to one spot low in his chest. He has had years of heartburn. His breathing is normal.",
+      "workup": "Chest film normal. CT: soft-tissue plug filling the lower esophagus with fluid above it, no air outside the lumen.",
+      "management": "Remove it with the endoscope and look for a narrowing behind it. No meat tenderizer, which can perforate the wall; glucagon probably does not work, and nifedipine can drop the pressure.",
+      "lecture": "GI52",
+      "lectures": [
+        "GI52",
+        "GI10"
+      ]
+    },
+    {
+      "name": "Button battery lodged in the esophagus",
+      "presentation": "2-year-old girl has been drooling and refusing food since her father found the back off his car key remote 2 hours ago. She cries when she swallows. T 37.1 C, RR 28, oxygen saturation 99%.",
+      "workup": "Neck and chest film: round metal disc 20 mm wide at the level of the cricopharyngeus; its edge shows two rings, and the side view shows a small step.",
+      "management": "Immediate endoscopic removal, without waiting for symptoms or serial films: pressure, leaking chemicals and current can kill the wall within 6 hours. Watch for a late fistula.",
+      "lecture": "GI52",
+      "lectures": [
+        "GI52"
+      ]
+    },
+    {
+      "name": "Button battery past the pylorus",
+      "presentation": "14-year-old boy swallowed a small flat cell from a watch on a dare 5 hours ago. He feels well, is eating, and has no pain or drooling. His abdomen is soft. No magnet was swallowed, and his parents live 10 minutes from the hospital.",
+      "workup": "Abdominal film: 11 mm metal disc with a double-ringed edge in the right lower abdomen, in the small bowel. No free air.",
+      "management": "Send home with a reliable caregiver: recheck within 24 hours, serial plain films to confirm it is moving, and someone checks every stool. Remove it if it stops or pain begins.",
+      "lecture": "GI52",
+      "lectures": [
+        "GI52"
+      ]
+    },
+    {
+      "name": "Aorto-esophageal fistula",
+      "presentation": "3-year-old boy suddenly vomits a large amount of bright red blood at home and collapses, BP 52/30. Two weeks ago a metal disc that had been stuck in his gullet overnight was removed by endoscope, and he had seemed well since.",
+      "workup": "CT angiography: contrast passes from the descending thoracic aorta into the esophagus at the site of an old burn. Liver and spleen normal, platelets 310,000.",
+      "management": "Massive transfusion and immediate chest surgery to close the vessel. To prevent it, warn families that bleeding can come days to weeks after the object is out.",
+      "lecture": "GI52",
+      "lectures": [
+        "GI52"
+      ]
+    },
+    {
+      "name": "Duodenal ulcer",
+      "presentation": "36-year-old man has 2 months of gnawing epigastric pain that starts about 2 hours after meals and wakes him at 1 AM. Milk or a snack settles it within minutes. He has gained 2 kg. He takes no pain medicines.",
+      "workup": "Endoscopy: 9 mm crater with a clean base in the first part of the small bowel, just past the pylorus. Stool antigen positive. Hemoglobin 14.2.",
+      "management": "PPI, treat the infection if the breath or stool test is positive, and stop NSAIDs. No biopsy of the crater and no routine repeat endoscopy, since cancer here is very rare.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI12",
+        "GI47",
+        "GI7"
+      ]
+    },
+    {
+      "name": "Gastric ulcer",
+      "presentation": "62-year-old woman has 3 months of burning epigastric pain that begins within minutes of eating. She has started skipping meals and lost 5 kg. She sleeps through the night. Mild epigastric tenderness is present.",
+      "workup": "Endoscopy: single 14 mm crater on the lesser curvature, through the muscularis mucosae into the submucosa, smooth flat edges. Six edge biopsies: no malignant cells.",
+      "management": "Biopsy the crater even if it looks benign, give a PPI and remove the cause, then repeat endoscopy 8-12 weeks later with new biopsies in case a cancer was missed.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI12",
+        "GI47",
+        "GI7"
+      ]
+    },
+    {
+      "name": "Peptic ulcer hemorrhage",
+      "presentation": "68-year-old man on daily naproxen for his knees has black, sticky stools for 2 days and vomited dark brown, gritty material this morning. He had mild epigastric pain for a month. BP 92/58, HR 118. Abdomen is soft; spleen is not felt.",
+      "workup": "Hemoglobin 7.9, BUN 52, creatinine 1.0, platelets 260,000. Endoscopy: crater on the back wall of the first part of the duodenum with a spurting vessel.",
+      "management": "IV fluids, transfusion as needed and IV PPI, then endoscopy to clip, cauterize or inject the vessel, which beats medicine alone. Surgery if endoscopic control fails.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Perforated peptic ulcer",
+      "presentation": "49-year-old man with months of on-and-off epigastric burning has sudden, severe pain through the whole abdomen that began at 4 PM. He lies still, knees bent. T 38.3 C, BP 96/60, HR 124. The abdomen is rigid and silent.",
+      "workup": "Upright chest film after 10 minutes: thin dark crescent between the liver and the right diaphragm, with no bowel folds in it. WBC 18,200, lipase 90.",
+      "management": "Upright chest film first, or CT if it is unclear; nothing by mouth, fluids, antibiotics and IV PPI, then emergency surgery to close the hole and wash out the abdomen.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI47",
+        "GI25"
+      ],
+      "avoid": {
+        "workup": [
+          "Generalized peritonitis after bowel perforation"
+        ],
+        "management": [
+          "Generalized peritonitis after bowel perforation"
+        ]
+      }
+    },
+    {
+      "name": "Penetrating peptic ulcer",
+      "presentation": "53-year-old man had epigastric pain that came and went with meals for 6 months. For 10 days it has been constant, bores through to his back, and antacids no longer help. He does not drink. Vital signs are normal and the abdomen is soft.",
+      "workup": "Lipase 210, hemoglobin 13.9. CT: deep crater in the back wall of the duodenal bulb running into the pancreatic head; no free air, no gallstones.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11"
+      ]
+    },
+    {
+      "name": "Gastric outlet obstruction from peptic ulcer",
+      "presentation": "60-year-old man with years of burning night pain eased by antacids has 3 weeks of vomiting food eaten hours earlier, with no bile in it. Eating brings on pain. Rocking him from side to side 3 hours after a meal makes a sloshing sound over the upper abdomen.",
+      "workup": "Na 136, K 2.9, Cl 84, HCO3 38, arterial pH 7.52. CT: very large fluid-filled stomach with a narrowed, scarred pyloric channel; duodenum and small bowel collapsed.",
+      "management": "Empty the stomach with a nasogastric tube and replace fluid, chloride and potassium; then PPI and endoscopy with biopsy to exclude cancer, and balloon dilation if scar remains.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11"
+      ]
+    },
+    {
+      "name": "Helicobacter pylori gastritis",
+      "presentation": "42-year-old man who grew up in a crowded home with well water has 6 months of upper abdominal fullness and dull ache, unrelated to meals. He takes no medicines. No weight loss, vomiting or black stool. Exam is normal.",
+      "workup": "Endoscopy: red antrum, no crater. Biopsy: neutrophils and plasma cells in the lining, curved rods in the surface mucus; rapid urease test positive. Gastrin and B12 normal.",
+      "management": "14 days of PPI, bismuth, metronidazole and tetracycline (not doxycycline). Prove cure with a breath or stool test at least 4 weeks later, off PPI for 2 weeks.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI7",
+        "GI12",
+        "GI40"
+      ],
+      "avoid": {
+        "presentation": [
+          "Functional dyspepsia: postprandial distress syndrome",
+          "Functional dyspepsia: epigastric pain syndrome"
+        ]
+      }
+    },
+    {
+      "name": "Autoimmune gastritis (pernicious anemia)",
+      "presentation": "59-year-old woman with thyroid disease has 8 months of fatigue, tingling feet and unsteady walking in the dark. Her tongue is smooth and she is pale. Vibration sense is lost at the ankles. She eats meat daily and has no abdominal pain.",
+      "workup": "Hemoglobin 8.4, MCV 118, B12 90 pg/mL. Gastrin 900 pg/mL with stomach pH 7. Antibodies to parietal cells and intrinsic factor. Biopsy: thin glands in body and fundus, antrum spared.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI33",
+        "GI9"
+      ]
+    },
+    {
+      "name": "NSAID gastropathy",
+      "presentation": "45-year-old woman taking ibuprofen 800 mg three times a day for back pain has 2 weeks of burning upper abdominal discomfort and nausea. Stools are brown. Her pain stops within days of switching to acetaminophen.",
+      "workup": "Endoscopy: many 2-3 mm shallow breaks in the antrum, none deeper than the mucosa. Biopsy: almost no inflammatory cells, no organisms. Urea breath test negative. Hemoglobin 13.1.",
+      "management": "Stop the pain reliever. If it must continue, add a PPI or misoprostol (after a negative pregnancy test) to replace lost mucosal protection.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI12"
+      ],
+      "avoid": [
+        "Gastric ulcer"
+      ]
+    },
+    {
+      "name": "Curling ulcer",
+      "presentation": "31-year-old man rescued from a house fire has flame injury to 55% of his skin. On day 4 in the ICU his urine output is low, and dark blood comes up his gastric tube. He had no stomach trouble before. He is awake with a normal neurologic exam.",
+      "workup": "Hematocrit 56% on arrival, lactate 5.1. Endoscopy: several shallow bleeding craters in pale, poorly perfused stomach and duodenal lining.",
+      "management": "Aggressive crystalloid resuscitation guided by body surface area and urine output to restore mucosal blood flow, plus early IV acid suppression.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Cushing ulcer",
+      "presentation": "24-year-old man is in a coma 3 days after a motorcycle crash. BP 176/84, HR 48, and the left pupil is sluggish. Bright red blood appears in his gastric tube. His skin is intact and he has been well hydrated since arrival.",
+      "workup": "Head CT: large bleed with midline shift. Gastric fluid pH 1.1 despite no feeding. Endoscopy: single deep bleeding crater in the stomach.",
+      "management": "Lower the intracranial pressure, which removes the vagal drive to parietal cells, and give an IV PPI; endoscopic control if bleeding continues.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Zollinger-Ellison syndrome",
+      "presentation": "44-year-old man has had burning epigastric pain for 2 years despite full-dose omeprazole and two courses of antibiotics. He also passes five pale, greasy stools a day and has lost 7 kg. His father had parathyroid surgery.",
+      "workup": "Gastrin 1,450 pg/mL with gastric pH 1.2; rises further after IV secretin. Endoscopy: thick folds and five ulcers, two beyond the duodenal bulb.",
+      "management": "High-dose PPI to control acid output, then find and remove the tumor, usually in the pancreatic head or duodenal wall. Check calcium for an inherited endocrine syndrome.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI9",
+        "GI12",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Menetrier disease",
+      "presentation": "52-year-old man has 4 months of upper abdominal discomfort, loose stools and weight loss, and now his ankles and eyelids are swollen. He does not drink. Liver edge, neck veins and heart sounds are normal.",
+      "workup": "Albumin 2.1, urine protein negative, liver tests normal. Endoscopy: huge folds in body and fundus, normal antrum. Biopsy: long twisted surface-mucus glands with cysts, few parietal cells.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Gastric adenocarcinoma, intestinal type",
+      "presentation": "67-year-old man who moved from Japan, smokes and eats much salted fish has 5 months of early fullness, 10 kg weight loss and fatigue. A hard 2 cm node is felt above the left collarbone. Stool tests positive for blood.",
+      "workup": "Hemoglobin 8.9, MCV 72. Endoscopy: 5 cm heaped-up mass with an ulcerated center on the lesser curvature. Biopsy: irregular glands with mucin invading the muscle; lining nearby is thin with goblet cells.",
+      "management": "Biopsy, then endoscopic ultrasound for depth and CT for spread; then partial or total gastrectomy, with chemotherapy or radiation as stage requires. Depth and nodes decide the outlook.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ],
+      "avoid": {
+        "management": [
+          "Gastric adenocarcinoma, diffuse type",
+          "Esophageal adenocarcinoma"
+        ]
+      }
+    },
+    {
+      "name": "Gastric adenocarcinoma, diffuse type",
+      "presentation": "38-year-old woman feels full after three bites and has lost 12 kg in 4 months. Her mother died of a stomach tumor at 41. Both ovaries are enlarged and firm on pelvic exam. Stool is positive for blood.",
+      "workup": "Upper GI series: small, stiff stomach that does not expand, with no mass. Deep biopsy: single cells with the nucleus pushed aside by mucin, in dense scar; E-cadherin stain absent.",
+      "management": "Deep biopsies, since the surface may look normal; CT staging, then total gastrectomy with chemotherapy if resectable. Offer germline testing and counseling to relatives.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ],
+      "avoid": {
+        "management": [
+          "Gastric adenocarcinoma, intestinal type"
+        ]
+      }
+    },
+    {
+      "name": "Gastric MALT lymphoma",
+      "presentation": "57-year-old man has 6 months of nausea, dull epigastric pain and 7 kg weight loss. He has no fever, night sweats or enlarged nodes, and the spleen is not felt. Exam is normal. His wife was once treated for a stomach infection.",
+      "workup": "Endoscopy: 6 cm pale fundic area with flattened folds. Biopsy: uniform small CD20+, CD5- cells packing the lining and burrowing into glands; curved rods in the mucus.",
+      "management": "Antibiotics plus acid suppression before any chemotherapy, radiation or surgery; repeat biopsy to show that the infiltrate has gone, and watch for change to a large-cell form.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Gastric carcinoid (neuroendocrine tumor)",
+      "presentation": "56-year-old woman with long-standing B12 deficiency has an endoscopy for vague dyspepsia. Four yellow-tan bumps, each 5-8 mm, sit under smooth lining in the body of the stomach. She has no flushing, diarrhea or weight loss.",
+      "workup": "Biopsy: ribbons and islands of uniform round cells with finely stippled nuclei, rare mitoses; synaptophysin and chromogranin A positive. Gastrin 1,100 pg/mL, stomach pH 7.",
+      "management": "Remove small ones through the endoscope and keep up surveillance; spread is rare. Surgery only for large or invasive growths.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Carcinoid syndrome",
+      "presentation": "60-year-old woman has a year of sudden redness and heat over the face and chest lasting minutes, with wheezing, cramps and eight watery stools a day. A murmur at the lower left sternal edge grows louder on breathing in, and her ankles are swollen.",
+      "workup": "24-hour urine 5-HIAA 88 mg (normal under 8). CT: 2 cm ileal mass and many liver nodules. Echo: thick, fixed tricuspid leaflets; left-sided valves normal.",
+      "management": "Octreotide to stop hormone release and control the stools, then resect or shrink the liver deposits that let the hormones bypass breakdown. Follow the right-sided valves by echo.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9",
+        "GI46",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Gastrointestinal stromal tumor (GIST)",
+      "presentation": "61-year-old man has 3 weeks of black stools and tiredness, with a feeling of pressure in the upper abdomen. A firm, smooth, nontender mass is felt in the left upper abdomen. He has lost no weight and has no enlarged nodes.",
+      "workup": "Hemoglobin 9.2. Endoscopy: one 7 cm mass under the gastric lining with an ulcer at its dimpled center. Biopsy: bundles of long thin cells, CD117 positive.",
+      "management": "Complete surgical removal if localized; imatinib if it cannot be resected, returns or spreads. Size, mitotic count and site set follow-up.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Fundic gland polyps",
+      "presentation": "48-year-old woman who has taken omeprazole every day for 6 years has mild nausea. Endoscopy shows three smooth, round 5-10 mm bumps high in the stomach, with normal lining between them. Her colonoscopy and family history are clear.",
+      "workup": "Biopsy: widened, cyst-like tubules lined by flattened parietal and chief cells, no inflammation, no organisms, no atypia. Gastrin modestly raised.",
+      "management": "No cancer risk when sporadic: stop or lower the PPI if it is not needed. If there are many at a young age, look for an inherited colon polyp disorder.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Gastric hyperplastic polyp",
+      "presentation": "57-year-old man with years of chronic stomach inflammation has an endoscopy for dull upper abdominal ache. One 8 mm smooth growth with a worn, red surface is found in the antrum. He takes no acid-blocking medicine.",
+      "workup": "Biopsy: long, branching, cyst-like surface-mucus glands in a swollen stroma full of plasma cells and neutrophils; nuclei are small and regular.",
+      "management": "Treat the underlying inflammation and its infection; remove the growth if it is over 1.5 cm, because the chance of dysplasia rises with size.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Gastric adenoma",
+      "presentation": "60-year-old man with long-standing thinning of the stomach lining is scoped for surveillance. A single 2.4 cm raised, velvety growth is seen in the antrum. He feels well, and his weight and hemoglobin are normal.",
+      "workup": "Biopsy: crowded, tall intestinal-type cells with long, dark, layered nuclei that reach the surface; basement membrane intact. Nearby lining has goblet cells.",
+      "management": "Remove it completely whatever its size, since it is precancerous by definition; risk is highest over 2 cm, up to 30% in large ones. Continue surveillance.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Diabetic gastroparesis",
+      "presentation": "52-year-old woman with type 1 diabetes for 30 years has 6 months of nausea, fullness after a few bites and vomiting of food eaten hours before. Her feet are numb and she drops 28 mmHg on standing. Low glucose readings follow meals.",
+      "workup": "Endoscopy: retained food, pylorus open, no ulcer or mass. Labeled egg meal: 38% still in the stomach at 4 h (normal under 10%). HbA1c 10.4%.",
+      "management": "Exclude blockage first. Small, frequent meals and glucose control; metoclopramide before meals, watching for movement disorders. Erythromycin if it fails, though its effect fades after about 4 weeks.",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Gastric bezoar",
+      "presentation": "66-year-old woman with few teeth had part of her stomach removed 10 years ago. She has 2 months of early fullness, bad breath and vomiting since starting a diet of raw celery and unpeeled persimmons. A firm, movable, nontender mass is felt in the epigastrium.",
+      "workup": "CT: mottled mass with trapped air filling the stomach, separate from its wall. Endoscopy: tightly matted plant fibers held together by mucus. Glucose 88.",
+      "management": "Erythromycin to drive strong antral contractions that push the matted material out; endoscopic break-up or surgery if that fails. Then cut down raw fiber and chew well.",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Chemotherapy-induced nausea and vomiting",
+      "presentation": "50-year-old man with lung cancer was well on leaving the infusion center after his first cisplatin dose. That night and the next day he vomits nine times. Abdomen is soft, with no headache or fever. His mouth is dry and HR is 112.",
+      "management": "Prevent it: before each infusion give a 5-HT3 blocker (long-acting palonosetron for the delayed phase), an NK1 blocker and dexamethasone. Add olanzapine if it breaks through.",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Nausea and vomiting of pregnancy",
+      "presentation": "27-year-old woman has had 2 weeks of queasiness that is worst on waking, and she vomits once or twice a day. Her last period was 8 weeks ago. Smells of cooking set it off. She keeps fluids down, weight is unchanged, abdomen is soft.",
+      "workup": "Urine hCG positive; ultrasound shows a single embryo of 8 weeks with a heartbeat. Sodium, potassium and ketones normal.",
+      "management": "Dry crackers before getting up, then doxylamine with vitamin B6; ondansetron if that is not enough. Avoid benzodiazepines because of harm to the fetus.",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Motion sickness",
+      "presentation": "23-year-old man vomits four times and is pale and sweaty an hour into a ferry crossing in rough water. Reading made it worse, and looking at the horizon helps a little. He had the same on a long bus ride. He is well soon after landing.",
+      "management": "First-generation antihistamine such as dimenhydrinate an hour before travel, or a scopolamine patch behind the ear every 3 days. Loratadine will not work, and setrons are the wrong target.",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    }
+  ]
+}

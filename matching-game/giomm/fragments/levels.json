@@ -1,0 +1,236 @@
+{
+  "levels": [
+    {
+      "name": "Head & neck",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19",
+        "GI27",
+        "GI17"
+      ],
+      "sympathetic": "T1-T4 (the headache lecture extends it to T5)",
+      "parasympathetic": "CN III, VII, IX and X",
+      "clue": "Upper thoracic facilitation narrows vessels, slows venous drainage and lowers the pain threshold",
+      "avoid": {
+        "sympathetic": [
+          "Heart",
+          "Lungs"
+        ]
+      }
+    },
+    {
+      "name": "Middle ear",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26"
+      ],
+      "sympathetic": "T1-T4",
+      "parasympathetic": "Facial nerve to the pterygopalatine ganglion (this lecture; standard anatomy says CN IX)",
+      "clue": "Chapman points: upper edge of the clavicle just past its crossing with the first rib, and the C1 transverse process",
+      "avoid": {
+        "sympathetic": [
+          "Heart",
+          "Lungs"
+        ]
+      }
+    },
+    {
+      "name": "Heart",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI26",
+        "GI1"
+      ],
+      "sympathetic": "T1-T5",
+      "parasympathetic": "Vagus nerve, which slows the beat",
+      "clue": "Ischemia here reflects higher than gastritis does, so the level CAN separate these two"
+    },
+    {
+      "name": "Lungs",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI26",
+        "GI1"
+      ],
+      "sympathetic": "T1-T5",
+      "parasympathetic": "Vagus nerve, which adds to bronchospasm and secretions",
+      "clue": "Spasm and excess mucus here are fed by a reflex through C2, so treat the OA, jugular foramen area and C2"
+    },
+    {
+      "name": "Gastroesophageal junction",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI18"
+      ],
+      "sympathetic": "T5-T7",
+      "parasympathetic": "Vagus nerve",
+      "clue": "Strain felt just under the diaphragm, where the stomach is being pulled upward"
+    },
+    {
+      "name": "Stomach",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "LEFT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+      "parasympathetic": "Vagus nerve",
+      "clue": "Mid-back pain and no belly pain in a steroid user; pressing the mid-thoracic tissue reproduces it"
+    },
+    {
+      "name": "Spleen",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "LEFT-sided T5-T9, greater splanchnic nerve to the celiac ganglion"
+    },
+    {
+      "name": "Liver",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "RIGHT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+      "clue": "A link in the midline fascial column, between the diaphragm and the falciform ligament"
+    },
+    {
+      "name": "Gallbladder",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "RIGHT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+      "clue": "Sympathetic firing tightens the ampulla and slows the common duct, trapping a stone"
+    },
+    {
+      "name": "Duodenum",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "RIGHT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+      "parasympathetic": "Vagus nerve",
+      "clue": "An ulcer here cannot be told from gallbladder disease by level or by side"
+    },
+    {
+      "name": "Pancreas",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "T5-T9 on EITHER side, greater splanchnic nerve to the celiac ganglion",
+      "clue": "Enzymes in the thousands, yet almost nothing felt in the back of a man with long-standing diabetes"
+    },
+    {
+      "name": "Small bowel",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI18"
+      ],
+      "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+      "parasympathetic": "Vagus nerve",
+      "clue": "Scar bands can kink and block this long tube after a belly infection; each further operation tends to bring the next blockage sooner"
+    },
+    {
+      "name": "Appendix",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+      "parasympathetic": "Vagus nerve",
+      "clue": "Level cannot separate its inflammation from a ruptured right ovarian cyst"
+    },
+    {
+      "name": "Proximal colon (cecum to transverse)",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI17"
+      ],
+      "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+      "parasympathetic": "Vagus nerve",
+      "clue": "The first part of it has a HORIZONTAL mesenteric attachment, so lift along that line"
+    },
+    {
+      "name": "Kidney & proximal ureter",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion"
+    },
+    {
+      "name": "Ovaries & proximal fallopian tubes",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+      "clue": "A ruptured right-sided cyst here feels the same in the back as appendicitis"
+    },
+    {
+      "name": "Testes",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion"
+    },
+    {
+      "name": "Sigmoid colon & rectum",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI43"
+      ],
+      "sympathetic": "T12-L2, to the inferior mesenteric ganglion",
+      "parasympathetic": "Pelvic splanchnic nerves (S2-S4)",
+      "clue": "Mesenteric root runs OBLIQUELY at about 45 degrees; a child may pass stool about 20 minutes after sacral treatment"
+    },
+    {
+      "name": "Bladder & distal ureter",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI43",
+        "GI19"
+      ],
+      "sympathetic": "T12-L2, to the inferior mesenteric ganglion",
+      "parasympathetic": "Pelvic splanchnic nerves (S2-S4)",
+      "clue": "Urinary complaints at any age: check how the sacrum moves"
+    },
+    {
+      "name": "Uterus & distal fallopian tubes",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI19",
+        "GI45"
+      ],
+      "sympathetic": "T12-L2, to the inferior mesenteric ganglion",
+      "parasympathetic": "Pelvic splanchnic nerves (S2-S4)",
+      "clue": "Painful periods: rock the sacrum, once unexplained pelvic pain and cancer are excluded"
+    },
+    {
+      "name": "Prostate",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "sympathetic": "T12-L2, to the inferior mesenteric ganglion"
+    },
+    {
+      "name": "Peritoneum (peritonitis)",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "clue": "So inflammatory that the reflex runs from the middle thoracic to the middle lumbar spine"
+    }
+  ]
+}

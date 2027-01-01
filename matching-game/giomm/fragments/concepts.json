@@ -1,0 +1,732 @@
+{
+  "concepts": [
+    {
+      "name": "Primary respiratory mechanism (PRM)",
+      "kind": "Cranial & dura",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18"
+      ],
+      "fact": "A subtle body-wide motion, midline flexion and extension with paired rotation, felt anywhere on the patient",
+      "why": "If it is limited across a dysfunction, that dysfunction matters more, whatever its stiffness; recheck it after treatment"
+    },
+    {
+      "name": "Reciprocal tension membrane (core-link)",
+      "kind": "Cranial & dura",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19",
+        "GI17",
+        "GI18"
+      ],
+      "fact": "Dura as one continuous sheet, fixed at the foramen magnum, C2, C3 and about S2",
+      "why": "A hard fall on the tailbone can end up as a headache"
+    },
+    {
+      "name": "Falx cerebri",
+      "kind": "Cranial & dura",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "fact": "Separates the two hemispheres; starts at the crista galli of the ethmoid and follows the sagittal suture back",
+      "why": "Carries one venous channel in its upper edge and another in its lower edge"
+    },
+    {
+      "name": "Tentorium (the tent)",
+      "kind": "Cranial & dura",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19",
+        "GI1"
+      ],
+      "fact": "Shelf between cerebrum and cerebellum, attached to occiput, petrous temporal bones and sphenoid clinoids",
+      "why": "Its twist near the clinoids can strain the eye-movement nerves and the trigeminal ganglion"
+    },
+    {
+      "name": "Petrosphenoid ligament",
+      "kind": "Cranial & dura",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI19"
+      ],
+      "fact": "Thickened band of the tent's dura, with CN VI passing beneath",
+      "why": "Tension here turns one eye inward; it can also slow cavernous sinus drainage"
+    },
+    {
+      "name": "Jugular foramen",
+      "kind": "Cranial & dura",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18",
+        "GI19"
+      ],
+      "fact": "Gap between occiput and temporal bone: main venous exit of the head plus CN IX, X and XI",
+      "why": "One strained opening can cause trouble with swallowing, gut and neck all at once"
+    },
+    {
+      "name": "Occipitomastoid (OM) suture",
+      "kind": "Cranial & dura",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI17",
+        "GI19"
+      ],
+      "fact": "Joint line that forms the BACK border of the opening for CN IX-XI; called the head's most common dysfunction site",
+      "why": "The one place to release before draining the head if you only have time for one"
+    },
+    {
+      "name": "Occipital condyle",
+      "kind": "Cranial & dura",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18"
+      ],
+      "fact": "Forms the MEDIAL wall of the opening for CN IX-XI, and sits beside the canal for CN XII",
+      "why": "So OA trouble or birth compression can reach the lower four cranial nerves"
+    },
+    {
+      "name": "Cribriform plate & ethmoid notch",
+      "kind": "Cranial & dura",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "fact": "Perforated roof of the nose lodged in a gap of the frontal bone; external rotation widens it, internal rotation crowds it",
+      "why": "Little spare room, so swelling can take away smell"
+    },
+    {
+      "name": "Palatine bone",
+      "kind": "Cranial & dura",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "fact": "Small bone behind the maxilla whose orbital process sits at the first bend of V2",
+      "why": "Acts as a tension regulator: when it fails, the nerve rubs like a slack rope on a pulley"
+    },
+    {
+      "name": "Facial canal",
+      "kind": "Cranial & dura",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "fact": "Long, tight bony passage through the temporal bone, shared by a nerve and a rich venous plexus",
+      "why": "Fluid with nowhere to go compresses the nerve, and the muscles of expression go weak on that side"
+    },
+    {
+      "name": "SLYM & glymphatics",
+      "kind": "Cranial & dura",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19",
+        "GI17"
+      ],
+      "fact": "Proposed extra meningeal layer, still debated, near the venous sinus wall, and the brain's waste clearance pathway",
+      "why": "The lecturer believes, but has not proven, that venous drainage of the head also helps clear waste"
+    },
+    {
+      "name": "Myodural bridge",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "Fascia from rectus capitis posterior major and obliquus capitis inferior joins the dura between C1 and C2",
+      "why": "Tight deep neck muscles can tug directly on a pain-sensitive membrane"
+    },
+    {
+      "name": "Trigeminocervical nucleus",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "C1-C3 and facial pain fibers converge here",
+      "why": "The brain cannot tell the two inputs apart, so a neck problem hurts in the forehead or eye"
+    },
+    {
+      "name": "Superior salivatory nucleus reflex",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "V1 pain in, CN VII and sphenopalatine ganglion out",
+      "why": "Explains the watering red eye and runny nose on the painful side; a small pupil needs sympathetic failure instead"
+    },
+    {
+      "name": "Orexin & poor sleep",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "Lack of rest is thought to lower this signal, which normally inhibits the trigeminal nucleus caudalis",
+      "why": "With the gate open, more pain reaches the thalamus and tension-type headache builds"
+    },
+    {
+      "name": "CGRP & substance P",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "Vasoactive peptides released by irritated V1 fibers that inflame the meninges",
+      "why": "Antibodies against the first of them prevent migraine"
+    },
+    {
+      "name": "Pain-sensitive structures of the head",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "Scalp, dura and its arteries, venous sinuses, muscles, and CN V, VII, IX, X; not the brain tissue itself",
+      "why": "OMT for headache works on the coverings and neck, which is where the hurt arises"
+    },
+    {
+      "name": "SNOOP4 red flags",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "Fever or weight loss, neurologic deficit, abrupt onset, age over 50, change with posture, Valsalva or pattern, papilledema",
+      "why": "Any of them means work up a secondary cause BEFORE hands-on treatment"
+    },
+    {
+      "name": "Green flags for primary headache",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "Began in childhood, follows the menstrual cycle, pain-free days between, runs in the family",
+      "why": "These make a dangerous cause less likely"
+    },
+    {
+      "name": "Forward head load (text neck)",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17"
+      ],
+      "fact": "About 60 pounds at 60 degrees of flexion",
+      "why": "A laptop on a stand lowers the strain; a phone held low raises it"
+    },
+    {
+      "name": "Three inputs to balance",
+      "kind": "Headache & dizziness",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2",
+        "GI1"
+      ],
+      "fact": "Inner ear, vision and joint position sense, compared in the brainstem; you need two of them",
+      "why": "Explains why closing the eyes topples a patient who already has one faulty signal"
+    },
+    {
+      "name": "Cervical proprioceptors",
+      "kind": "Headache & dizziness",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17",
+        "GI2",
+        "GI1"
+      ],
+      "fact": "Position sensors, densest at C1-C3; about 30% of the body's total by one lecturer's estimate",
+      "why": "After whiplash, dizzy patients misjudge where their head is when returning to neutral"
+    },
+    {
+      "name": "Central compensation",
+      "kind": "Headache & dizziness",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "fact": "The brain leans on the remaining senses when one is missing or wrong",
+      "why": "Meclizine and diazepam dull the inputs and slow it, so keep them to two or three doses"
+    },
+    {
+      "name": "Endolymphatic sac",
+      "kind": "Headache & dizziness",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "fact": "Overflow tank for labyrinth fluid, lying between two layers of dura under the petrous bone",
+      "why": "Dural strain shrinks its reserve, so a minor infection is enough to set off vertigo"
+    },
+    {
+      "name": "Otoconia",
+      "kind": "Headache & dizziness",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2"
+      ],
+      "fact": "Tiny particles that belong in the vestibule and cause vertigo when they stray",
+      "why": "The fix is mechanical repositioning, not a vestibular sedative"
+    },
+    {
+      "name": "TMJ articular disk",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "Biconcave cushion, poorly innervated, attached to the lateral pterygoid, gliding with the condyle",
+      "why": "When it slips forward the jaw clicks, or locks if the condyle stays behind it"
+    },
+    {
+      "name": "Lateral pterygoid",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "The main OPENER; both sides together lower and protrude the jaw",
+      "why": "Acting alone, it slides the jaw to the opposite side; its closing neighbor of similar name does that too"
+    },
+    {
+      "name": "Medial pterygoid",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "Closer on the inner side of the jaw, in a sling with temporalis and masseter",
+      "why": "Glides the jaw across to the opposite side even though, unlike its outer neighbor, its own action is elevation"
+    },
+    {
+      "name": "Temporalis",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "Broad closer on the side of the skull that also pulls a closed jaw backward",
+      "why": "Pulls the jaw toward its OWN side, working with the pterygoids of the opposite side"
+    },
+    {
+      "name": "Masseter",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "Cheek muscle that elevates and clenches; its horizontal deep fibers retract",
+      "why": "Overworked in tooth grinding; has its own counterstrain points"
+    },
+    {
+      "name": "Sphenomandibular ligament",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "Accessory band tying the lower jaw to the bone at the center of the cranial base",
+      "why": "Lets jaw strain reach that midline skull bone, and the reverse"
+    },
+    {
+      "name": "Temporomandibular ligament",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "Lateral thickening of the joint's own fibrous capsule",
+      "why": "Gives stability that the otherwise loose capsule lacks"
+    },
+    {
+      "name": "Jaw closing dysfunction",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "Mouth shuts freely but opens less than about 40 mm",
+      "why": "Named for its freedom, so the restriction is in depression"
+    },
+    {
+      "name": "Jaw opening dysfunction",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "Mouth drops freely but will not shut fully",
+      "why": "Named for its freedom, so the restriction is in elevation"
+    },
+    {
+      "name": "Left lateral deviation of the jaw",
+      "kind": "Jaw & ear",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27"
+      ],
+      "fact": "The lower incisors swing to one side as the mouth moves and will not glide RIGHT",
+      "why": "Shows as a C- or S-shaped path instead of a straight line"
+    },
+    {
+      "name": "Infant eustachian tube",
+      "kind": "Jaw & ear",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26",
+        "GI43"
+      ],
+      "fact": "Narrower and flatter than the adult one; tilts downward as the face grows, around age 6",
+      "why": "A cold blocks it easily; adding OMT in recurrent infection was linked to fewer episodes and fewer procedures"
+    },
+    {
+      "name": "Ear lymph pathway",
+      "kind": "Jaw & ear",
+      "lecture": "GI26",
+      "lectures": [
+        "GI26"
+      ],
+      "fact": "Nodes around the auricle, superficial then deep cervical, thoracic inlet, then the ducts",
+      "why": "A tight inlet slows everything above it, so it is a key target in otitis media"
+    },
+    {
+      "name": "Occiput in four parts",
+      "kind": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18",
+        "GI1"
+      ],
+      "fact": "At birth: one basilar, two condylar and one squamous piece",
+      "why": "Delivery forces land on the cartilage gap where CN XII runs"
+    },
+    {
+      "name": "Moulding",
+      "kind": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "fact": "Vault bones fold and overlap, mostly beneath the parietals, to pass the birth canal",
+      "why": "Crying and breathing help undo it; what persists may leave strain"
+    },
+    {
+      "name": "Cranial vault",
+      "kind": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "fact": "Forms in membrane and accommodates to the base below it",
+      "why": "An odd head shape is a reason to examine the base"
+    },
+    {
+      "name": "Bent twig",
+      "kind": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18",
+        "GI43"
+      ],
+      "fact": "Early strain, before or during birth, shapes later growth",
+      "why": "Ask every child's family about birth, breastfeeding and trauma"
+    },
+    {
+      "name": "Milk supply clock",
+      "kind": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18"
+      ],
+      "fact": "Set within the first 5 days after delivery",
+      "why": "Poor removal tells the mother's body to make less, so a bad latch needs early help"
+    },
+    {
+      "name": "Tongue on the palate",
+      "kind": "Newborn & child",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18",
+        "GI43"
+      ],
+      "fact": "Its normal resting place, with lips closed, teeth apart and air through the nose",
+      "why": "Shapes a lower, wider roof of the mouth, which gives the airway above it room"
+    },
+    {
+      "name": "Mouth breathing cycle",
+      "kind": "Newborn & child",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43",
+        "GI18"
+      ],
+      "fact": "Unfiltered air inflames and enlarges the tonsils, and the nose route gets even harder to use",
+      "why": "Leads to snoring, broken nights and poor attention"
+    },
+    {
+      "name": "Growth shift at age 6",
+      "kind": "Newborn & child",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43"
+      ],
+      "fact": "From mostly cranial to mostly facial bones, as adult teeth come in",
+      "why": "Ear infections fade, sinus disease becomes more likely, and indirect techniques become an option"
+    },
+    {
+      "name": "Femoral anteversion",
+      "kind": "Newborn & child",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43"
+      ],
+      "fact": "Thigh bone rotates INTERNALLY, so toes point in"
+    },
+    {
+      "name": "Femoral retroversion",
+      "kind": "Newborn & child",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43"
+      ],
+      "fact": "Thigh bone rotates EXTERNALLY, so toes point out"
+    },
+    {
+      "name": "Viscerosomatic reflex loop",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI26"
+      ],
+      "fact": "Inflamed organ to cord, then out to autonomic and alpha motor neurons; the back changes feed pain back in",
+      "why": "False positives are rare: a boggy segment means something needs a workup"
+    },
+    {
+      "name": "Facilitation",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI17"
+      ],
+      "fact": "A cord segment's firing threshold is lowered, so ordinary input gets an oversized response",
+      "why": "Explains a bowel that swings between diarrhea and constipation"
+    },
+    {
+      "name": "Somatovisceral inhibition of the gut",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "In rats, pinching skin from xiphoid to pubis slows motility; pinching cranial or sacral skin speeds it",
+      "why": "A long midline incision can halt the bowel even when the bowel is healthy"
+    },
+    {
+      "name": "Lymphangion",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Vessel unit with valves and smooth muscle that pumps on its own",
+      "why": "Works well unless tissue tension or somatic dysfunction obstructs it"
+    },
+    {
+      "name": "Intrinsic pumps of abdominal lymph",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Peristalsis and respiration",
+      "why": "Both fail after belly surgery: a silent bowel and breaths that lift only the sternum"
+    },
+    {
+      "name": "Interstitial stasis",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Leaked protein holds fluid in the tissue, and full tissue blocks new inflow",
+      "why": "Antibiotics reach the rest of the body but not the inflamed spot until it drains"
+    },
+    {
+      "name": "Right crus",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI18"
+      ],
+      "fact": "Midline lumbar attachment of the diaphragm that loops around the esophagus as a sling",
+      "why": "The EXTRINSIC reflux barrier; the esophagus's own muscle is a partner that must stay lined up with it"
+    },
+    {
+      "name": "Medial arcuate ligament (lumbocostal arch)",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI43",
+        "GI18"
+      ],
+      "fact": "Crus to the L1 transverse process, over the PSOAS and the sympathetic chain",
+      "why": "Links hip to breathing"
+    },
+    {
+      "name": "Lateral arcuate ligament (lumbocostal arch)",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44",
+        "GI43"
+      ],
+      "fact": "L1 transverse process to the 12th rib, over the QUADRATUS LUMBORUM",
+      "why": "The last rib is a handle for judging the back of the diaphragm"
+    },
+    {
+      "name": "Cisterna chyli beneath the crura",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Start of the thoracic duct, passing from abdomen to chest beside the aorta",
+      "why": "The first place the lecturer looks for blocked abdominal lymph"
+    },
+    {
+      "name": "Angle of His",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Bend between esophagus and stomach, less sharp in infants",
+      "why": "One reason healthy babies spit up"
+    },
+    {
+      "name": "Phrenoesophageal ligament",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Fascia from the undersurface of the diaphragm to the lower gullet",
+      "why": "Resists the stomach sliding upward; its strain can be felt"
+    },
+    {
+      "name": "Posterior abdominal wall",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Psoas, iliacus and quadratus lumborum, where the mesenteries attach",
+      "why": "Matters more than the front muscles for holding the organs up"
+    },
+    {
+      "name": "Midline fascial column",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Pelvic floor, mesenteries, diaphragm and liver, falciform ligament, pericardium, neck fascia, cranial base",
+      "why": "Drag from a low pelvic floor may show up as sinuses that will not drain"
+    },
+    {
+      "name": "Decreased lumbar lordosis",
+      "kind": "Gut reflexes & lymph",
+      "lecture": "GI44",
+      "lectures": [
+        "GI44"
+      ],
+      "fact": "Flat low back: organs slide DOWN into the pelvis",
+      "why": "Crowding there can slow the bowel, whereas a deeper curve pushes organs forward"
+    },
+    {
+      "name": "Inhalation phase & the sacrum",
+      "kind": "Pelvis & sacrum",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19",
+        "GI45"
+      ],
+      "fact": "Base moves BACK while the innominates rotate externally and the midline cranial bones flex",
+      "why": "Called flexion in craniosacral terms but extension in pelvic mechanics: read the direction, not the word"
+    },
+    {
+      "name": "Nutation",
+      "kind": "Pelvis & sacrum",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19",
+        "GI45"
+      ],
+      "fact": "Base nods FORWARD about the middle transverse axis",
+      "why": "The movement a backward torsion will not allow on its stuck side"
+    },
+    {
+      "name": "Wedge shape of the sacrum",
+      "kind": "Pelvis & sacrum",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19"
+      ],
+      "fact": "Middle segment is wider behind than in front; the joint surface is L-shaped",
+      "why": "The surface is angled, so the direction of your traction matters"
+    },
+    {
+      "name": "Pubic symphysis",
+      "kind": "Pelvis & sacrum",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "fact": "Front joint of the ring, where adductors, abdominal fascia and pelvic diaphragm all pull",
+      "why": "A shear here pulls unevenly on the thigh adductors, the rectus fascia and the muscular floor behind it"
+    },
+    {
+      "name": "Backward sacral torsion (right-on-left)",
+      "kind": "Pelvis & sacrum",
+      "lecture": "GI45",
+      "lectures": [
+        "GI45"
+      ],
+      "fact": "Resists left rotation, right sidebending and forward movement of the right base",
+      "why": "The C-shaped thrust takes it straight into all three barriers"
+    },
+    {
+      "name": "Pelvic diaphragm & coccyx",
+      "kind": "Pelvis & sacrum",
+      "lecture": "GI19",
+      "lectures": [
+        "GI19",
+        "GI43",
+        "GI44"
+      ],
+      "fact": "Muscular floor whose tension follows the position of the sacrum",
+      "why": "Supports organs from below; assess it in constipation at any age"
+    },
+    {
+      "name": "Leg length & foot arches",
+      "kind": "Pelvis & sacrum",
+      "lecture": "GI27",
+      "lectures": [
+        "GI27",
+        "GI2"
+      ],
+      "fact": "Standing differences at the ground change pelvic, neck and head posture above",
+      "why": "Look this far from the jaw when TMJ pain does not respond; ankles also feed balance"
+    }
+  ]
+}

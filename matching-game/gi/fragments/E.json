@@ -1,0 +1,1185 @@
+{
+  "correlates": [
+    {
+      "name": "Acute liver failure",
+      "presentation": "A 34-year-old woman with no past illness has had nausea and fatigue for 9 days and yellow eyes for 5. Today her husband finds her confused and sleeping by day. Her gums bleed when she brushes her teeth, and her hands flap when held out. No medicines or alcohol.",
+      "workup": "INR 3.1, bilirubin 19, ammonia 148, glucose 52. ALT was 3,800 four days ago and is 640 today, while the bilirubin keeps climbing and the liver edge can no longer be felt.",
+      "management": "Admit to intensive care, look for the cause, and contact a transplant center early. Follow mental state and INR, because falling enzymes do not mean recovery.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ],
+      "avoid": [
+        "Acetaminophen-induced liver failure"
+      ]
+    },
+    {
+      "name": "Acetaminophen-induced liver failure",
+      "presentation": "A 29-year-old man took large handfuls of over-the-counter pain tablets for a toothache for 3 days. He vomited the first day, felt better the next, and now has right upper quadrant pain, jaundice and confusion. BP 98/60.",
+      "workup": "AST 11,400, ALT 9,800, INR 4.2, creatinine 2.3, bilirubin only 4.1. Viral serologies negative. Biopsy: hepatocytes around the central veins are dead; those near the portal tracts are spared.",
+      "management": "Start N-acetylcysteine now even though he presents late, give intensive care support, and refer for transplant evaluation if acidosis or coma develops.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21",
+        "GI51"
+      ],
+      "avoid": {
+        "management": [
+          "Acetaminophen overdose (early)"
+        ]
+      }
+    },
+    {
+      "name": "Hepatitis A",
+      "presentation": "A 26-year-old line cook has 5 days of fatigue, vomiting and dark urine, now with yellow eyes. Four weeks ago he ate raw oysters on a beach holiday. Two coworkers are also ill. T 38.1 C, tender liver edge. He has never injected drugs.",
+      "workup": "ALT 2,100, AST 1,500, bilirubin 7.2, INR 1.0. IgM against a picornavirus capsid is positive. Surface antigen and core IgM of the DNA hepatitis virus are negative.",
+      "management": "Supportive care at home with strict handwashing and no food handling. Vaccinate close contacts. No follow-up for chronic infection is needed because there is no carrier state.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Acute hepatitis B",
+      "presentation": "A 24-year-old man has 1 week of malaise, poor appetite and yellow eyes. He had unprotected sex with two new partners about 3 months ago. His childhood vaccines were never completed. Mental state is normal; the liver is tender.",
+      "workup": "ALT 1,850, AST 1,300, bilirubin 6.5, INR 1.1. Surface antigen positive, IgM core antibody positive, surface antibody negative.",
+      "management": "Supportive care, since about 99% of symptomatic adults recover. Vaccinate sexual partners, and repeat the surface antigen at 6 months to confirm that it has cleared.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Chronic hepatitis B",
+      "presentation": "A 41-year-old man born in southeast China feels well at an immigration physical. His mother died of liver cancer and his older brother carries a liver virus. He has never used drugs or had a transfusion. Examination is normal.",
+      "workup": "ALT 78. Surface antigen positive now and 9 months ago, IgG core antibody positive, IgM core antibody negative, surface antibody never detected. Biopsy: pale, smooth pink cytoplasm packed with viral antigen.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ],
+      "avoid": {
+        "presentation": [
+          "Chronic hepatitis C"
+        ]
+      }
+    },
+    {
+      "name": "Hepatitis D superinfection",
+      "presentation": "A 38-year-old man who injects heroin has had a positive hepatitis B surface antigen for 6 years with normal enzymes and no symptoms. Over 10 days he becomes deeply jaundiced with vomiting and a tender liver. He has started sharing needles with a new partner.",
+      "workup": "ALT jumps from 30 to 2,400. Surface antigen positive, IgM core antibody negative, IgG core antibody positive, B viral DNA lower than last year. RNA of a second, defective virus is detected.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Chronic hepatitis C",
+      "presentation": "A 58-year-old man feels well but has had mildly raised liver enzymes on two annual checks. He injected drugs for a few months in his twenties and never had jaundice. He drinks one beer a week. BMI 23. Examination is normal.",
+      "workup": "ALT 72, AST 58. Antibody to a flavivirus is positive and its RNA is 2.1 million IU/mL. Surface antigen negative. Elastography suggests moderate scarring.",
+      "management": "Direct-acting antiviral tablets cure over 95%. Stage the scarring first, advise no alcohol, and recheck viral RNA after treatment. No vaccine exists, and reinfection can occur.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Hepatitis E in pregnancy",
+      "presentation": "A 27-year-old woman at 31 weeks' gestation returned 3 weeks ago from a month with family in rural India, where she drank well water after floods. She has 6 days of jaundice and vomiting and is now drowsy. BP 112/70.",
+      "workup": "ALT 2,300, bilirubin 14, INR 2.4, platelets 210,000, urine protein negative. IgM for the picornavirus and for the DNA virus is negative; IgM to a hepevirus is positive.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Autoimmune hepatitis",
+      "presentation": "A 44-year-old woman has 5 months of fatigue, vague right upper quadrant discomfort and mild jaundice. She takes levothyroxine and nothing else, and does not drink. BMI 22. The liver is slightly enlarged and there is no itching.",
+      "workup": "ALT 620, AST 540, alkaline phosphatase 130, IgG 2,900. Viral serologies negative. Anti-smooth muscle antibody positive. Biopsy: plasma cells and lymphocytes at the portal tract edge.",
+      "management": "Exclude viral, metabolic, alcohol and medication causes, then start prednisone with azathioprine. Remission follows in 80-90%; untreated disease progresses to cirrhosis.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ],
+      "avoid": {
+        "workup": [
+          "Drug-induced liver injury"
+        ]
+      }
+    },
+    {
+      "name": "Drug-induced liver injury",
+      "presentation": "A 63-year-old woman has 3 weeks of fatigue, dark urine and mild jaundice. For 10 months she has taken nightly nitrofurantoin to prevent bladder infections. She does not drink, and she has no other illness or family history of liver disease.",
+      "workup": "ALT 540, bilirubin 4.6, viral serologies negative, ultrasound normal. Antinuclear antibody is weakly positive. Eight weeks after the antibiotic is withdrawn, ALT is 28.",
+      "management": "Review every prescribed, over-the-counter and herbal product, stop the suspect agent, and follow enzymes until normal. Long-term immunosuppression is usually unnecessary.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Metabolic steatotic liver disease (MASLD/MASH)",
+      "presentation": "A 52-year-old woman has raised enzymes on routine blood tests. BMI 37, waist 44 in, type 2 diabetes and high triglycerides. She has not drunk alcohol in 20 years. She notes only mild fatigue; the liver edge is smooth and palpable.",
+      "workup": "ALT 68, AST 52, ferritin mildly raised, viral serologies negative. Ultrasound: diffusely bright liver. Biopsy: large fat droplets, swollen hepatocytes and lobular inflammation.",
+      "management": "Weight loss first, with vaccines for hepatitis A, B and pneumococcus, and control of cardiovascular risk. Elastography to gauge scarring; resmetirom if inflammation and scarring are present.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Alcohol-associated hepatitis",
+      "presentation": "A 43-year-old man who drinks a pint of vodka daily has 2 weeks of poor appetite, right upper quadrant pain and jaundice. T 38.3 C, pulse 104. The liver is large and tender, with small spider-like vessels on the chest. He is alert and oriented.",
+      "workup": "AST 210, ALT 92, bilirubin 9.8, albumin 2.6, WBC 16,800 with neutrophils. Biopsy: swollen hepatocytes with ropy pink cytoplasmic clumps, ringed by neutrophils.",
+      "management": "Stop drinking under medical supervision, correct protein malnutrition, and replace thiamine, folate, zinc and vitamins A and D. This stage can still reverse.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Alcohol withdrawal delirium",
+      "presentation": "A 50-year-old man has surgery for a broken hip. On hospital day 3 he is agitated, sweating and shaking, and picks at insects he sees on the sheets. T 38.4 C, pulse 128, BP 176/102. His wife says he has had wine every morning for years.",
+      "workup": "Ethanol level 0 today; it was 190 mg/dL on arrival 3 days ago. Glucose 96, ammonia normal, INR 1.0, magnesium 1.3, potassium 3.1. AST 88, ALT 41, MCV 104. Head CT and urine culture are negative.",
+      "management": "Intravenous benzodiazepine titrated to symptoms in a monitored bed. Give thiamine, and correct magnesium and potassium. Watch for seizures.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23"
+      ]
+    },
+    {
+      "name": "Cirrhosis with ascites",
+      "presentation": "A 61-year-old man has 4 months of increasing belly girth and ankle swelling. He is alert. He has enlarged breast tissue, red palms, a palpable spleen tip and dullness in both flanks that shifts when he rolls to his side.",
+      "workup": "Platelets 74,000, albumin 2.4, INR 1.5, creatinine 0.9. CT: small liver with a bumpy outline, large spleen, dilated veins near the gastric fundus and free peritoneal fluid.",
+      "management": "Restrict sodium and give spironolactone with furosemide. Arrange endoscopy to look for esophageal varices and ultrasound every 6 months for liver cancer.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Hepatic encephalopathy",
+      "presentation": "A 59-year-old man with a shrunken nodular liver is brought in by his daughter. For 2 days he has slept by day, slurred his words and put his shoes in the oven. T 36.8 C, pulse 78. His hands flap when held out with the wrists extended.",
+      "workup": "Ammonia 132, BUN 6, creatinine 0.8, glucose 101, sodium 136. Platelets 69,000. Head CT normal, alcohol level zero, drug screen negative.",
+      "management": "Give lactulose, titrated to soft stools. It acidifies the colon so ammonia is trapped as ammonium and lost in stool. Look for a trigger such as bleeding or infection.",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI23",
+        "GI21",
+        "GI53"
+      ]
+    },
+    {
+      "name": "Hepatorenal syndrome",
+      "presentation": "A 57-year-old woman awaiting liver transplant has passed almost no urine for 4 days. She has a tense, fluid-filled abdomen and yellow sclerae. BP 88/52. She had normal kidney function last month, takes no NSAIDs, and has had no bleeding or fever.",
+      "workup": "Creatinine rises from 0.9 to 3.4 and does not improve after albumin. Urine sodium under 10, urine concentrated, no protein, no casts. Kidneys look normal on ultrasound.",
+      "management": "Stop diuretics, give intravenous albumin plus a vasoconstrictor, and pursue liver transplant. The kidneys are structurally normal and recover if liver function returns.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Hepatopulmonary syndrome",
+      "presentation": "A 55-year-old man with long-standing liver scarring is short of breath on sitting up and more comfortable lying flat. He has never smoked. Lungs are clear, neck veins are flat, and there is no leg swelling. SpO2 86% upright and 93% supine.",
+      "workup": "PaO2 56 on room air, chest film normal. Echocardiogram: normal right heart pressure; injected microbubbles reach the left atrium after 4-5 beats. Bilirubin 3.8, platelets 82,000.",
+      "management": "Give supplemental oxygen and refer for liver transplant, the only treatment that reverses the dilated lung capillaries.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hemochromatosis",
+      "presentation": "A 48-year-old man has 1 year of fatigue, low libido and aching knuckles, and new thirst. His forearms look slate-gray without sun exposure. The liver is firm and enlarged, testes are small, and pulse is irregular. His brother has the same skin color.",
+      "workup": "Ferritin 2,800, transferrin saturation 84%, glucose 268, ALT 74. Biopsy: golden-yellow granules in hepatocytes that turn blue with Prussian blue stain.",
+      "management": "Regular phlebotomy to lower the stores, with testing of first-degree relatives. Keep watching for liver cancer, because treatment does not remove that risk.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Wilson disease",
+      "presentation": "A 17-year-old girl's grades have fallen and she has become impulsive over 8 months. She now has a hand tremor, a stiff face and slurred speech. The liver is firm. Slit lamp shows a green-brown band at the edge of both corneas.",
+      "workup": "Ceruloplasmin 7, 24-hour urine copper 240 micrograms, ALT 95, hemoglobin 9.8 with a negative antiglobulin test. Liver copper is very high; the serum copper level does not help.",
+      "management": "Lifelong chelation with penicillamine or trientine, or zinc to block gut uptake. Screen siblings.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Alpha-1 antitrypsin deficiency",
+      "presentation": "A 39-year-old man who never smoked has 3 years of worsening breathlessness on stairs. His breath sounds are faint at both bases. He was jaundiced for weeks as a newborn. The liver is firm, and an uncle had both lung and liver disease in his forties.",
+      "workup": "FEV1/FVC 0.52, CT: destroyed airspaces, worst at the bases. ALT 66. Liver biopsy: round pink globules in hepatocytes that stay PAS positive after diastase.",
+      "management": "Avoid smoking and alcohol. Liver transplantation corrects the liver disease but does not repair existing lung damage.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Biliary atresia",
+      "presentation": "A 7-week-old girl born at term is still yellow. She fed well and looked healthy at first, but her stools have become pale putty-colored and her diapers are stained dark. The liver is firm, 4 cm below the ribs.",
+      "workup": "Total bilirubin 11.2, direct 8.6, GGT 780. Ultrasound: no gallbladder seen. Tracer is taken up by the liver but never reaches the intestine. Biopsy: proliferating small bile ducts and bile plugs.",
+      "management": "Urgent surgery to join the liver hilum to a loop of bowel, ideally by 2 months of age. Many children later need liver transplant.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Primary biliary cholangitis",
+      "presentation": "A 49-year-old woman has had itching on her arms and back for 9 months, worse at night, and deep fatigue. She also has dry eyes. There are flat yellow plaques on her eyelids and scratch marks. Sclerae are white and bowel habits are normal.",
+      "workup": "Alkaline phosphatase 480 for 8 months, bilirubin 1.1, cholesterol 340. Antimitochondrial antibody positive. Ducts look normal on ultrasound. Biopsy: small ducts destroyed by lymphocytes and granulomas.",
+      "management": "Oral ursodeoxycholic acid slows progression. Check bone density and vitamin D. Liver transplant if medical treatment fails.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI22",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Primary sclerosing cholangitis",
+      "presentation": "A 36-year-old man has had itching and fatigue for 4 months and now has yellow eyes. He has taken mesalamine for 10 years for bloody diarrhea that began in the rectum. He has no fever or weight loss. The liver edge is firm.",
+      "workup": "Alkaline phosphatase 620, bilirubin 3.4, p-ANCA positive, antimitochondrial antibody negative. MRCP: alternating narrowings and dilations of ducts inside and outside the liver.",
+      "management": "No drug changes the course. Dilate or stent dominant strictures, screen for bile duct cancer, and refer for liver transplant when disease is advanced.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI22",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Budd-Chiari syndrome",
+      "presentation": "A 37-year-old woman has 10 days of right upper quadrant pain and a rapidly swelling abdomen. Her hemoglobin has been high for a year, and hot showers make her itch. The liver is large and tender. Neck veins are flat and the heart is normal.",
+      "workup": "Hemoglobin 18.9, ALT 410, bilirubin 3.1. Doppler: no flow in the hepatic veins; portal vein open. Biopsy: blood-filled sinusoids and dead cells around the central veins.",
+      "management": "Anticoagulate and treat the underlying clotting tendency. If outflow stays blocked, create a shunt from the portal to the systemic veins to decompress the liver.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Portal vein thrombosis",
+      "presentation": "A 46-year-old man was in hospital 5 months ago for severe epigastric pain with a lipase of 5,000. He now has left upper quadrant fullness and one episode of black stool. The spleen is 6 cm below the ribs. The liver is not enlarged, and there is no jaundice or belly fluid.",
+      "workup": "ALT, bilirubin, albumin and INR normal; platelets 81,000. Doppler: no flow in the vessel that enters the liver hilum, with many small collaterals around it. Liver outline smooth, outflow vessels patent.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Sinusoidal obstruction syndrome",
+      "presentation": "A 31-year-old woman received high-dose chemotherapy and donor stem cells 16 days ago. She has gained 7 kg in a week, and has a tight, painful right upper abdomen and yellow eyes. No rash or diarrhea. T 37.0 C. The liver is tender and there is belly fluid.",
+      "workup": "Bilirubin 6.4, ALT 210, platelets 22,000. Doppler: main hepatic veins open, portal flow reversed. Biopsy: swollen, dead endothelium closes the smallest central venules.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Congestive hepatopathy",
+      "presentation": "A 69-year-old man with severe lung disease has right upper abdominal heaviness and ankle swelling for 2 months. Neck veins are distended to the jaw and fill further when the liver is pressed. The liver is smooth, tender and pulsates.",
+      "workup": "Bilirubin 2.2, ALT 61, BNP 1,900. Ultrasound: wide hepatic veins and vena cava with flow. Gross liver: dark red spots around central veins on a paler tan background.",
+      "management": "Diurese and treat the right-sided heart failure. The liver tests improve as venous pressure falls.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Ischemic hepatitis (shock liver)",
+      "presentation": "A 72-year-old man is in intensive care after a large heart attack. Yesterday he was hypotensive at 68/40 for 3 hours. He has no abdominal pain and no jaundice. He is alert and his belly is soft and flat. The only new problem is a liver panel far worse than on admission.",
+      "workup": "ALT 24 on admission, 5,200 the next day, 1,900 three days later and 110 by day 10; LDH 7,400. Bilirubin 1.6. Viral serologies and acetaminophen level negative.",
+      "management": "Restore cardiac output and blood pressure. No liver-specific treatment is needed, because enzymes fall within days once perfusion returns.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Focal nodular hyperplasia",
+      "presentation": "A 35-year-old woman has a CT after a minor car crash that shows a single 4 cm liver mass. She has no symptoms, takes no hormones and has never been pregnant. Examination is normal.",
+      "workup": "ALT and alpha-fetoprotein normal. MRI: one well-marked mass with a star-shaped scar at its center, a large vessel in the scar and bands radiating outward. Cells show no atypia; small bile ducts line the bands.",
+      "management": "Reassure: this is a benign overgrowth caused by altered blood flow. No resection is needed when imaging is typical and she has no symptoms.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ],
+      "avoid": {
+        "presentation": [
+          "Hepatic hemangioma"
+        ]
+      }
+    },
+    {
+      "name": "Hepatic adenoma",
+      "presentation": "A 32-year-old woman at 24 weeks' gestation has sudden right upper quadrant pain and faintness. BP 86/50, pulse 126. She took a combined contraceptive pill for 12 years before conceiving. She had felt well and does not drink.",
+      "workup": "Hemoglobin 7.4, ALT normal. Ultrasound: a single 7 cm mass under the liver capsule with fresh blood around it; the rest of the liver is smooth. Histology: sheets of near-normal hepatocytes, large arteries and no portal tracts.",
+      "management": "Stop estrogen-containing pills. Resect lesions that are large, bleeding, in men or beta-catenin mutated; the last group has a high risk of cancer.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatic hemangioma",
+      "presentation": "A 54-year-old man has an abdominal ultrasound for a kidney stone. It shows a 1.8 cm spot just under the liver capsule. He has no liver symptoms, drinks rarely and has normal liver tests. The spot was the same size 6 years ago.",
+      "workup": "Contrast CT: a small lesion fills slowly from its edge toward its center and stays bright late. Alpha-fetoprotein normal. Microscopy: wide, thin-walled channels full of red cells.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatocellular carcinoma",
+      "presentation": "A 64-year-old man with 20 years of viral liver infection has lost 8 kg in 3 months and has a dull ache under the right ribs. His previously stable belly fluid is now increasing. The liver has a hard, irregular lump on palpation.",
+      "workup": "Alpha-fetoprotein 2,400, up from 9 last year. CT: one dominant 6 cm mass in a small, bumpy liver, bright in the arterial phase. Biopsy: hepatocyte-like cells in plates more than 2 cells thick.",
+      "management": "Stage the chest, because spread goes mostly to the lungs. Resect if the remaining liver works well enough; consider transplant if it does not.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Liver metastases",
+      "presentation": "A 67-year-old woman has 2 months of fatigue and weight loss. A right-sided colon tumor was removed 2 years ago. The liver edge is 7 cm below the ribs, hard and lumpy. She has no jaundice, has never had liver disease and does not drink.",
+      "workup": "Alkaline phosphatase 390, bilirubin 0.9, ALT 44, alpha-fetoprotein normal. CT: more than ten low-density masses of different sizes, some with dead centers, in an otherwise smooth liver.",
+      "management": "Identify the primary tumor and treat with systemic therapy. A single deposit may be resected.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Hepatoblastoma",
+      "presentation": "A 20-month-old boy is brought in because his belly has grown over 6 weeks and his diaper no longer fits. He is playful and eating. There is a firm, nontender mass under the right ribs that moves with breathing. Birth and growth were normal.",
+      "workup": "Alpha-fetoprotein 180,000, hemoglobin 10.4, urine catecholamines normal. CT: single 9 cm mass in the right lobe; kidneys normal. Biopsy: primitive small cells resembling fetal liver.",
+      "management": "Chemotherapy and surgical resection of this childhood tumor, with about 80% five-year survival.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatic angiosarcoma",
+      "presentation": "A 66-year-old man has 6 weeks of right upper quadrant pain, weight loss and easy fatigue. For 25 years he cleaned reactor tanks at a factory that made plastic pipe, retiring 12 years ago. He never drank. The liver is large and tender.",
+      "workup": "Alpha-fetoprotein normal, platelets 90,000. CT: several bleeding masses in a liver without scarring. Biopsy: atypical cells line ragged blood-filled channels and stain for CD31.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Biliary colic (symptomatic gallstones)",
+      "presentation": "A 42-year-old woman, mother of four, has had five attacks of right upper abdominal pain, each about an hour after fried food. Pain builds, reaches the right shoulder and is gone within 3 hours. She feels well now. T 36.9 C, abdomen soft, nontender.",
+      "workup": "WBC 7,200, bilirubin 0.6, alkaline phosphatase 74, lipase 30. Ultrasound: mobile bright foci with dark shadows behind them; gallbladder wall thin, no surrounding fluid, bile duct 4 mm.",
+      "management": "Elective outpatient cholecystectomy for repeated attacks. Ursodiol is an option only for small stones when surgery is not possible; silent stones are left alone.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21",
+        "GI14",
+        "GI29",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Acute calculous cholecystitis",
+      "presentation": "A 46-year-old woman has had constant right upper quadrant pain for 14 hours after a heavy dinner, with vomiting. Similar pain used to pass within 2 hours. T 38.4 C, pulse 102, sclerae white. She stops breathing in when the right upper quadrant is pressed.",
+      "workup": "WBC 14,200, bilirubin 0.9. Ultrasound: shadowing focus fixed in the gallbladder neck, wall 6 mm, surrounding fluid. Tracer scan: duodenum fills, gallbladder never does.",
+      "management": "Nothing by mouth, IV fluids and IV antibiotics, then cholecystectomy, ideally within 72 hours. Use a percutaneous drainage tube if surgery is unsafe.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21",
+        "GI25",
+        "GI4",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Acute acalculous cholecystitis",
+      "presentation": "A 58-year-old man with burns over 40% of his body has been ventilated and fed by vein for 12 days. He has a new fever of 39.0 C with clear lungs and clean lines. He grimaces when the right upper abdomen is pressed, and fullness is felt there.",
+      "workup": "WBC 21,000 with left shift; blood, urine and sputum cultures negative. Bedside ultrasound: large gallbladder, 7 mm wall, surrounding fluid, no shadowing foci, normal bile duct.",
+      "management": "Broad-spectrum antibiotics plus gallbladder drainage through the skin, because he is too ill for surgery. Cholecystectomy if he were fit. Delay risks gangrene and perforation.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Emphysematous cholecystitis",
+      "presentation": "A 74-year-old man with poorly controlled type 2 diabetes has 3 days of worsening right upper quadrant pain and now looks toxic. T 39.3 C, BP 94/56, pulse 122. Sclerae are white. The right upper abdomen is very tender and crackles faintly when pressed.",
+      "workup": "WBC 24,000, glucose 412, bilirubin 1.2. CT: bubbles of gas within the gallbladder wall, none in the bile ducts; small bowel normal. Blood culture grows gram-positive rods.",
+      "management": "IV antibiotics that cover anaerobes and emergency cholecystectomy, because gangrene and perforation are likely.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Choledocholithiasis",
+      "presentation": "A 51-year-old woman has had yellow eyes, dark urine and pale stools for 4 days. Two weeks ago she had an hour of upper abdominal pain after a rich meal. T 36.8 C, pulse 76, BP 128/78. Mild right upper quadrant tenderness only. Weight is stable.",
+      "workup": "WBC 8,100, direct bilirubin 5.2, alkaline phosphatase 410, GGT 520, lipase 38. Ultrasound: bile duct 11 mm, thin-walled gallbladder with small shadowing foci. MRCP: round filling defect in the distal duct.",
+      "management": "ERCP with sphincterotomy and balloon sweep to clear the duct, followed by cholecystectomy to remove the source.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Ascending cholangitis",
+      "presentation": "A 78-year-old woman has 1 day of shaking chills, right upper quadrant pain and new confusion. T 39.6 C, BP 84/50, pulse 124. Sclerae are yellow. She never knew she had gallstones.",
+      "workup": "WBC 22,000 with left shift, direct bilirubin 6.8, alkaline phosphatase 560, lactate 4.1. Ultrasound: bile duct 13 mm. Blood cultures grow E. coli.",
+      "management": "IV fluids and antibiotics, then emergency ERCP to drain the duct, often with a stent. Remove the gallbladder later, once she is stable.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Gallstone ileus",
+      "presentation": "An 84-year-old nursing home resident has 3 days of cramping, distension and green vomiting, with no stool since yesterday. She has no surgical scars and no groin lumps. T 37.1 C. For years she had right upper abdominal pain after meals.",
+      "workup": "CT: dilated small bowel loops, air inside the bile ducts, and a 3 cm calcified body in the right lower quadrant near the ileocecal valve. Bilirubin normal.",
+      "management": "Fluids and nasogastric decompression, then surgery to open the small bowel and remove the obstructing object. Repair the biliary-enteric fistula at that time or later.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Biliary dyskinesia",
+      "presentation": "A 33-year-old woman has had 8 months of aching right upper abdominal pain for an hour or two after meals. Upper endoscopy, CT and two ultrasounds were unremarkable. Acid suppression did not help. T 36.7 C, no tenderness, weight steady.",
+      "workup": "WBC and liver tests normal. Tracer fills the gallbladder on time, but after cholecystokinin only 22% empties, and the injection brings on her usual pain.",
+      "management": "Exclude other causes first, then offer elective laparoscopic cholecystectomy even though no stones were found.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22"
+      ]
+    },
+    {
+      "name": "Gallbladder carcinoma",
+      "presentation": "A 73-year-old woman has lost 9 kg in 4 months and has constant right upper abdominal ache, poor appetite and recent jaundice. She was told 15 years ago that she had large gallstones but declined surgery. A hard, fixed mass is felt under the right ribs.",
+      "workup": "Ultrasound: irregular 3 cm growth projecting into the lumen from the fundus, large shadowing stones and a calcified wall. CT: invasion of adjacent liver. Biopsy: malignant glands.",
+      "management": "Stage with CT. Most are unresectable when found. To prevent it, an organ with a calcified wall is removed even when it causes no symptoms.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Cholangiocarcinoma",
+      "presentation": "A 62-year-old man has 5 weeks of painless jaundice, itching, clay-colored stools and a 6 kg weight loss. He has had bloody diarrhea and narrowed bile ducts since his thirties. He is afebrile. No mass or gallbladder can be felt.",
+      "workup": "Direct bilirubin 12, alkaline phosphatase 740, CA 19-9 880. MRCP: a tight stricture where right and left hepatic ducts join, ducts above it dilated, gallbladder and distal duct collapsed; pancreas normal.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Gallstone pancreatitis",
+      "presentation": "A 47-year-old woman has had pain after fatty meals for a year. Since last night she has severe constant upper abdominal pain going straight through to her back, with vomiting. It eases when she leans forward. She does not drink. T 37.6 C, epigastrium tender.",
+      "workup": "Lipase 3,900, ALT 310, bilirubin 2.4, triglycerides 140. Ultrasound: small shadowing foci in the gallbladder and a bile duct of 8 mm.",
+      "management": "IV crystalloid and early feeding. Use ERCP if the duct stays blocked or is infected, then remove the gallbladder during the same admission if the attack is mild.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI24",
+        "GI20",
+        "GI4"
+      ]
+    },
+    {
+      "name": "Alcohol-induced acute pancreatitis",
+      "presentation": "A 39-year-old man has had 10 hours of boring upper abdominal pain that reaches his back, worse lying flat and better curled forward. It began the day after a weekend of heavy whiskey drinking. Pulse 112, T 37.9 C. Bowel sounds are quiet.",
+      "workup": "Lipase 1,450, ALT 38, AST 84, bilirubin 0.9, calcium 8.0, MCV 103. Ultrasound: no stones, bile duct 4 mm. Triglycerides 210.",
+      "management": "Goal-directed crystalloid in the first 24 hours, pain control, and early oral or nasojejunal feeding. No preventive antibiotics. CT only if not improving by 48-72 hours. Counsel to stop drinking before discharge.",
+      "lecture": "GI24",
+      "lectures": [
+        "GI24",
+        "GI20",
+        "GI4",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Hemorrhagic necrotizing pancreatitis",
+      "presentation": "A 55-year-old man is on day 3 in hospital for epigastric pain to the back with a lipase of 2,700. He becomes pale and clammy. BP 82/48, pulse 130. New purple-blue discoloration appears along both flanks. T 37.8 C.",
+      "workup": "Hemoglobin falls from 15.1 to 9.2, calcium 6.8, lipase 1,900, BUN 41. CT with contrast: large parts of the gland do not enhance, with high-density retroperitoneal fluid; aorta normal.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Infected pancreatic necrosis",
+      "presentation": "A 60-year-old man had begun to recover from a severe attack of epigastric pain with a very high lipase. In week 3 he has new fever of 39.4 C, rigors and worsening pain. BP 100/60, pulse 118. Lungs are clear and sclerae are white.",
+      "workup": "WBC 23,000. CT: part of the gland does not enhance and holds scattered gas bubbles. Needle aspirate shows gram-negative rods.",
+      "management": "Start a carbapenem once infection is proven by gas or aspirate. Delay surgical removal of dead tissue for about 4 weeks if he is stable.",
+      "lecture": "GI24",
+      "lectures": [
+        "GI24",
+        "GI20"
+      ]
+    },
+    {
+      "name": "Pancreatic pseudocyst",
+      "presentation": "A 45-year-old man has fullness after a few bites and a dull upper abdominal ache. He was in hospital for severe epigastric pain 7 weeks ago and never fully recovered. T 36.9 C. A smooth, slightly tender mass is felt in the epigastrium.",
+      "workup": "Amylase still raised at 380, WBC normal. CT: single round 9 cm fluid collection against the gland, with a well-defined wall. Wall biopsy: fibrous and granulation tissue with no epithelium.",
+      "management": "Observe if small and painless, since many resolve. Drain into the stomach or bowel if it causes symptoms, becomes infected or keeps growing.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24"
+      ]
+    },
+    {
+      "name": "ARDS complicating acute pancreatitis",
+      "presentation": "A 52-year-old woman admitted 36 hours ago with epigastric pain and a lipase of 4,100 becomes very short of breath. RR 36, SpO2 81% on a non-rebreather mask. Crackles are heard over both lungs. Neck veins are flat and she has no leg swelling.",
+      "workup": "PaO2 52 on 80% oxygen. Chest film: diffuse white opacities in both lungs, normal heart size. Echocardiogram normal, BNP 60, sputum culture negative.",
+      "management": "Intubate and ventilate with low tidal volumes and added end-expiratory pressure, while continuing supportive care for the abdominal disease.",
+      "lecture": "GI24",
+      "lectures": [
+        "GI24",
+        "GI20"
+      ]
+    },
+    {
+      "name": "Chronic pancreatitis",
+      "presentation": "A 56-year-old man who has drunk heavily for 30 years has recurring upper abdominal pain to the back, now almost daily. His stools have become bulky and oily over a year, and he has lost 10 kg. He was found to have diabetes last month.",
+      "workup": "Lipase 22, amylase normal, fecal elastase low, glucose 244. CT: small gland with scattered calcium deposits and a wide, irregular main duct; no mass.",
+      "management": "Stop alcohol and smoking. Give enzyme capsules with every meal, replace vitamins A, D, E and K, control pain, and treat diabetes.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24",
+        "GI38"
+      ],
+      "avoid": {
+        "management": [
+          "Exocrine pancreatic insufficiency"
+        ]
+      }
+    },
+    {
+      "name": "Exocrine pancreatic insufficiency",
+      "presentation": "A 64-year-old woman had most of her pancreas removed for a benign tumor 6 months ago. She now passes pale, greasy stools that float, three or four times a day, and has lost 7 kg despite a good appetite. She bruises easily. No abdominal pain.",
+      "workup": "72-hour stool fat 24 g/day, fecal elastase under 50, D-xylose absorption normal, INR 1.6. Small bowel biopsy: tall villi and normal crypts.",
+      "management": "Enteric-coated lipase, amylase and protease capsules with every meal and snack, plus fat-soluble vitamins. Watch uric acid if there is a history of gout.",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI38",
+        "GI20"
+      ],
+      "avoid": {
+        "workup": [
+          "Chronic pancreatitis"
+        ]
+      }
+    },
+    {
+      "name": "Autoimmune pancreatitis",
+      "presentation": "A 63-year-old man has 1 month of mild upper abdominal discomfort and jaundice. He drinks little and has lost 2 kg. Both submandibular glands are firm and swollen. He was referred for surgery for a presumed tumor.",
+      "workup": "Serum IgG4 620, CA 19-9 normal. CT: whole gland swollen with smooth, featureless borders and a narrowed duct. Biopsy: swirling fibrosis, inflamed veins and many plasma cells, no malignant glands.",
+      "management": "Biopsy to exclude cancer, then a course of prednisone. Swelling and jaundice improve within weeks, and surgery is avoided.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Hereditary pancreatitis",
+      "presentation": "An 11-year-old boy is in hospital with his fourth attack of severe epigastric pain and vomiting in 3 years. Between attacks he is well, growing normally, with no cough. His father and aunt had the same attacks from childhood. No injury or medicines.",
+      "workup": "Lipase 2,200, triglycerides 90, calcium 9.4, sweat chloride 18. Ultrasound: no stones, normal bile duct. Sequencing: trypsinogen variant that resists inactivation.",
+      "management": "Treat attacks with fluids and feeding, and advise lifelong avoidance of alcohol and smoking. Offer family testing and adult cancer surveillance, since lifetime risk is about 40%.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Pancreas divisum",
+      "presentation": "A 30-year-old woman has had three mild attacks of epigastric pain with a raised lipase in 4 years. She does not drink, takes no medicines, and no relative is affected. She is well between attacks, with normal growth and no lung or sinus disease.",
+      "workup": "No gallstones; triglycerides and calcium normal. MRCP: the long duct from body and tail crosses the bile duct and empties through the smaller upper opening; a short separate duct drains the lower head.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Annular pancreas",
+      "presentation": "A 2-day-old boy vomits after every feed, and the vomit has become green. The pregnancy had excess amniotic fluid. His upper abdomen is full. He passed meconium on day 1. Film: large stomach bubble with a little gas further down.",
+      "workup": "Contrast study: smooth narrowing of the second part of the duodenum, a little contrast passes, and the bowel is normally rotated. CT: a ring of glandular tissue encircles the duodenum.",
+      "management": "Decompress the stomach and give fluids, then bypass the narrowed segment surgically. The encircling tissue itself is not cut, to avoid a leak of enzymes.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ],
+      "avoid": {
+        "presentation": [
+          "Duodenal atresia"
+        ],
+        "management": [
+          "Duodenal atresia"
+        ]
+      }
+    },
+    {
+      "name": "Ectopic pancreas",
+      "presentation": "A 44-year-old man has an upper endoscopy for mild reflux. A firm 1 cm bump with a small central dimple is seen in the gastric antrum. He has no bleeding, weight loss or anemia, and his examination is normal.",
+      "workup": "Endoscopic ultrasound: nodule beneath the mucosa. Deep biopsy: normal acini, small ducts and a few islets; no atypia, KIT stain negative.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ],
+      "avoid": {
+        "presentation": [
+          "Gastrointestinal stromal tumor (GIST)",
+          "Gastric carcinoid (neuroendocrine tumor)"
+        ]
+      }
+    },
+    {
+      "name": "Serous cystadenoma",
+      "presentation": "A 71-year-old woman has had vague upper abdominal fullness for a year. CT 3 years ago for a fall showed a lumpy, clustered cystic mass in the pancreas, and it has barely grown. She has never had pancreatitis, and there is no jaundice or weight loss.",
+      "workup": "CT: 5 cm pancreatic mass made of many tiny cysts. Aspirate: clear, thin, straw-colored fluid, CEA very low. Lining: a single layer of low cuboidal cells rich in glycogen.",
+      "management": "Almost always benign, so observe if small and silent. Resection is curative when it is large or causes symptoms.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ],
+      "avoid": {
+        "presentation": [
+          "Mucinous cystic neoplasm of the pancreas"
+        ]
+      }
+    },
+    {
+      "name": "Mucinous cystic neoplasm of the pancreas",
+      "presentation": "A 48-year-old woman has a slowly growing, painless fullness in the left upper abdomen. She has no history of pancreatitis, injury, jaundice or weight loss. CT for the fullness shows a single large cyst in the pancreatic tail.",
+      "workup": "Cyst does not connect with the pancreatic duct. Thick, sticky aspirate, CEA 900. Tall columnar lining over dense, spindle-cell stroma that stains for estrogen and progesterone receptors.",
+      "management": "Resect the body or tail, because about one-third already contain invasive cancer. Noninvasive tumors are cured by removal.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Intraductal papillary mucinous neoplasm (IPMN)",
+      "presentation": "A 68-year-old man has had two short attacks of epigastric pain with a lipase over 1,000 in a year, without gallstones or alcohol use. He now has slight jaundice. His weight is stable. At endoscopy, mucus oozes from a wide-open duct orifice.",
+      "workup": "MRCP: main pancreatic duct 12 mm wide in the head, with finger-like growths inside. Tissue: tall mucus-making cells, no ovarian-type stroma; KRAS and GNAS mutations.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Solid-pseudopapillary tumor of the pancreas",
+      "presentation": "A 19-year-old woman has 2 months of left upper abdominal pain after being bumped in a soccer match. She is otherwise well, with no weight loss or jaundice. A large, firm, mobile mass is felt.",
+      "workup": "CT: 10 cm well-defined pancreatic mass with both dense and blood-filled areas. Lipase and CA 19-9 normal. Biopsy: uniform sheets of cells; beta-catenin stains the nuclei.",
+      "management": "Resect completely. It is low-grade malignant and can invade locally, but surgery cures most patients.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Pancreatic ductal adenocarcinoma",
+      "presentation": "A 70-year-old man who smokes has lost 12 kg in 2 months and has a dull ache boring to his back. For 2 weeks he has had yellow eyes and dark urine. A smooth, nontender mass is felt under the right ribs. He is afebrile, and he has never had gallstones or bowel disease.",
+      "workup": "Direct bilirubin 11, ALT 60, lipase 48. Ultrasound: gallbladder, bile duct and pancreatic duct all dilated. CT: ill-defined 3 cm mass in the head of the gland. Biopsy: irregular glands in dense scar.",
+      "management": "CT staging, then resection if possible (under 20%), with chemotherapy. Use CA 19-9 as a baseline to follow response and recurrence, not to make the diagnosis.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Cystic fibrosis",
+      "presentation": "A 3-year-old girl is at the 4th percentile for weight despite a large appetite. Her stools are greasy and foul. She has had four chest infections, a daily wet cough and nasal polyps. Crackles are heard over both upper lungs, and her fingertips are rounded.",
+      "workup": "Sweat chloride 92, fecal elastase under 15, low vitamins A and E. Sputum grows a gram-negative, oxidase-positive rod. Chest CT: widened, mucus-filled airways.",
+      "management": "Enzyme capsules with every meal, fat-soluble vitamins, high-calorie diet, airway clearance, and a drug that restores the chloride channel if the mutation allows.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI20",
+        "GI29",
+        "GI38"
+      ]
+    },
+    {
+      "name": "VIPoma",
+      "presentation": "A 53-year-old woman has passed 12 large watery stools a day for 2 months, even while fasting and overnight. There is no blood, wheeze or ulcer pain. She has leg cramps and weakness. BP 92/58, pulse 112, dry mouth.",
+      "workup": "Potassium 2.1, bicarbonate 14, gastric pH 6.5. Stool sodium high with no osmotic gap; cultures and laxative screen negative. CT: 3 cm mass in the pancreatic tail.",
+      "management": "Replace fluid and potassium, give octreotide to reduce hormone release, then resect the pancreatic mass.",
+      "lecture": "GI33",
+      "lectures": [
+        "GI33",
+        "GI46"
+      ]
+    }
+  ],
+  "genes": [
+    {
+      "name": "Hemochromatosis",
+      "gene": "HFE (often C282Y)",
+      "chromosome": "6p22.2",
+      "role": "Normally keeps hepcidin high. Loss lets iron pour in from gut cells and macrophages. Autosomal recessive.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Wilson disease",
+      "gene": "ATP7B",
+      "chromosome": "13q14.3",
+      "role": "ATPase in hepatocytes that moves copper into bile and onto ceruloplasmin. Autosomal recessive; sequenced when copper tests are unclear.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Alpha-1 antitrypsin deficiency",
+      "gene": "SERPINA1 (two Z alleles)",
+      "chromosome": "14q32.13",
+      "role": "Misfolded protease inhibitor is trapped in hepatocytes, so blood levels fall to about 10% and neutrophil elastase goes unchecked.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Cystic fibrosis",
+      "gene": "CFTR",
+      "chromosome": "7q31.2",
+      "role": "Chloride channel that lets pancreatic duct cells secrete bicarbonate and water. Loss leaves thick plugs in ducts and airways.",
+      "lecture": "GI16",
+      "lectures": [
+        "GI16",
+        "GI20",
+        "GI24"
+      ],
+      "avoid": [
+        "Hereditary pancreatitis"
+      ]
+    },
+    {
+      "name": "Hereditary pancreatitis",
+      "gene": "PRSS1, gain of function",
+      "chromosome": "7q34",
+      "role": "Cationic trypsinogen that resists inactivation once switched on. About 40% lifetime risk of adenocarcinoma of the same gland.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Hereditary pancreatitis",
+      "gene": "SPINK1, loss of function",
+      "chromosome": "5q32",
+      "role": "Inhibitor packed in zymogen granules. Without it, trypsin that activates too early in acinar cells is not neutralized.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Pancreatic ductal adenocarcinoma",
+      "gene": "KRAS, activated in over 90%",
+      "chromosome": "12p12.1",
+      "role": "Oncogene locked in its active state; among the earliest changes in the duct precursor lesion.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Pancreatic ductal adenocarcinoma",
+      "gene": "CDKN2A, inactivated",
+      "chromosome": "9p21.3",
+      "role": "Cell cycle brake lost in the middle of the duct lesion sequence, after KRAS and before TP53.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Pancreatic ductal adenocarcinoma",
+      "gene": "SMAD4, inactivated in about 55%",
+      "chromosome": "18q21.2",
+      "role": "Tumor suppressor lost late, along with TP53, as a high-grade duct lesion becomes invasive.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Familial pancreatic cancer",
+      "gene": "BRCA2, germline",
+      "chromosome": "13q13.1",
+      "role": "Repairs double-strand DNA breaks; the most common known inherited cause when adenocarcinoma of this gland runs in families.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ],
+      "avoid": [
+        "Pancreatic ductal adenocarcinoma"
+      ]
+    },
+    {
+      "name": "Serous cystadenoma of the pancreas",
+      "gene": "VHL, inactivated",
+      "chromosome": "3p25.3",
+      "role": "Tumor suppressor lost in a benign growth of many tiny cysts lined by glycogen-rich cuboidal cells.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Intraductal papillary mucinous neoplasm (IPMN)",
+      "gene": "GNAS",
+      "chromosome": "20q13.32",
+      "role": "Alpha subunit of the stimulatory G protein; mutated in about two-thirds and not in the other pancreatic cysts.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Solid-pseudopapillary tumor of the pancreas",
+      "gene": "CTNNB1 (beta-catenin), activated",
+      "chromosome": "3p22.1",
+      "role": "Wnt pathway activator in a large, low-grade pancreatic mass of adolescent girls and young women.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Hepatic adenoma, fatty subtype",
+      "gene": "HNF1A (HNF1-alpha), loss of function",
+      "chromosome": "12q24.31",
+      "role": "Transcription factor lost in a benign hepatocyte tumor with prominent fat and minimal risk of cancer.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Gastrointestinal stromal tumor (GIST)",
+      "gene": "KIT, gain of function (75-80%)",
+      "chromosome": "4q12",
+      "role": "Receptor tyrosine kinase (CD117) of the pacemaker cells, always switched on; the target of imatinib.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Gastrointestinal stromal tumor (GIST)",
+      "gene": "PDGFRA, activated (about 8%)",
+      "chromosome": "4q12",
+      "role": "Alternative receptor tyrosine kinase driver, mutually exclusive with KIT and more likely when the tumor is gastric.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Hereditary diffuse gastric carcinoma",
+      "gene": "CDH1, germline loss",
+      "chromosome": "16q22.1",
+      "role": "Encodes E-cadherin, which holds epithelial cells together. Without it, single cells spread through the stomach wall.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Gastric MALT lymphoma",
+      "gene": "Fusion that keeps NF-kappaB switched on",
+      "chromosome": "t(11;18)(q21;q21)",
+      "role": "Permanent survival signal for B cells in a stomach inflamed by H. pylori.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Familial adenomatous polyposis",
+      "gene": "APC, germline",
+      "chromosome": "5q22.2",
+      "role": "Gatekeeper tumor suppressor faulty from birth, so 100 or more adenomas form from the second decade. Autosomal dominant.",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42",
+        "GI9",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Sporadic colorectal carcinoma",
+      "gene": "APC lost, then KRAS activated, then TP53 lost",
+      "chromosome": "5q22.2, 12p12.1, 17p13.1",
+      "role": "Stepwise acquired changes as a small adenoma enlarges and then invades; the last step is rarely seen in adenomas.",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ]
+    },
+    {
+      "name": "Lynch syndrome",
+      "gene": "MLH1 or MSH2 (also MSH6, PMS2)",
+      "chromosome": "3p22.2 or 2p21",
+      "role": "DNA mismatch repair fails, giving microsatellite instability, few but fast-changing polyps, and uterine cancer. Autosomal dominant.",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Serrated polyposis syndrome",
+      "gene": "BRAF (B-type Raf kinase)",
+      "chromosome": "7q34",
+      "role": "Kinase mutation behind flat, easily missed colon lesions; about 50% lifetime cancer risk, so frequent colonoscopy.",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ]
+    },
+    {
+      "name": "Gastrinoma (Zollinger-Ellison syndrome)",
+      "gene": "MEN1 (menin)",
+      "chromosome": "11q13.1",
+      "role": "When mutated in sporadic cases, this acid-driving endocrine tumor behaves aggressively.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Crohn disease",
+      "gene": "NOD2",
+      "chromosome": "16q12.1",
+      "role": "Intracellular sensor of bacterial peptidoglycan; the strongest risk gene, but it raises risk only about 10-fold.",
+      "lecture": "GI36",
+      "lectures": [
+        "GI36"
+      ]
+    },
+    {
+      "name": "Crohn disease",
+      "gene": "ATG16L1",
+      "chromosome": "2q37.1",
+      "role": "Variant is broken down faster, which limits autophagy of microbes in the gut lining.",
+      "lecture": "GI36",
+      "lectures": [
+        "GI36"
+      ]
+    },
+    {
+      "name": "Celiac disease",
+      "gene": "HLA-DQ2 (about 95%) or HLA-DQ8",
+      "chromosome": "6p21.32",
+      "role": "Class II molecules that present gliadin peptides to CD4 T cells.",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "Crigler-Najjar syndrome",
+      "gene": "UGT1A1, activity absent or severely reduced",
+      "chromosome": "2q37.1",
+      "role": "Conjugating enzyme. The absent form causes unconjugated bilirubin brain injury in infancy; the partial form responds to phenobarbital.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Gilbert syndrome",
+      "gene": "UGT1A1, activity about 30% of normal",
+      "chromosome": "2q37.1",
+      "role": "Mildly weak conjugation gives a small, harmless rise in unconjugated bilirubin.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Dubin-Johnson syndrome",
+      "gene": "ABCC2 (encodes MRP2)",
+      "chromosome": "10q24.2",
+      "role": "Canalicular pump that exports conjugated bilirubin into bile. Loss is benign but leaves a dark liver.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15",
+        "GI21"
+      ]
+    },
+    {
+      "name": "X-linked sideroblastic anemia",
+      "gene": "ALAS2",
+      "chromosome": "Xp11.21",
+      "role": "Red cell version of the first heme synthesis enzyme. Without it, iron collects in erythroblast mitochondria. Recessive.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Acute intermittent porphyria",
+      "gene": "HMBS (porphobilinogen deaminase)",
+      "chromosome": "11q23.3",
+      "role": "Third step of heme synthesis, before the ring closes, so ALA and PBG build up and nerves suffer but skin does not.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Porphyria cutanea tarda",
+      "gene": "UROD (uroporphyrinogen decarboxylase)",
+      "chromosome": "1p34.1",
+      "role": "Fifth step of heme synthesis, after the ring closes; the product behind the block makes sun-exposed skin blister.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Erythropoietic protoporphyria",
+      "gene": "FECH (ferrochelatase)",
+      "chromosome": "18q21.31",
+      "role": "Inserts iron in the last step of heme synthesis. Loss causes painful, non-blistering sun sensitivity.",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Tay-Sachs disease",
+      "gene": "HEXA (hexosaminidase A, alpha chain)",
+      "chromosome": "15q23",
+      "role": "GM2 ganglioside collects in neurons only; liver and spleen stay normal in size.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Sandhoff disease",
+      "gene": "HEXB (beta chain shared by hexosaminidases A and B)",
+      "chromosome": "5q13.3",
+      "role": "Both isozymes fail, so GM2 ganglioside and globoside build up in brain and viscera.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Gaucher disease",
+      "gene": "GBA1 (beta-glucosidase)",
+      "chromosome": "1q22",
+      "role": "Glucocerebroside fills macrophages of spleen, liver and marrow. Most common lysosomal storage disorder; enzyme replacement works.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Fabry disease",
+      "gene": "GLA (alpha-galactosidase)",
+      "chromosome": "Xq22.1",
+      "role": "Globotriaosylceramide builds up in nerves, skin, kidney and heart. The one sphingolipid storage disorder that is X-linked.",
+      "lecture": "GI41",
+      "lectures": [
+        "GI41"
+      ]
+    },
+    {
+      "name": "Phenylketonuria",
+      "gene": "PAH (phenylalanine hydroxylase)",
+      "chromosome": "12q23.2",
+      "role": "Uses BH4 to make tyrosine, which becomes essential when this enzyme is missing. Autosomal recessive.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Maple syrup urine disease",
+      "gene": "BCKDHA (branched-chain keto acid dehydrogenase)",
+      "chromosome": "19q13.2",
+      "role": "Shared second step for leucine, isoleucine and valine; large thiamine doses sometimes help.",
+      "lecture": "GI49",
+      "lectures": [
+        "GI49"
+      ]
+    },
+    {
+      "name": "Abetalipoproteinemia",
+      "gene": "MTTP",
+      "chromosome": "4q23",
+      "role": "Loads fat onto apolipoprotein B. Without it chylomicrons cannot form and fat stays in enterocytes.",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    }
+  ]
+}

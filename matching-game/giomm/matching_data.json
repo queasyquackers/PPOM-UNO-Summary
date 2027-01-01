@@ -1,0 +1,2486 @@
+{
+ "nerves": [
+  {
+   "name": "CN I (olfactory)",
+   "exit": "Many fine roots through the holes of the cribriform plate; the ethmoid sits in a notch of the frontal bone",
+   "deficit": "Loss of smell: swelling chokes the roots, or a violent blow shears them",
+   "treat": "Drain the swollen plate and nose; frontal external rotation widens the notch. A sheared nerve did not recover",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI43"
+   ],
+   "id": "n1"
+  },
+  {
+   "name": "CN II (optic)",
+   "exit": "Through the chiasm and back to the occipital cortex",
+   "deficit": "Reduced acuity when the two orbits are very unequal, because the brain must fuse two images",
+   "treat": "Orbital symmetry; rarely restores lost sight, but glasses prescriptions have changed",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "n2"
+  },
+  {
+   "name": "CN III & IV (oculomotor & trochlear)",
+   "exit": "Over the smooth free border of the tent, along the cavernous sinus, then the superior orbital fissure",
+   "deficit": "Eye movement trouble other than weak outward gaze; less exposed than their neighbor that runs under a ligament",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "n3"
+  },
+  {
+   "name": "CN VI (abducens)",
+   "exit": "UNDER the petrosphenoid ligament, a tight band of the tent, before the cavernous sinus",
+   "deficit": "The eye drifts inward and cannot look fully outward",
+   "treat": "Temporal bone and tentorial tension, to free the nerve trapped beneath a ligament; venous sinus drainage may also slacken its dural sleeve",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI19"
+   ],
+   "id": "n4"
+  },
+  {
+   "name": "Trigeminal ganglion (CN V)",
+   "exit": "Sits in Meckel's cave, a dural pouch on the front of the petrous temporal bone, fused to its capsule",
+   "deficit": "Strain here can start or worsen facial pain, and it lies upstream of every division, like an arm in a bunched, tight sleeve",
+   "treat": "Temporal bone and tentorium, which pull on the dural pouch around it",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "n5"
+  },
+  {
+   "name": "V1 (ophthalmic division)",
+   "exit": "Superior orbital fissure to the supraorbital foramen; sensory only",
+   "deficit": "Irritation here is the main source in migraine and cluster; zoster favors it too",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI17"
+   ],
+   "id": "n6"
+  },
+  {
+   "name": "V2 (maxillary division)",
+   "exit": "Foramen rotundum, a sharp turn outward, a groove in the orbital floor, then the infraorbital foramen",
+   "deficit": "Severe cheek and upper-jaw pain: the usual branch in mechanical facial neuralgia",
+   "treat": "The palatine first, then the upper jaw bone and temporal bone; the palatine takes up and gives its slack",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "n7"
+  },
+  {
+   "name": "V3 (mandibular division)",
+   "exit": "Foramen ovale to the inner surface of the lower jaw",
+   "deficit": "Weak chewing muscles: the only branch of its nerve that carries motor fibers",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI27"
+   ],
+   "id": "n8"
+  },
+  {
+   "name": "CN VII (facial)",
+   "exit": "In at the internal acoustic meatus, through a long canal packed with veins, out at the stylomastoid foramen",
+   "deficit": "One side of the face goes weak after an ear or upper respiratory infection",
+   "treat": "Open the drainage: OA, upper neck, SCM, anterior cervical fascia; then temporal bone motion as the pump",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI17"
+   ],
+   "id": "n9"
+  },
+  {
+   "name": "CN VIII, vestibular part",
+   "exit": "Internal acoustic meatus; its end organ sits in the petrous temporal bone beside a fluid overflow sac",
+   "deficit": "Dizziness when the right and left signals disagree, as when one temporal bone moves and the other is stuck",
+   "treat": "Symmetry and motion of both temporal bones, plus OA, C2 and C3; recheck before the patient stands",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI2"
+   ],
+   "id": "n10"
+  },
+  {
+   "name": "CN VIII, cochlear part",
+   "deficit": "Ringing in the ears, or hearing loss",
+   "treat": "Temporal bone work may ease the ringing but will not reverse deafness",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "n11"
+  },
+  {
+   "name": "CN IX (glossopharyngeal)",
+   "exit": "Jugular foramen; motor to just one pharyngeal muscle, the stylopharyngeus",
+   "deficit": "Difficulty swallowing, sometimes speech trouble; in a baby, suck and swallow do not work together",
+   "treat": "OM suture and condyle, plus the anterior cervical fascia, whose strain can mimic its swallowing trouble",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18"
+   ],
+   "id": "n12"
+  },
+  {
+   "name": "CN X (vagus), adult",
+   "exit": "Jugular foramen, with its two sensory ganglia in and just below it; sensory fibers enter the cord at C2",
+   "deficit": "Nausea, vomiting, asthma or a slow heart rate in a grown patient",
+   "treat": "OM suture, OA and C1-C3 as one unit, to settle gut, lung and heart reflexes",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI17",
+    "GI44"
+   ],
+   "avoid": {
+    "exit": [
+     "CN X (vagus), newborn"
+    ],
+    "deficit": [
+     "CN X (vagus), newborn"
+    ],
+    "treat": [
+     "CN X (vagus), newborn"
+    ]
+   },
+   "id": "n13"
+  },
+  {
+   "name": "CN X (vagus), newborn",
+   "exit": "Jugular foramen strained by delivery; carries gut fibers and motor to most of the pharynx",
+   "deficit": "A baby who spits up, gags easily and is gassy and colicky",
+   "treat": "Cranial base and craniocervical junction, along with the diaphragm; also advise against overfeeding",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18",
+    "GI1",
+    "GI44"
+   ],
+   "avoid": {
+    "exit": [
+     "CN X (vagus), adult"
+    ],
+    "deficit": [
+     "CN X (vagus), adult"
+    ],
+    "treat": [
+     "CN X (vagus), adult"
+    ]
+   },
+   "id": "n14"
+  },
+  {
+   "name": "CN XI (accessory)",
+   "exit": "Jugular foramen, then down to the neck and shoulder muscles",
+   "deficit": "Head held to one side from a tight SCM or trapezius; a baby feeds better at one breast",
+   "treat": "OA and OM suture rather than the tight muscle itself, which is only doing what it is told",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18",
+    "GI27"
+   ],
+   "id": "n15"
+  },
+  {
+   "name": "CN XII (hypoglossal)",
+   "exit": "Its own canal beside the condyles; in newborns this is a cartilage gap between two unfused parts of the occiput",
+   "deficit": "Weak, chomping suck with a stiff or thrusting tongue; uncommon once the bone is fused",
+   "treat": "Release of the newborn's occipital condyles; the suck can improve while you hold",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18"
+   ],
+   "id": "n16"
+  },
+  {
+   "name": "Greater & lesser occipital nerves",
+   "exit": "Up past the small suboccipital muscles, then pierce the scalp at the back of the head",
+   "deficit": "Pain over the back of the scalp when tight muscle squeezes them",
+   "treat": "Soften the suboccipital muscles and scalp they pass through",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17",
+    "GI19"
+   ],
+   "id": "n17"
+  },
+  {
+   "name": "C1-C3 nerve roots",
+   "exit": "Upper neck, then on to the same brainstem nucleus that receives facial pain",
+   "deficit": "Neck trouble felt in the forehead or orbit; poor position signals and dizziness",
+   "treat": "Upper cervical motion and muscle tone, to quiet referred head pain and sharpen position sense",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17",
+    "GI2"
+   ],
+   "id": "n18"
+  },
+  {
+   "name": "Pelvic splanchnic nerves (S2-S4)",
+   "exit": "From the sacrum to the descending colon, sigmoid, rectum, bladder and genitalia",
+   "deficit": "Constipation, urinary or gynecologic complaints",
+   "treat": "The sacrum and SI joints: rocking, release or decompression",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43",
+    "GI17",
+    "GI19"
+   ],
+   "id": "n19"
+  }
+ ],
+ "levels": [
+  {
+   "name": "Head & neck",
+   "sympathetic": "T1-T4 (the headache lecture extends it to T5)",
+   "parasympathetic": "CN III, VII, IX and X",
+   "clue": "Upper thoracic facilitation narrows vessels, slows venous drainage and lowers the pain threshold",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19",
+    "GI27",
+    "GI17"
+   ],
+   "avoid": {
+    "sympathetic": [
+     "Heart",
+     "Lungs"
+    ]
+   },
+   "id": "l1"
+  },
+  {
+   "name": "Middle ear",
+   "sympathetic": "T1-T4",
+   "parasympathetic": "Facial nerve to the pterygopalatine ganglion (this lecture; standard anatomy says CN IX)",
+   "clue": "Chapman points: upper edge of the clavicle just past its crossing with the first rib, and the C1 transverse process",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26"
+   ],
+   "avoid": {
+    "sympathetic": [
+     "Heart",
+     "Lungs"
+    ]
+   },
+   "id": "l2"
+  },
+  {
+   "name": "Heart",
+   "sympathetic": "T1-T5",
+   "parasympathetic": "Vagus nerve, which slows the beat",
+   "clue": "Ischemia here reflects higher than gastritis does, so the level CAN separate these two",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI26",
+    "GI1"
+   ],
+   "id": "l3"
+  },
+  {
+   "name": "Lungs",
+   "sympathetic": "T1-T5",
+   "parasympathetic": "Vagus nerve, which adds to bronchospasm and secretions",
+   "clue": "Spasm and excess mucus here are fed by a reflex through C2, so treat the OA, jugular foramen area and C2",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI26",
+    "GI1"
+   ],
+   "id": "l4"
+  },
+  {
+   "name": "Gastroesophageal junction",
+   "sympathetic": "T5-T7",
+   "parasympathetic": "Vagus nerve",
+   "clue": "Strain felt just under the diaphragm, where the stomach is being pulled upward",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI18"
+   ],
+   "id": "l5"
+  },
+  {
+   "name": "Stomach",
+   "sympathetic": "LEFT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+   "parasympathetic": "Vagus nerve",
+   "clue": "Mid-back pain and no belly pain in a steroid user; pressing the mid-thoracic tissue reproduces it",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l6"
+  },
+  {
+   "name": "Spleen",
+   "sympathetic": "LEFT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l7"
+  },
+  {
+   "name": "Liver",
+   "sympathetic": "RIGHT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+   "clue": "A link in the midline fascial column, between the diaphragm and the falciform ligament",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l8"
+  },
+  {
+   "name": "Gallbladder",
+   "sympathetic": "RIGHT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+   "clue": "Sympathetic firing tightens the ampulla and slows the common duct, trapping a stone",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l9"
+  },
+  {
+   "name": "Duodenum",
+   "sympathetic": "RIGHT-sided T5-T9, greater splanchnic nerve to the celiac ganglion",
+   "parasympathetic": "Vagus nerve",
+   "clue": "An ulcer here cannot be told from gallbladder disease by level or by side",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l10"
+  },
+  {
+   "name": "Pancreas",
+   "sympathetic": "T5-T9 on EITHER side, greater splanchnic nerve to the celiac ganglion",
+   "clue": "Enzymes in the thousands, yet almost nothing felt in the back of a man with long-standing diabetes",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l11"
+  },
+  {
+   "name": "Small bowel",
+   "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+   "parasympathetic": "Vagus nerve",
+   "clue": "Scar bands can kink and block this long tube after a belly infection; each further operation tends to bring the next blockage sooner",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI18"
+   ],
+   "id": "l12"
+  },
+  {
+   "name": "Appendix",
+   "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+   "parasympathetic": "Vagus nerve",
+   "clue": "Level cannot separate its inflammation from a ruptured right ovarian cyst",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l13"
+  },
+  {
+   "name": "Proximal colon (cecum to transverse)",
+   "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+   "parasympathetic": "Vagus nerve",
+   "clue": "The first part of it has a HORIZONTAL mesenteric attachment, so lift along that line",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI17"
+   ],
+   "id": "l14"
+  },
+  {
+   "name": "Kidney & proximal ureter",
+   "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l15"
+  },
+  {
+   "name": "Ovaries & proximal fallopian tubes",
+   "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+   "clue": "A ruptured right-sided cyst here feels the same in the back as appendicitis",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l16"
+  },
+  {
+   "name": "Testes",
+   "sympathetic": "T10-T12, lesser splanchnic nerve to the superior mesenteric ganglion",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l17"
+  },
+  {
+   "name": "Sigmoid colon & rectum",
+   "sympathetic": "T12-L2, to the inferior mesenteric ganglion",
+   "parasympathetic": "Pelvic splanchnic nerves (S2-S4)",
+   "clue": "Mesenteric root runs OBLIQUELY at about 45 degrees; a child may pass stool about 20 minutes after sacral treatment",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI43"
+   ],
+   "id": "l18"
+  },
+  {
+   "name": "Bladder & distal ureter",
+   "sympathetic": "T12-L2, to the inferior mesenteric ganglion",
+   "parasympathetic": "Pelvic splanchnic nerves (S2-S4)",
+   "clue": "Urinary complaints at any age: check how the sacrum moves",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI43",
+    "GI19"
+   ],
+   "id": "l19"
+  },
+  {
+   "name": "Uterus & distal fallopian tubes",
+   "sympathetic": "T12-L2, to the inferior mesenteric ganglion",
+   "parasympathetic": "Pelvic splanchnic nerves (S2-S4)",
+   "clue": "Painful periods: rock the sacrum, once unexplained pelvic pain and cancer are excluded",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI19",
+    "GI45"
+   ],
+   "id": "l20"
+  },
+  {
+   "name": "Prostate",
+   "sympathetic": "T12-L2, to the inferior mesenteric ganglion",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l21"
+  },
+  {
+   "name": "Peritoneum (peritonitis)",
+   "clue": "So inflammatory that the reflex runs from the middle thoracic to the middle lumbar spine",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "l22"
+  }
+ ],
+ "techniques": [
+  {
+   "name": "V-spread of the OM suture",
+   "family": "Head & neck",
+   "move": "Index finger on the mastoid, middle finger on the occiput; the other hand sends a light fluid wave from the diagonally opposite side until it stops bouncing back",
+   "use": "Opens the jugular foramen for venous outflow and CN IX-XI; if time is short, do at least this before draining the head",
+   "caution": "A DIRECT technique: it opens the joint line behind the ear rather than following ease",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19",
+    "GI26",
+    "GI17"
+   ],
+   "id": "t1"
+  },
+  {
+   "name": "Transverse sinus drainage",
+   "family": "Head & neck",
+   "move": "Supine, head resting on your finger pads laid across the superior nuchal line; wait for both sides to soften",
+   "use": "The book's first contact in the sequence, once thoracic inlet, neck, OA and OM suture are open",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "t2"
+  },
+  {
+   "name": "Confluence of sinuses drainage",
+   "family": "Head & neck",
+   "move": "Supine, middle fingers under the inion carrying the head's weight until the tissue softens",
+   "use": "Four dural channels meet under this single bony landmark",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "t3"
+  },
+  {
+   "name": "Occipital sinus drainage",
+   "family": "Head & neck",
+   "move": "Fingers 2-4 of both hands meet in the midline between the inion and the foramen magnum; wait for softening",
+   "use": "Posterior midline channel that runs with the falx cerebelli; the Ettlinger video starts here",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "t4"
+  },
+  {
+   "name": "Superior sagittal sinus drainage",
+   "family": "Head & neck",
+   "move": "Crossed thumbs gently separate the midline suture, advancing a finger's breadth from lambda to bregma as it softens",
+   "use": "Drains the channel in the upper edge of the falx cerebri, after the back of the head is done",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "t5"
+  },
+  {
+   "name": "Anterior (metopic) sagittal drainage",
+   "family": "Head & neck",
+   "move": "Fingers 2-4 of both hands along the midline of the forehead, working down to the brow ridge",
+   "use": "The LAST contact in the venous sequence, after the crown of the head has softened",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "t6"
+  },
+  {
+   "name": "OA decompression",
+   "family": "Head & neck",
+   "use": "Frees the joint between skull and C1, where dura, small deep muscles and vagal tone meet; done BEFORE cranial strain patterns",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17",
+    "GI26",
+    "GI19"
+   ],
+   "id": "t7"
+  },
+  {
+   "name": "Suboccipital inhibition & release",
+   "family": "Head & neck",
+   "move": "Sustained soft-tissue pressure on the small muscles just below the skull until they let go",
+   "use": "Spasm there squeezes the greater and lesser occipital nerves; also used to normalize vagal tone",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26",
+    "GI17"
+   ],
+   "id": "t8"
+  },
+  {
+   "name": "Temporal bone balancing",
+   "family": "Head & neck",
+   "use": "Dizziness from left-right mismatch, facial canal congestion, or a poorly draining eustachian tube",
+   "caution": "Confirm both sides are even before the patient stands, or they may get dizzy and fall",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI2",
+    "GI26"
+   ],
+   "id": "t9"
+  },
+  {
+   "name": "Cervical OMT for dizziness",
+   "family": "Head & neck",
+   "use": "Corrects bad position signals after whiplash, when hearing is intact",
+   "caution": "Never hyperextend the upper segments: the vertebrobasilar supply to the balance system is fragile",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2",
+    "GI1"
+   ],
+   "id": "t10"
+  },
+  {
+   "name": "Palatine treatment",
+   "family": "Head & neck",
+   "use": "V2 facial pain: this small bone at the nerve's first bend takes up and gives slack as the maxilla turns",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "t11"
+  },
+  {
+   "name": "Sphenopalatine ganglion stimulation",
+   "family": "Head & neck",
+   "use": "Severe inflammation of the deepest paranasal sinus with dizziness: boosts parasympathetic tone to clear secretions",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "t12"
+  },
+  {
+   "name": "Epley maneuver (particle repositioning)",
+   "family": "Head & neck",
+   "use": "Returns loose otoconia to the vestibule; can also be taught for home use",
+   "caution": "Underused mainly for lack of skill, not doubt; meclizine does not replace it",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "t13"
+  },
+  {
+   "name": "Trigger point treatment",
+   "family": "Head & neck",
+   "move": "Stretch while applying cold spray, hold inhibitory pressure, or inject",
+   "use": "A spot that sends pain SOMEWHERE ELSE when pressed, such as the upper trapezius",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17",
+    "GI27"
+   ],
+   "id": "t14"
+  },
+  {
+   "name": "Sternocleidomastoid treatment",
+   "family": "Head & neck",
+   "use": "This tight neck muscle pulls on the mastoid and can disturb drainage of the ear on that side",
+   "caution": "Muscle energy only in an older child or adult who can follow instructions; BLT for the 5-year-old",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26"
+   ],
+   "id": "t15"
+  },
+  {
+   "name": "Cranial strain pattern treatment (SBS)",
+   "family": "Head & neck",
+   "use": "Mobility of the sphenoid-occiput junction, for headache or a compressed skull base in a child with ear disease",
+   "caution": "Comes AFTER the thoracic inlet, OA and OM suture have been treated",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17",
+    "GI26"
+   ],
+   "id": "t16"
+  },
+  {
+   "name": "Galbreath technique",
+   "family": "Jaw & ear",
+   "move": "A pumping motion that opens and closes the eustachian tube",
+   "use": "Middle ear fluid: parents do it 4 times a day, and at each diaper change in a younger child when a cold begins",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26",
+    "GI2"
+   ],
+   "id": "t17"
+  },
+  {
+   "name": "Cervical counterstrain for the eustachian tube",
+   "family": "Jaw & ear",
+   "use": "Jones tender points in the neck that help both find and treat poor middle ear ventilation",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "t18"
+  },
+  {
+   "name": "Masseter counterstrain",
+   "family": "Jaw & ear",
+   "use": "Tender points over the cheek's clenching muscle in jaw pain and tooth grinding",
+   "caution": "There may be more or fewer than two points, on one or both sides; watch for a blink or grimace as you palpate",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "t19"
+  },
+  {
+   "name": "AC1 counterstrain",
+   "family": "Jaw & ear",
+   "move": "Find tender spots at the C1 transverse process and, at the same height, behind the ramus of the mandible",
+   "use": "Anterior neck points so near the TMJ that every jaw complaint deserves a check of them",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "t20"
+  },
+  {
+   "name": "Jaw motion screen",
+   "family": "Jaw & ear",
+   "move": "Seated, active opening: measure between the incisors, finger pads over both joints, and watch the path of the lower teeth",
+   "use": "First visit for TMJ pain: about 40 mm and a straight vertical line are normal; also check OA to C3",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "t21"
+  },
+  {
+   "name": "Diagnostic OMT trial",
+   "family": "Jaw & ear",
+   "move": "Treat the tight masseter or referring spot, then reassess the symptoms",
+   "use": "Relief means that structure was probably contributing",
+   "caution": "No quick relief does not clear the structure; more treatment may be needed. It never replaces other workup",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "t22"
+  },
+  {
+   "name": "MFR of the pubic symphysis",
+   "family": "Pelvis & sacrum",
+   "move": "Supine; thenar eminences on either side of the front pelvic joint, thumbs up and forward; firm, slow rocking or hold until mild oscillations appear",
+   "use": "Uneven pull of adductors, rectus fascia and pelvic diaphragm at the front of the pelvis",
+   "caution": "Direct force LESSENS the asymmetry, indirect exaggerates it: push a high right bone down for direct",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "t23"
+  },
+  {
+   "name": "Sacral rocking",
+   "family": "Pelvis & sacrum",
+   "move": "Prone; heel of the cephalad hand on the base, fingers to the coccyx, other hand on top; straight elbows follow the breath for several minutes",
+   "use": "Painful periods, pelvic congestion and SI dysfunction",
+   "caution": "Not with undiagnosed pelvic pain or pelvic malignancy",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45",
+    "GI17"
+   ],
+   "id": "t24"
+  },
+  {
+   "name": "Lumbar diskogenic FPR",
+   "family": "Pelvis & sacrum",
+   "move": "Prone, pillow under the abdomen, thigh across your legs; raise your heel, push your knee out, turn the leg to the floor; release in 3-5 seconds",
+   "use": "Pain shooting down the leg from a herniation or a narrowed canal, or pain left after laminectomy",
+   "caution": "One finger stays on the herniation site, so you add lift, traction and rotation only until each is felt there",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "t25"
+  },
+  {
+   "name": "SI articulation",
+   "family": "Pelvis & sacrum",
+   "move": "Supine; stand opposite the bad side and pin the ASIS NEAREST you; compress through the far flexed thigh, then adduct and flex, abduct, extend until the heel meets the table",
+   "use": "General mobilization of ilium on sacrum, as in sciatica from that joint; not tied to one sacral diagnosis",
+   "caution": "Keep the hold on the ASIS of the side you are NOT treating the whole time",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "t26"
+  },
+  {
+   "name": "Muscle energy Patrick's figure four",
+   "family": "Pelvis & sacrum",
+   "use": "Tight adductors that weaken the abduction step while you circle the thigh to free the SI joint",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "t27"
+  },
+  {
+   "name": "Sacral C HVLA",
+   "family": "Pelvis & sacrum",
+   "move": "Supine; slide the pelvis right to left, sidebend the trunk right, fix the right ASIS, then thrust by turning the trunk further left",
+   "use": "Right-on-left backward torsion or a right unilateral extension: moves the stuck right base forward",
+   "caution": "Do not lose the right sidebending as you rotate; mirror every step for the opposite torsion",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "t28"
+  },
+  {
+   "name": "MFR of the sacrum (Ward)",
+   "family": "Pelvis & sacrum",
+   "move": "Prone; one hand across the PSISs, the other along the bone's long axis; rock and glide to diagnose, then hold at ease or at the barrier",
+   "use": "Restores the base's relation to L4-L5 and the iliolumbar ligaments in headache, constipation or postoperative stasis",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "t29"
+  },
+  {
+   "name": "SI decompression, joint-line version",
+   "family": "Pelvis & sacrum",
+   "move": "Supine; BOTH sets of finger pads just medial to the PSIS; lean back slowly with straight arms, take up slack as it releases",
+   "use": "Slow traction on one side of the pelvis to reach S2-S4 and the spinal dura, with both hands along the same joint",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "avoid": {
+    "move": [
+     "SI decompression, sit-bone version"
+    ]
+   },
+   "id": "t30"
+  },
+  {
+   "name": "SI decompression, sit-bone version",
+   "family": "Pelvis & sacrum",
+   "move": "Supine; one hand medial to the PSIS, the other just medial to the ischial tuberosity; lean back slowly with straight arms",
+   "caution": "Explain the lower hand contact to the patient first",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "t31"
+  },
+  {
+   "name": "ASIS compression test",
+   "family": "Pelvis & sacrum",
+   "move": "Supine; press the front hip points toward the back joints and compare resistance side to side",
+   "use": "Picks the side before traction, and is repeated after it: freer means success",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "t32"
+  },
+  {
+   "name": "Pelvic floor & sacral treatment in a child",
+   "family": "Pelvis & sacrum",
+   "move": "Treat the lower diaphragm and tailbone region with the patient sitting on a parent's lap",
+   "use": "Chronic constipation of early life; stool often follows within minutes to hours",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43"
+   ],
+   "id": "t33"
+  },
+  {
+   "name": "Supine rib raising",
+   "family": "Diaphragm, ribs & lymph",
+   "move": "Seated beside the patient, finger pads near the costotransverse joints on the near side; lean elbows down, lift, and draw the pads toward you",
+   "use": "Stretches paravertebral tissue laterally; at 11 and 12 it also helps release the diaphragm",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45",
+    "GI26"
+   ],
+   "id": "t34"
+  },
+  {
+   "name": "Doming of the diaphragm (supine)",
+   "family": "Diaphragm, ribs & lymph",
+   "move": "Face up, knees bent; thumbs just below the xiphoid press back and slightly up on exhalation, then HOLD on inhalation",
+   "use": "Better excursion for breathing and lymph, reached from the front; the crura and arches need separate work",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45",
+    "GI17"
+   ],
+   "id": "t35"
+  },
+  {
+   "name": "MFR of the scapula",
+   "family": "Diaphragm, ribs & lymph",
+   "move": "Side-lying, facing you; one hand over the shoulder to the superior medial angle, the other under the arm to the inferior border; hold 20-60 seconds",
+   "use": "Tight levator and rhomboid insertions",
+   "caution": "Direct works best here; add full inhalation held 5-10 seconds, then follow to the new barrier",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "t36"
+  },
+  {
+   "name": "Thoracic inlet release",
+   "family": "Diaphragm, ribs & lymph",
+   "move": "MFR or BLT of clavicle, first rib, upper chest vertebrae and the fascia between them",
+   "use": "The final gate: all fluid leaving the head and ear passes here, so it is opened first",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26",
+    "GI17",
+    "GI19"
+   ],
+   "id": "t37"
+  },
+  {
+   "name": "Sigmoid mesenteric lift",
+   "family": "Diaphragm, ribs & lymph",
+   "move": "Raise the left lower bowel along an OBLIQUE line, about 45 degrees",
+   "use": "Unkinks a diagonal root on the back wall where lymph is trapped",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "t38"
+  },
+  {
+   "name": "Cecal mesenteric lift",
+   "family": "Diaphragm, ribs & lymph",
+   "move": "Raise the first part of the colon along a HORIZONTAL line of attachment",
+   "use": "Frees lymph at a level, crosswise root on the back wall",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "t39"
+  },
+  {
+   "name": "Drawing the stomach down",
+   "family": "Diaphragm, ribs & lymph",
+   "move": "Find the strain under the diaphragm and ease the organ caudally",
+   "use": "Reflux or hiatal hernia: lines the weak inner sphincter up again with the crural sling",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "t40"
+  },
+  {
+   "name": "Posterior diaphragm treatment",
+   "family": "Diaphragm, ribs & lymph",
+   "use": "Crura and lumbocostal arches, the fulcrum of a deep breath; the last rib is the handle for judging them",
+   "caution": "These attachments lie in front of the spine; fingers tucked under the costal margin never reach them",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "t41"
+  },
+  {
+   "name": "Gentle thoracic pump",
+   "family": "Diaphragm, ribs & lymph",
+   "use": "The FINISHING lymphatic step for a child with an ear infection, once inlet and diaphragm are free",
+   "caution": "Keep the compressions light in a child, and save this for last",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26"
+   ],
+   "id": "t42"
+  },
+  {
+   "name": "Psoas treatment",
+   "family": "Diaphragm, ribs & lymph",
+   "use": "Frees the diaphragm from below through the medial arch, from lesser trochanter and hip upward",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26",
+    "GI44",
+    "GI43"
+   ],
+   "id": "t43"
+  },
+  {
+   "name": "T1-T4 reflex treatment",
+   "family": "Diaphragm, ribs & lymph",
+   "move": "BLT or paraspinal inhibition over boggy upper back tissue",
+   "use": "The neurologic-model target in an ear infection; also calms sympathetic tone to the jaw",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26",
+    "GI27"
+   ],
+   "id": "t44"
+  },
+  {
+   "name": "Occipital condylar release",
+   "family": "Newborn & child",
+   "use": "Poor latch from CN XII squeezed between unfused parts of bone; the suck can improve while you work",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18"
+   ],
+   "id": "t45"
+  },
+  {
+   "name": "Suck assessment",
+   "family": "Newborn & child",
+   "move": "Place a finger in the baby's mouth and feel how the tongue draws back",
+   "use": "Detects a weak or biting feed that is often missed unless the mother reports trouble",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18"
+   ],
+   "id": "t46"
+  },
+  {
+   "name": "Core-link hold",
+   "family": "Newborn & child",
+   "move": "One hand under the occiput and one under the sacrum, following the motion already present",
+   "use": "Treats both ends of the newborn's dura at once, often while the baby feeds",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "t47"
+  },
+  {
+   "name": "Direct spreading & decompression",
+   "family": "Newborn & child",
+   "use": "The preferred style before age 6, while tissues are pliable; after that, indirect work is also an option",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43",
+    "GI26"
+   ],
+   "id": "t48"
+  },
+  {
+   "name": "Tummy time",
+   "family": "Newborn & child",
+   "move": "Awake and prone with every diaper change, not five minutes once a day",
+   "use": "Limits a flat or turned head and strengthens the core before crawling",
+   "caution": "Only while awake; sleep stays on the back",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "t49"
+  },
+  {
+   "name": "Helmet therapy",
+   "family": "Newborn & child",
+   "move": "A worn shell restricts growth in some areas so that flatter ones catch up",
+   "use": "Usually offered for SEVERE skull asymmetry, mostly for appearance",
+   "caution": "While it is worn, hands-on treatment continues but is less rigorous",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "t50"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "Primary respiratory mechanism (PRM)",
+   "kind": "Cranial & dura",
+   "fact": "A subtle body-wide motion, midline flexion and extension with paired rotation, felt anywhere on the patient",
+   "why": "If it is limited across a dysfunction, that dysfunction matters more, whatever its stiffness; recheck it after treatment",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18"
+   ],
+   "id": "k1"
+  },
+  {
+   "name": "Reciprocal tension membrane (core-link)",
+   "kind": "Cranial & dura",
+   "fact": "Dura as one continuous sheet, fixed at the foramen magnum, C2, C3 and about S2",
+   "why": "A hard fall on the tailbone can end up as a headache",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19",
+    "GI17",
+    "GI18"
+   ],
+   "id": "k2"
+  },
+  {
+   "name": "Falx cerebri",
+   "kind": "Cranial & dura",
+   "fact": "Separates the two hemispheres; starts at the crista galli of the ethmoid and follows the sagittal suture back",
+   "why": "Carries one venous channel in its upper edge and another in its lower edge",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "k3"
+  },
+  {
+   "name": "Tentorium (the tent)",
+   "kind": "Cranial & dura",
+   "fact": "Shelf between cerebrum and cerebellum, attached to occiput, petrous temporal bones and sphenoid clinoids",
+   "why": "Its twist near the clinoids can strain the eye-movement nerves and the trigeminal ganglion",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19",
+    "GI1"
+   ],
+   "id": "k4"
+  },
+  {
+   "name": "Petrosphenoid ligament",
+   "kind": "Cranial & dura",
+   "fact": "Thickened band of the tent's dura, with CN VI passing beneath",
+   "why": "Tension here turns one eye inward; it can also slow cavernous sinus drainage",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI19"
+   ],
+   "id": "k5"
+  },
+  {
+   "name": "Jugular foramen",
+   "kind": "Cranial & dura",
+   "fact": "Gap between occiput and temporal bone: main venous exit of the head plus CN IX, X and XI",
+   "why": "One strained opening can cause trouble with swallowing, gut and neck all at once",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18",
+    "GI19"
+   ],
+   "id": "k6"
+  },
+  {
+   "name": "Occipitomastoid (OM) suture",
+   "kind": "Cranial & dura",
+   "fact": "Joint line that forms the BACK border of the opening for CN IX-XI; called the head's most common dysfunction site",
+   "why": "The one place to release before draining the head if you only have time for one",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI17",
+    "GI19"
+   ],
+   "id": "k7"
+  },
+  {
+   "name": "Occipital condyle",
+   "kind": "Cranial & dura",
+   "fact": "Forms the MEDIAL wall of the opening for CN IX-XI, and sits beside the canal for CN XII",
+   "why": "So OA trouble or birth compression can reach the lower four cranial nerves",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18"
+   ],
+   "id": "k8"
+  },
+  {
+   "name": "Cribriform plate & ethmoid notch",
+   "kind": "Cranial & dura",
+   "fact": "Perforated roof of the nose lodged in a gap of the frontal bone; external rotation widens it, internal rotation crowds it",
+   "why": "Little spare room, so swelling can take away smell",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "k9"
+  },
+  {
+   "name": "Palatine bone",
+   "kind": "Cranial & dura",
+   "fact": "Small bone behind the maxilla whose orbital process sits at the first bend of V2",
+   "why": "Acts as a tension regulator: when it fails, the nerve rubs like a slack rope on a pulley",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "k10"
+  },
+  {
+   "name": "Facial canal",
+   "kind": "Cranial & dura",
+   "fact": "Long, tight bony passage through the temporal bone, shared by a nerve and a rich venous plexus",
+   "why": "Fluid with nowhere to go compresses the nerve, and the muscles of expression go weak on that side",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "k11"
+  },
+  {
+   "name": "SLYM & glymphatics",
+   "kind": "Cranial & dura",
+   "fact": "Proposed extra meningeal layer, still debated, near the venous sinus wall, and the brain's waste clearance pathway",
+   "why": "The lecturer believes, but has not proven, that venous drainage of the head also helps clear waste",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19",
+    "GI17"
+   ],
+   "id": "k12"
+  },
+  {
+   "name": "Myodural bridge",
+   "kind": "Headache & dizziness",
+   "fact": "Fascia from rectus capitis posterior major and obliquus capitis inferior joins the dura between C1 and C2",
+   "why": "Tight deep neck muscles can tug directly on a pain-sensitive membrane",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k13"
+  },
+  {
+   "name": "Trigeminocervical nucleus",
+   "kind": "Headache & dizziness",
+   "fact": "C1-C3 and facial pain fibers converge here",
+   "why": "The brain cannot tell the two inputs apart, so a neck problem hurts in the forehead or eye",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k14"
+  },
+  {
+   "name": "Superior salivatory nucleus reflex",
+   "kind": "Headache & dizziness",
+   "fact": "V1 pain in, CN VII and sphenopalatine ganglion out",
+   "why": "Explains the watering red eye and runny nose on the painful side; a small pupil needs sympathetic failure instead",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k15"
+  },
+  {
+   "name": "Orexin & poor sleep",
+   "kind": "Headache & dizziness",
+   "fact": "Lack of rest is thought to lower this signal, which normally inhibits the trigeminal nucleus caudalis",
+   "why": "With the gate open, more pain reaches the thalamus and tension-type headache builds",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k16"
+  },
+  {
+   "name": "CGRP & substance P",
+   "kind": "Headache & dizziness",
+   "fact": "Vasoactive peptides released by irritated V1 fibers that inflame the meninges",
+   "why": "Antibodies against the first of them prevent migraine",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k17"
+  },
+  {
+   "name": "Pain-sensitive structures of the head",
+   "kind": "Headache & dizziness",
+   "fact": "Scalp, dura and its arteries, venous sinuses, muscles, and CN V, VII, IX, X; not the brain tissue itself",
+   "why": "OMT for headache works on the coverings and neck, which is where the hurt arises",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k18"
+  },
+  {
+   "name": "SNOOP4 red flags",
+   "kind": "Headache & dizziness",
+   "fact": "Fever or weight loss, neurologic deficit, abrupt onset, age over 50, change with posture, Valsalva or pattern, papilledema",
+   "why": "Any of them means work up a secondary cause BEFORE hands-on treatment",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k19"
+  },
+  {
+   "name": "Green flags for primary headache",
+   "kind": "Headache & dizziness",
+   "fact": "Began in childhood, follows the menstrual cycle, pain-free days between, runs in the family",
+   "why": "These make a dangerous cause less likely",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k20"
+  },
+  {
+   "name": "Forward head load (text neck)",
+   "kind": "Headache & dizziness",
+   "fact": "About 60 pounds at 60 degrees of flexion",
+   "why": "A laptop on a stand lowers the strain; a phone held low raises it",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "k21"
+  },
+  {
+   "name": "Three inputs to balance",
+   "kind": "Headache & dizziness",
+   "fact": "Inner ear, vision and joint position sense, compared in the brainstem; you need two of them",
+   "why": "Explains why closing the eyes topples a patient who already has one faulty signal",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2",
+    "GI1"
+   ],
+   "id": "k22"
+  },
+  {
+   "name": "Cervical proprioceptors",
+   "kind": "Headache & dizziness",
+   "fact": "Position sensors, densest at C1-C3; about 30% of the body's total by one lecturer's estimate",
+   "why": "After whiplash, dizzy patients misjudge where their head is when returning to neutral",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17",
+    "GI2",
+    "GI1"
+   ],
+   "id": "k23"
+  },
+  {
+   "name": "Central compensation",
+   "kind": "Headache & dizziness",
+   "fact": "The brain leans on the remaining senses when one is missing or wrong",
+   "why": "Meclizine and diazepam dull the inputs and slow it, so keep them to two or three doses",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "k24"
+  },
+  {
+   "name": "Endolymphatic sac",
+   "kind": "Headache & dizziness",
+   "fact": "Overflow tank for labyrinth fluid, lying between two layers of dura under the petrous bone",
+   "why": "Dural strain shrinks its reserve, so a minor infection is enough to set off vertigo",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "k25"
+  },
+  {
+   "name": "Otoconia",
+   "kind": "Headache & dizziness",
+   "fact": "Tiny particles that belong in the vestibule and cause vertigo when they stray",
+   "why": "The fix is mechanical repositioning, not a vestibular sedative",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "k26"
+  },
+  {
+   "name": "TMJ articular disk",
+   "kind": "Jaw & ear",
+   "fact": "Biconcave cushion, poorly innervated, attached to the lateral pterygoid, gliding with the condyle",
+   "why": "When it slips forward the jaw clicks, or locks if the condyle stays behind it",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k27"
+  },
+  {
+   "name": "Lateral pterygoid",
+   "kind": "Jaw & ear",
+   "fact": "The main OPENER; both sides together lower and protrude the jaw",
+   "why": "Acting alone, it slides the jaw to the opposite side; its closing neighbor of similar name does that too",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k28"
+  },
+  {
+   "name": "Medial pterygoid",
+   "kind": "Jaw & ear",
+   "fact": "Closer on the inner side of the jaw, in a sling with temporalis and masseter",
+   "why": "Glides the jaw across to the opposite side even though, unlike its outer neighbor, its own action is elevation",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k29"
+  },
+  {
+   "name": "Temporalis",
+   "kind": "Jaw & ear",
+   "fact": "Broad closer on the side of the skull that also pulls a closed jaw backward",
+   "why": "Pulls the jaw toward its OWN side, working with the pterygoids of the opposite side",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k30"
+  },
+  {
+   "name": "Masseter",
+   "kind": "Jaw & ear",
+   "fact": "Cheek muscle that elevates and clenches; its horizontal deep fibers retract",
+   "why": "Overworked in tooth grinding; has its own counterstrain points",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k31"
+  },
+  {
+   "name": "Sphenomandibular ligament",
+   "kind": "Jaw & ear",
+   "fact": "Accessory band tying the lower jaw to the bone at the center of the cranial base",
+   "why": "Lets jaw strain reach that midline skull bone, and the reverse",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k32"
+  },
+  {
+   "name": "Temporomandibular ligament",
+   "kind": "Jaw & ear",
+   "fact": "Lateral thickening of the joint's own fibrous capsule",
+   "why": "Gives stability that the otherwise loose capsule lacks",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k33"
+  },
+  {
+   "name": "Jaw closing dysfunction",
+   "kind": "Jaw & ear",
+   "fact": "Mouth shuts freely but opens less than about 40 mm",
+   "why": "Named for its freedom, so the restriction is in depression",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k34"
+  },
+  {
+   "name": "Jaw opening dysfunction",
+   "kind": "Jaw & ear",
+   "fact": "Mouth drops freely but will not shut fully",
+   "why": "Named for its freedom, so the restriction is in elevation",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k35"
+  },
+  {
+   "name": "Left lateral deviation of the jaw",
+   "kind": "Jaw & ear",
+   "fact": "The lower incisors swing to one side as the mouth moves and will not glide RIGHT",
+   "why": "Shows as a C- or S-shaped path instead of a straight line",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "k36"
+  },
+  {
+   "name": "Infant eustachian tube",
+   "kind": "Jaw & ear",
+   "fact": "Narrower and flatter than the adult one; tilts downward as the face grows, around age 6",
+   "why": "A cold blocks it easily; adding OMT in recurrent infection was linked to fewer episodes and fewer procedures",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26",
+    "GI43"
+   ],
+   "id": "k37"
+  },
+  {
+   "name": "Ear lymph pathway",
+   "kind": "Jaw & ear",
+   "fact": "Nodes around the auricle, superficial then deep cervical, thoracic inlet, then the ducts",
+   "why": "A tight inlet slows everything above it, so it is a key target in otitis media",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26"
+   ],
+   "id": "k38"
+  },
+  {
+   "name": "Occiput in four parts",
+   "kind": "Newborn & child",
+   "fact": "At birth: one basilar, two condylar and one squamous piece",
+   "why": "Delivery forces land on the cartilage gap where CN XII runs",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18",
+    "GI1"
+   ],
+   "id": "k39"
+  },
+  {
+   "name": "Moulding",
+   "kind": "Newborn & child",
+   "fact": "Vault bones fold and overlap, mostly beneath the parietals, to pass the birth canal",
+   "why": "Crying and breathing help undo it; what persists may leave strain",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "k40"
+  },
+  {
+   "name": "Cranial vault",
+   "kind": "Newborn & child",
+   "fact": "Forms in membrane and accommodates to the base below it",
+   "why": "An odd head shape is a reason to examine the base",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "k41"
+  },
+  {
+   "name": "Bent twig",
+   "kind": "Newborn & child",
+   "fact": "Early strain, before or during birth, shapes later growth",
+   "why": "Ask every child's family about birth, breastfeeding and trauma",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18",
+    "GI43"
+   ],
+   "id": "k42"
+  },
+  {
+   "name": "Milk supply clock",
+   "kind": "Newborn & child",
+   "fact": "Set within the first 5 days after delivery",
+   "why": "Poor removal tells the mother's body to make less, so a bad latch needs early help",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "k43"
+  },
+  {
+   "name": "Tongue on the palate",
+   "kind": "Newborn & child",
+   "fact": "Its normal resting place, with lips closed, teeth apart and air through the nose",
+   "why": "Shapes a lower, wider roof of the mouth, which gives the airway above it room",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18",
+    "GI43"
+   ],
+   "id": "k44"
+  },
+  {
+   "name": "Mouth breathing cycle",
+   "kind": "Newborn & child",
+   "fact": "Unfiltered air inflames and enlarges the tonsils, and the nose route gets even harder to use",
+   "why": "Leads to snoring, broken nights and poor attention",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43",
+    "GI18"
+   ],
+   "id": "k45"
+  },
+  {
+   "name": "Growth shift at age 6",
+   "kind": "Newborn & child",
+   "fact": "From mostly cranial to mostly facial bones, as adult teeth come in",
+   "why": "Ear infections fade, sinus disease becomes more likely, and indirect techniques become an option",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43"
+   ],
+   "id": "k46"
+  },
+  {
+   "name": "Femoral anteversion",
+   "kind": "Newborn & child",
+   "fact": "Thigh bone rotates INTERNALLY, so toes point in",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43"
+   ],
+   "id": "k47"
+  },
+  {
+   "name": "Femoral retroversion",
+   "kind": "Newborn & child",
+   "fact": "Thigh bone rotates EXTERNALLY, so toes point out",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43"
+   ],
+   "id": "k48"
+  },
+  {
+   "name": "Viscerosomatic reflex loop",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Inflamed organ to cord, then out to autonomic and alpha motor neurons; the back changes feed pain back in",
+   "why": "False positives are rare: a boggy segment means something needs a workup",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI26"
+   ],
+   "id": "k49"
+  },
+  {
+   "name": "Facilitation",
+   "kind": "Gut reflexes & lymph",
+   "fact": "A cord segment's firing threshold is lowered, so ordinary input gets an oversized response",
+   "why": "Explains a bowel that swings between diarrhea and constipation",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI17"
+   ],
+   "id": "k50"
+  },
+  {
+   "name": "Somatovisceral inhibition of the gut",
+   "kind": "Gut reflexes & lymph",
+   "fact": "In rats, pinching skin from xiphoid to pubis slows motility; pinching cranial or sacral skin speeds it",
+   "why": "A long midline incision can halt the bowel even when the bowel is healthy",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k51"
+  },
+  {
+   "name": "Lymphangion",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Vessel unit with valves and smooth muscle that pumps on its own",
+   "why": "Works well unless tissue tension or somatic dysfunction obstructs it",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k52"
+  },
+  {
+   "name": "Intrinsic pumps of abdominal lymph",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Peristalsis and respiration",
+   "why": "Both fail after belly surgery: a silent bowel and breaths that lift only the sternum",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k53"
+  },
+  {
+   "name": "Interstitial stasis",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Leaked protein holds fluid in the tissue, and full tissue blocks new inflow",
+   "why": "Antibiotics reach the rest of the body but not the inflamed spot until it drains",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k54"
+  },
+  {
+   "name": "Right crus",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Midline lumbar attachment of the diaphragm that loops around the esophagus as a sling",
+   "why": "The EXTRINSIC reflux barrier; the esophagus's own muscle is a partner that must stay lined up with it",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI18"
+   ],
+   "id": "k55"
+  },
+  {
+   "name": "Medial arcuate ligament (lumbocostal arch)",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Crus to the L1 transverse process, over the PSOAS and the sympathetic chain",
+   "why": "Links hip to breathing",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI43",
+    "GI18"
+   ],
+   "id": "k56"
+  },
+  {
+   "name": "Lateral arcuate ligament (lumbocostal arch)",
+   "kind": "Gut reflexes & lymph",
+   "fact": "L1 transverse process to the 12th rib, over the QUADRATUS LUMBORUM",
+   "why": "The last rib is a handle for judging the back of the diaphragm",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44",
+    "GI43"
+   ],
+   "id": "k57"
+  },
+  {
+   "name": "Cisterna chyli beneath the crura",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Start of the thoracic duct, passing from abdomen to chest beside the aorta",
+   "why": "The first place the lecturer looks for blocked abdominal lymph",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k58"
+  },
+  {
+   "name": "Angle of His",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Bend between esophagus and stomach, less sharp in infants",
+   "why": "One reason healthy babies spit up",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k59"
+  },
+  {
+   "name": "Phrenoesophageal ligament",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Fascia from the undersurface of the diaphragm to the lower gullet",
+   "why": "Resists the stomach sliding upward; its strain can be felt",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k60"
+  },
+  {
+   "name": "Posterior abdominal wall",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Psoas, iliacus and quadratus lumborum, where the mesenteries attach",
+   "why": "Matters more than the front muscles for holding the organs up",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k61"
+  },
+  {
+   "name": "Midline fascial column",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Pelvic floor, mesenteries, diaphragm and liver, falciform ligament, pericardium, neck fascia, cranial base",
+   "why": "Drag from a low pelvic floor may show up as sinuses that will not drain",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k62"
+  },
+  {
+   "name": "Decreased lumbar lordosis",
+   "kind": "Gut reflexes & lymph",
+   "fact": "Flat low back: organs slide DOWN into the pelvis",
+   "why": "Crowding there can slow the bowel, whereas a deeper curve pushes organs forward",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "k63"
+  },
+  {
+   "name": "Inhalation phase & the sacrum",
+   "kind": "Pelvis & sacrum",
+   "fact": "Base moves BACK while the innominates rotate externally and the midline cranial bones flex",
+   "why": "Called flexion in craniosacral terms but extension in pelvic mechanics: read the direction, not the word",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19",
+    "GI45"
+   ],
+   "id": "k64"
+  },
+  {
+   "name": "Nutation",
+   "kind": "Pelvis & sacrum",
+   "fact": "Base nods FORWARD about the middle transverse axis",
+   "why": "The movement a backward torsion will not allow on its stuck side",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19",
+    "GI45"
+   ],
+   "id": "k65"
+  },
+  {
+   "name": "Wedge shape of the sacrum",
+   "kind": "Pelvis & sacrum",
+   "fact": "Middle segment is wider behind than in front; the joint surface is L-shaped",
+   "why": "The surface is angled, so the direction of your traction matters",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19"
+   ],
+   "id": "k66"
+  },
+  {
+   "name": "Pubic symphysis",
+   "kind": "Pelvis & sacrum",
+   "fact": "Front joint of the ring, where adductors, abdominal fascia and pelvic diaphragm all pull",
+   "why": "A shear here pulls unevenly on the thigh adductors, the rectus fascia and the muscular floor behind it",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "k67"
+  },
+  {
+   "name": "Backward sacral torsion (right-on-left)",
+   "kind": "Pelvis & sacrum",
+   "fact": "Resists left rotation, right sidebending and forward movement of the right base",
+   "why": "The C-shaped thrust takes it straight into all three barriers",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "k68"
+  },
+  {
+   "name": "Pelvic diaphragm & coccyx",
+   "kind": "Pelvis & sacrum",
+   "fact": "Muscular floor whose tension follows the position of the sacrum",
+   "why": "Supports organs from below; assess it in constipation at any age",
+   "lecture": "GI19",
+   "lectures": [
+    "GI19",
+    "GI43",
+    "GI44"
+   ],
+   "id": "k69"
+  },
+  {
+   "name": "Leg length & foot arches",
+   "kind": "Pelvis & sacrum",
+   "fact": "Standing differences at the ground change pelvic, neck and head posture above",
+   "why": "Look this far from the jaw when TMJ pain does not respond; ankles also feed balance",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27",
+    "GI2"
+   ],
+   "id": "k70"
+  }
+ ],
+ "models": [
+  {
+   "name": "Biomechanical",
+   "dizzy": "Neck, temporal bones, feet and ankles: better position signals and range of motion",
+   "headache": "Tight neck muscles pressing on nerves or pulling the dura, forward head posture, jaw and sacrum",
+   "ear": "OA, cranial base, temporal bone, OM suture and SCM: the structures that affect the eustachian tube",
+   "gut": "The container: spine, ribs, pelvis and hips first, then diaphragm, pelvic floor and posterior wall",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2",
+    "GI17",
+    "GI26",
+    "GI44"
+   ],
+   "id": "m1"
+  },
+  {
+   "name": "Respiratory-circulatory",
+   "dizzy": "Drain the head and neck, and protect the vertebrobasilar supply",
+   "headache": "Dome the diaphragm, open the thoracic inlet, drain the venous sinuses",
+   "ear": "Thoracic inlet, diaphragm and gentle thoracic pump for lymph",
+   "gut": "Lymph from the outlet backward: inlet and breathing, then crura and mesenteric roots, then pumps",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2",
+    "GI17",
+    "GI26",
+    "GI44"
+   ],
+   "id": "m2"
+  },
+  {
+   "name": "Neurologic",
+   "dizzy": "Support central compensation: exercise and sharper inputs, sedatives only briefly",
+   "headache": "Calm T1-T5; free the vagus at the skull base, and the sacrum",
+   "ear": "The boggy T1-T4 viscerosomatic reflex",
+   "gut": "Facilitated segments: T5-T9, T10-T12 or T12-L2, matched to the organ",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2",
+    "GI17",
+    "GI26",
+    "GI44"
+   ],
+   "id": "m3"
+  },
+  {
+   "name": "Metabolic-energy",
+   "dizzy": "Make posture cheaper: level sacral base and muscle tone; look for drugs that harm the ear",
+   "headache": "Nutrition and immune support, so the body spends less to keep going",
+   "ear": "Amoxicillin to help fight infection, and plenty of fluids",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2",
+    "GI17",
+    "GI26"
+   ],
+   "id": "m4"
+  },
+  {
+   "name": "Behavioral",
+   "dizzy": "Keep moving, since sedentary patients do worse; psychological support and self-treatment at home",
+   "headache": "Headache log, trigger avoidance, laptop stand, less stress",
+   "ear": "A smoke-free home",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2",
+    "GI17",
+    "GI26"
+   ],
+   "id": "m5"
+  }
+ ],
+ "correlates": [
+  {
+   "name": "Trigeminal neuralgia (V2)",
+   "presentation": "A 60-year-old man has had stabbing right cheek pain for 8 months, set off by chewing. A dentist pulled one abscessed upper tooth and then four more on that side; each extraction made the pain worse. Facial strength and hearing are normal.",
+   "exam": "Palatine dysfunction, with the maxilla strained by the extractions; check the temporal bone too",
+   "omt": "Treat palatine, maxilla and temporal bone to restore even tension on the nerve; medication only dampens the pain",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "c1"
+  },
+  {
+   "name": "Bell palsy",
+   "presentation": "A 35-year-old woman had an ear infection last week. This morning coffee runs out of the left side of her mouth, and she cannot close her left eye or wrinkle the left forehead. Arms, legs and speech are normal.",
+   "exam": "Fluid and inflammation compress a nerve inside a tight, vein-filled passage in the temporal bone",
+   "omt": "Drain first at OA, upper neck, SCM and cervical fascia, then restore temporal bone motion, which adds much more than the neck alone",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "c2"
+  },
+  {
+   "name": "Medial strabismus (CN VI entrapment)",
+   "presentation": "A 1-year-old's right eye has turned toward his nose for 2 months. It follows a toy up, down and inward but stops at the midline when the toy moves to his right. Pupils are equal and the lids are normal.",
+   "exam": "Restricted temporal bone and a tense tentorium, with a nerve caught beneath a dural band",
+   "omt": "Temporal bone and tentorial tension, after a standard eye and neurologic evaluation of the new deviation",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI19"
+   ],
+   "id": "c3"
+  },
+  {
+   "name": "Traumatic anosmia",
+   "presentation": "A 44-year-old woman fainted, fell straight backward and fractured her occiput. Three months later her headaches are easing, but coffee, smoke and perfume have no scent at all. Her nose is clear and she has had no infection.",
+   "exam": "The skull stopped while the brain kept moving, shearing fine nerve roots at the cribriform plate",
+   "omt": "Treatment helped the headaches, but the lost sense did not come back",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "c4"
+  },
+  {
+   "name": "Post-viral smell loss",
+   "presentation": "A 29-year-old man had fever, cough and a badly blocked nose 6 weeks ago. He has recovered, but food is bland and he cannot detect burnt toast. He has had no head injury, and his MRI is normal.",
+   "exam": "Swelling in the tight openings of the ethmoid, worse if internally rotated frontals crowd its notch",
+   "omt": "Improve drainage through the frontals and ethmoid; the lecturer believes this helped some patients recover",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1"
+   ],
+   "id": "c5"
+  },
+  {
+   "name": "Newborn sucking dysfunction (CN XII)",
+   "presentation": "A 4-day-old born after a long second stage bites at the breast and tires without drawing much milk. The frenulum is normal and the tongue lifts freely to the palate, but the tongue feels stiff and pushes an examiner's finger out.",
+   "exam": "Compressed occipital condyles narrow the gap between two unfused parts of the occiput",
+   "omt": "Gentle condylar release, feeling the feed improve under your hands",
+   "lecture": "GI1",
+   "lectures": [
+    "GI1",
+    "GI18"
+   ],
+   "id": "c6"
+  },
+  {
+   "name": "Ankyloglossia",
+   "presentation": "A 10-day-old chomps at the breast, and his mother has cracked, bleeding nipples and falling milk supply. When he cries, the tip of his tongue stays low and notched, held to the floor of his mouth by a short band.",
+   "exam": "A mechanical tether, not a nerve, keeps the tongue from reaching the palate; look for an upper lip tie too",
+   "omt": "ENT for release when needed, with lactation support; treat suck and swallow around it",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "c7"
+  },
+  {
+   "name": "Infant torticollis",
+   "presentation": "A 6-week-old feeds well at the left breast but fusses at the right. She lies with her head tilted to one side, and her parents cannot coax her to turn the other way. Reflexes, hips and eye movements are normal.",
+   "exam": "Tight SCM or trapezius from CN XI irritation, or a shifted occiput and temporal bone moving the mastoid attachment",
+   "omt": "OA and OM suture first, not the muscle alone, plus repositioning and tummy time",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18",
+    "GI1"
+   ],
+   "id": "c8"
+  },
+  {
+   "name": "Infant reflux (spitting up)",
+   "presentation": "A 5-week-old boy brings up milk effortlessly after most bottles of 6 oz. He gags easily and hiccups often. He is gaining weight, his belly is soft, and the vomit is never green or forceful.",
+   "exam": "Vagal irritation at the jugular foramen and diaphragm tension, on top of a less angled junction with the stomach",
+   "omt": "Cranial base and diaphragm, smaller feeds; forceful vomiting needs a surgical cause excluded first",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18",
+    "GI44",
+    "GI1"
+   ],
+   "id": "c9"
+  },
+  {
+   "name": "Colic, gastrointestinal type",
+   "presentation": "A 4-week-old girl draws up her legs and cries for about 3 hours most evenings. Her belly is round and full of gas, and she settles after passing wind. Birth was quick and easy. She is afebrile, fed and dry.",
+   "exam": "Findings at the occipital condyles and temporal bones, left lower ribs, diaphragm, sacrum and pelvic floor",
+   "omt": "Treat the vagus at the craniocervical junction and the lower thorax; ask about dairy and other sensitivities",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18",
+    "GI44"
+   ],
+   "id": "c10"
+  },
+  {
+   "name": "Colic, irritability type",
+   "presentation": "A 3-week-old boy delivered by vacuum after 30 hours of labor cries for about 3 hours a day. His belly is flat and soft, he passes stool normally and has no fever. Light, noise and handling all set him off.",
+   "exam": "Irritated central nervous system and its membranes, with cranial strain from the birth",
+   "omt": "Gentle cranial treatment, after fever, hunger and a wet diaper are ruled out; nothing is seriously wrong",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "c11"
+  },
+  {
+   "name": "Positional plagiocephaly",
+   "presentation": "A 4-month-old who sleeps on her back has a skull that is flat at the right rear and left front when viewed from above. The joint lines feel open and mobile. She is meeting her milestones.",
+   "exam": "Parallelogram shape of a lateral strain; joint lines may overlap but are not fused",
+   "omt": "Treat within the first 6 months, with tummy time at every diaper change; keep her on her back for sleep",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "c12"
+  },
+  {
+   "name": "Craniosynostosis",
+   "presentation": "A 5-month-old's head has become steadily more misshapen despite repositioning. A firm ridge runs along one side between the frontal and parietal bones, and nothing there moves. Head growth is slowing.",
+   "exam": "One or more sutures closed early; imaging tells true fusion from overlap",
+   "omt": "Neurosurgeon and x-ray or CT first; manual treatment is only an adjunct, because brain development is at stake",
+   "lecture": "GI18",
+   "lectures": [
+    "GI18"
+   ],
+   "id": "c13"
+  },
+  {
+   "name": "Cervicogenic dizziness",
+   "presentation": "A 68-year-old man was hit from behind at a red light 6 weeks ago. Since then the room whirls for seconds to 2 hours when he moves his head, and his right upper neck is stiff. Hearing is normal for age, and BP is steady on standing.",
+   "exam": "Suboccipital and right upper cervical tenderness; eyes jerk when the body is turned under a still head",
+   "omt": "Resolving the neck's somatic dysfunction is the treatment of choice, because it corrects the faulty position signals; do not hyperextend it",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "c14"
+  },
+  {
+   "name": "Benign paroxysmal positional vertigo",
+   "presentation": "A 61-year-old woman has 20-second bursts of spinning each time she rolls to her right in bed or looks up at a shelf. Between spells she is well. Hearing is normal, and she has had no injury, infection or headache.",
+   "exam": "Otoconia out of place in the inner ear",
+   "omt": "The Epley maneuver to return particles to the vestibule, taught for home use; meclizine and diazepam are not effective",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "c15"
+  },
+  {
+   "name": "Meniere disease",
+   "presentation": "A 47-year-old woman has had five attacks of spinning in a year, each lasting about 3 hours with a roaring, full left ear. An audiogram now shows low-pitched loss on that side. Brain MRI is normal.",
+   "exam": "Excess fluid and congestion in the inner ear",
+   "omt": "Cranial treatment has had some success; suppressants only during attacks, and betahistine did no better than placebo",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "c16"
+  },
+  {
+   "name": "Stroke presenting as dizziness",
+   "presentation": "A 72-year-old man with hypertension became unsteady 2 hours ago. His right arm overshoots a target, his speech is slurred and he sees double. He has no neck pain, and his symptoms do not change with head position.",
+   "exam": "Neurologic signs point to a lesion in the central nervous system",
+   "omt": "No manipulation now: unsteadiness with other neurologic signs needs urgent imaging",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "avoid": {
+    "omt": [
+     "Subarachnoid hemorrhage",
+     "Giant cell arteritis"
+    ]
+   },
+   "id": "c17"
+  },
+  {
+   "name": "Drug ototoxicity",
+   "presentation": "A 58-year-old woman on day 12 of an IV antibiotic for a resistant gram-negative infection feels the floor sway and cannot walk in the dark. Both ears hear poorly at high pitch. Neck motion is full and painless.",
+   "exam": "Permanent harm to both inner ears from an aminoglycoside; aspirin's effect would fade after stopping",
+   "omt": "Review every medication and stop the culprit; build on vision and position sense",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2"
+   ],
+   "id": "c18"
+  },
+  {
+   "name": "Tension-type headache",
+   "presentation": "A 33-year-old accountant has dull pressure around her whole head for about 5 hours on most workdays. Light and noise do not bother her, she eats normally and she keeps working. She sleeps 5 hours a night.",
+   "exam": "Sensitized muscles and fascia around the skull, added strain at the atlantoaxial joint, poor sleep",
+   "omt": "Pericranial and upper neck muscles, posture and stress; NSAIDs or acetaminophen for the day, TCAs to prevent",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "c19"
+  },
+  {
+   "name": "Migraine",
+   "presentation": "A 24-year-old woman has throbbing left-sided head pain lasting a full day, about twice a month, often before her period or after red wine. She vomits and lies in a dark, quiet room. Her mother has the same.",
+   "exam": "Irritated V1 fibers and dural vessels releasing CGRP and substance P; neurologic exam normal",
+   "omt": "Inlet, OA and OM first, then venous sinus drainage and sacrum; triptans acutely, log the triggers",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17",
+    "GI19"
+   ],
+   "id": "c20"
+  },
+  {
+   "name": "Cluster headache",
+   "presentation": "A 38-year-old man wakes at 2 a.m. with an hour of excruciating pain behind his right eye, nightly for 2 weeks. He paces the room. The right eye is red and watery, that nostril runs, and the right lid droops slightly.",
+   "exam": "V1 input switches on the superior salivatory nucleus, so CN VII drives the tearing and runny nose; the droopy lid is sympathetic loss",
+   "omt": "100% oxygen and sumatriptan now, verapamil to prevent; then balance T1-T5 and the skull base",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "c21"
+  },
+  {
+   "name": "Cervicogenic headache",
+   "presentation": "A 52-year-old man with cervical disc disease has right-sided pain that starts below the skull and spreads to his forehead and eye for days. Looking over his shoulder brings it on. He has no nausea or watering eye.",
+   "exam": "Limited, tender C1-C3, whose input converges with facial pain fibers",
+   "omt": "Physical therapy including manual treatment is FIRST line; nerve block or muscle relaxer later",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "c22"
+  },
+  {
+   "name": "Subarachnoid hemorrhage",
+   "presentation": "A 49-year-old woman is lifting a box when severe head pain reaches its peak within seconds. She has never had headaches. She vomits, grows drowsy and resists having her chin moved to her chest. Temperature is 98.6 F.",
+   "exam": "Abrupt, severe onset with altered consciousness: two red flags for a secondary cause",
+   "omt": "Hands off the neck: a sudden, worst-ever pain goes to emergency workup, not an OMT visit",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "id": "c23"
+  },
+  {
+   "name": "Giant cell arteritis",
+   "presentation": "A 74-year-old woman has 3 weeks of new right-sided head pain. Her scalp hurts when she combs her hair, her jaw tires halfway through a meal, and she has lost 8 lb. She has never had headaches before.",
+   "exam": "New headache after age 50 with systemic symptoms, from an inflamed artery rather than the jaw joint",
+   "omt": "New head pain after 50 with weight loss gets a prompt medical workup before any treatment of head, neck or TMJ",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17"
+   ],
+   "avoid": {
+    "omt": [
+     "Subarachnoid hemorrhage"
+    ]
+   },
+   "id": "c24"
+  },
+  {
+   "name": "Post-concussion headache & dizziness",
+   "presentation": "A 17-year-old soccer player banged heads with another player 4 weeks ago. He still has daily head pain, feels unsteady and loses his place when reading. CT was normal, and his neurologic exam is now normal.",
+   "exam": "Whiplash-like strain with impaired C1-C3 position sense",
+   "omt": "OMT to head and neck once red flags are excluded; a controlled study showed improvement in both symptoms",
+   "lecture": "GI17",
+   "lectures": [
+    "GI17",
+    "GI19"
+   ],
+   "avoid": {
+    "exam": [
+     "Cervicogenic dizziness"
+    ]
+   },
+   "id": "c25"
+  },
+  {
+   "name": "Acute otitis media",
+   "presentation": "A 5-year-old boy has 3 days of left ear pain, runny nose and temperature 101.6 F. Yellow fluid sits behind a dull, inflamed left eardrum that does not move. Tugging the ear is painless. An uncle who smokes moved in 2 years ago.",
+   "exam": "Boggy T1-T4, tender points at clavicle and C1, left temporal bone internally rotated, tight left SCM",
+   "omt": "Amoxicillin plus inlet, temporal bone, OM suture and Galbreath 4 times a day; smoke-free home, recheck about 10 days",
+   "lecture": "GI26",
+   "lectures": [
+    "GI26",
+    "GI43"
+   ],
+   "id": "c26"
+  },
+  {
+   "name": "Otitis media with effusion",
+   "presentation": "A 6-year-old boy finished antibiotics for an ear infection 4 weeks ago. He has no pain or fever, but he turns up the television and seems clumsy. Clear amber fluid lies behind a retracted eardrum that barely moves.",
+   "exam": "Fluid left behind by a poorly opening eustachian tube, without active infection",
+   "omt": "Galbreath and care of the nasopharynx; added OMT may clear the fluid faster than standard care alone",
+   "lecture": "GI2",
+   "lectures": [
+    "GI2",
+    "GI26"
+   ],
+   "id": "c27"
+  },
+  {
+   "name": "Pediatric obstructive apnea",
+   "presentation": "A 7-year-old boy is being evaluated for poor attention at school. He snores, sleeps restlessly with his mouth open and is hard to wake. His parents say he never gets up at night. His tonsils nearly touch.",
+   "exam": "Look for forward head, a narrow palate and nose blockage; arousals occur that parents never notice",
+   "omt": "Sleep study before settling on ADHD; osteopathic, pulmonary and orthodontic care together",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43"
+   ],
+   "id": "c28"
+  },
+  {
+   "name": "Jaw disk displacement without reduction",
+   "presentation": "A 31-year-old woman's jaw clicked for a year. Two days ago the clicking stopped, and she now opens only 22 mm, with her chin swinging to the right. There is no swelling, fever or injury, and an x-ray is normal.",
+   "exam": "The condyle stays BEHIND its cushion, so the joint is locked; MRI shows it best",
+   "omt": "Treat masticatory muscles, OA to C3 and temporal bones, rest the jaw, and reassess the response",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "c29"
+  },
+  {
+   "name": "Bruxism",
+   "presentation": "A 42-year-old lawyer has aching cheeks on waking during a difficult trial. He chews gum all day. His molars are worn flat, his mouth opens 40 mm in a straight line without clicks, and pressing his cheeks makes him wince.",
+   "exam": "Hypertonic masseters with tender points; screen for anxiety and depression",
+   "omt": "Masseter counterstrain, self-massage and warm compresses; no gum or hard food; work on the anxiety that drives it",
+   "lecture": "GI27",
+   "lectures": [
+    "GI27"
+   ],
+   "id": "c30"
+  },
+  {
+   "name": "Child with asthma",
+   "presentation": "A 9-year-old boy has coughed and wheezed for 2 days after a cold. RR is 30, and he uses his neck muscles and holds his mouth open. O2 sat is 95%, and he improves after an inhaler. His chest wall feels tight.",
+   "exam": "Restricted diaphragm makes the ribs work harder; facilitation at OA, jugular foramen and C2",
+   "omt": "Lower the work of breathing and free the thoracic cage, WEEKLY until it resolves, alongside usual care",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43",
+    "GI1"
+   ],
+   "id": "c31"
+  },
+  {
+   "name": "Constipation in a young child",
+   "presentation": "A 3-year-old girl has passed hard stool every 5 days since potty training began. She crosses her legs and hides when she feels the urge. She drinks mostly milk and refuses vegetables. Growth and leg reflexes are normal.",
+   "exam": "Diet history matters most; assess pelvic diaphragm and sacrum, whose S2-S4 fibers reach the distal colon",
+   "omt": "Water, fruit and vegetables, plus sacral and pelvic floor work on a parent's lap",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43",
+    "GI19"
+   ],
+   "id": "c32"
+  },
+  {
+   "name": "Metatarsus adductus",
+   "presentation": "A 13-month-old who began walking last month trips often. From below, the front of each foot curves toward the other while the heel is straight. Kneecaps and shins point forward, and the feet are flexible.",
+   "exam": "The turn is at the FOREFOOT, not at the tibia or femur",
+   "omt": "Tends to resolve with growth; barefoot time, toe pick-up games, and consider inserts",
+   "lecture": "GI43",
+   "lectures": [
+    "GI43"
+   ],
+   "id": "c33"
+  },
+  {
+   "name": "Gastritis",
+   "presentation": "A 36-year-old woman on prednisone for lupus has a week of aching between her shoulder blades. She has no belly pain, cough or injury. She asks for ibuprofen. ECG is normal, and pressing the tissue there brings on the ache.",
+   "exam": "T5-T9 reflex, more on the left: a visceral source rather than a strained back",
+   "omt": "Try an antacid or famotidine BEFORE an NSAID; a missed case came back perforated",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c34"
+  },
+  {
+   "name": "Pancreatitis with diabetic neuropathy",
+   "presentation": "A 66-year-old man with diabetes for 25 years and numb feet has had a day of vomiting and severe upper belly pain. Lipase is 4,200 U/L, and CT shows a swollen gland behind the stomach. Pressing along his mid-back finds soft, painless tissue.",
+   "exam": "Almost no palpable reflex despite severe disease, because small unmyelinated fibers are damaged",
+   "omt": "Do not trust a quiet back in this patient; the same false negative hides a heart attack",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c35"
+  },
+  {
+   "name": "Postoperative ileus",
+   "presentation": "Three days after repair of a perforated bowel through a long midline cut, a 59-year-old man is bloated and has passed no gas. Bowel sounds are absent. CT shows gas throughout the small and large bowel with no blockage.",
+   "exam": "Pain input from the abdominal wall inhibits motility, and costal breathing adds pump failure",
+   "omt": "Treat the segments facilitated by the long midline incision; two small retrospective studies of this were promising, not proof",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c36"
+  },
+  {
+   "name": "Choledocholithiasis",
+   "presentation": "A 48-year-old woman has had steady right upper belly pain and dark urine since last night. Bilirubin is 5.1 mg/dL, and ultrasound shows a 9 mm wide duct. She is afebrile with a normal lipase.",
+   "exam": "Strong RIGHT-sided T5-T9 reflex; sympathetic firing tightens the ampulla",
+   "omt": "ERCP is standard; quieting the reflex may help passage, but that evidence is anecdotal",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c37"
+  },
+  {
+   "name": "Irritable bowel syndrome",
+   "presentation": "A 28-year-old woman has 2 years of cramps eased by passing stool, loose for some weeks and hard for others. Weight, blood count, CRP and colonoscopy with biopsies are normal. She is worse during exams.",
+   "exam": "An overreactive, facilitated gut, often with changes in diaphragm, pelvic floor and mesenteries",
+   "omt": "Calm the overreactive segments behind the swings between loose and hard stool, then treat diaphragm, pelvic floor and mesenteries as found",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c38"
+  },
+  {
+   "name": "Adhesions after a ruptured appendix",
+   "presentation": "A 71-year-old woman has crampy pain, vomiting and a swollen belly, with dilated small bowel narrowing at one point on CT. She has had 10 operations for this. The first came 10 years after emergency abdominal surgery in her 20s.",
+   "exam": "Each operation distorts lymph pathways further, so attacks come closer together",
+   "omt": "After surgery, deepen breathing and stimulate lymph drainage to lower risk; the obstruction itself needs surgeons",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c39"
+  },
+  {
+   "name": "Crohn disease",
+   "presentation": "A 25-year-old man has had three flares of right lower belly pain, diarrhea and weight loss, each worse than the last. Colonoscopy shows deep ulcers with normal bowel between them, and imaging shows a thick, narrowed end of the small bowel.",
+   "exam": "Proposed cycle: uncleared inflammation scars and narrows lymphatics, so the next flare drains less well",
+   "omt": "Inlet, diaphragm, crura and mesenteric roots, to clear lymph between flares so the next attack drains better; continue usual medical care",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c40"
+  },
+  {
+   "name": "Reflux with hiatal hernia",
+   "presentation": "A 55-year-old man has burning behind his breastbone after meals and when lying down. He takes naproxen for his back. A swallowed-contrast study shows the top of his stomach sitting above the diaphragm.",
+   "exam": "Check T5-T7, craniocervical junction and strain under the diaphragm: two sphincters are out of line",
+   "omt": "Draw the stomach down and release the crura; this often lowers medication needs without ending them",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c41"
+  },
+  {
+   "name": "Fascial drag after pregnancy",
+   "presentation": "Since a hard delivery 18 months ago, a 34-year-old woman has had back pain, constant exhaustion and facial pressure. Seven antibiotic courses for her sinuses have failed. Thyroid tests and blood count are normal.",
+   "exam": "Turned pelvis, low pelvic floor, diaphragm pulled down, and tension up to the temporal bones",
+   "omt": "Restore support from below; the sinuses are not draining for a mechanical reason",
+   "lecture": "GI44",
+   "lectures": [
+    "GI44"
+   ],
+   "id": "c42"
+  },
+  {
+   "name": "Dysmenorrhea",
+   "presentation": "A 22-year-old woman misses class for 2 days each month with cramping low in her belly as bleeding starts. Pelvic exam and ultrasound are normal, and a pregnancy test is negative. Her sacrum moves poorly with breathing.",
+   "exam": "The uterus receives S2-S4 parasympathetic fibers through the sacral region",
+   "omt": "Sacral rocking for several minutes, only after malignancy and unexplained pain are excluded",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45",
+    "GI19"
+   ],
+   "id": "c43"
+  },
+  {
+   "name": "Lumbar disk herniation",
+   "presentation": "A 45-year-old mover has had pain shooting from his low back to his left big toe for 3 weeks. Raising the straight left leg to 35 degrees brings it on. Strength, bladder and saddle sensation are normal.",
+   "exam": "An irritated nerve root in the low back, not a stuck SI joint, explains symptoms below the knee",
+   "omt": "Prone FPR over a pillow with a finger at the affected level: lift, traction, rotation, 3-5 seconds",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45"
+   ],
+   "id": "c44"
+  },
+  {
+   "name": "Sacroiliac dysfunction",
+   "presentation": "A 30-year-old runner has 2 weeks of right buttock pain, just beside the dimple at her low back, after stepping off a curb. It may spread to the thigh, never below the knee. Straight leg raise is painless.",
+   "exam": "Resistance to ASIS compression on one side; limited abduction suggests tight adductors",
+   "omt": "SI articulation or decompression, with sacral rocking as another option; retest afterward",
+   "lecture": "GI45",
+   "lectures": [
+    "GI45",
+    "GI19"
+   ],
+   "id": "c45"
+  }
+ ]
+}

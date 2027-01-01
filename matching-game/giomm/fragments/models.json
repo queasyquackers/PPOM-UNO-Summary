@@ -1,0 +1,70 @@
+{
+  "models": [
+    {
+      "name": "Biomechanical",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2",
+        "GI17",
+        "GI26",
+        "GI44"
+      ],
+      "dizzy": "Neck, temporal bones, feet and ankles: better position signals and range of motion",
+      "headache": "Tight neck muscles pressing on nerves or pulling the dura, forward head posture, jaw and sacrum",
+      "ear": "OA, cranial base, temporal bone, OM suture and SCM: the structures that affect the eustachian tube",
+      "gut": "The container: spine, ribs, pelvis and hips first, then diaphragm, pelvic floor and posterior wall"
+    },
+    {
+      "name": "Respiratory-circulatory",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2",
+        "GI17",
+        "GI26",
+        "GI44"
+      ],
+      "dizzy": "Drain the head and neck, and protect the vertebrobasilar supply",
+      "headache": "Dome the diaphragm, open the thoracic inlet, drain the venous sinuses",
+      "ear": "Thoracic inlet, diaphragm and gentle thoracic pump for lymph",
+      "gut": "Lymph from the outlet backward: inlet and breathing, then crura and mesenteric roots, then pumps"
+    },
+    {
+      "name": "Neurologic",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2",
+        "GI17",
+        "GI26",
+        "GI44"
+      ],
+      "dizzy": "Support central compensation: exercise and sharper inputs, sedatives only briefly",
+      "headache": "Calm T1-T5; free the vagus at the skull base, and the sacrum",
+      "ear": "The boggy T1-T4 viscerosomatic reflex",
+      "gut": "Facilitated segments: T5-T9, T10-T12 or T12-L2, matched to the organ"
+    },
+    {
+      "name": "Metabolic-energy",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2",
+        "GI17",
+        "GI26"
+      ],
+      "dizzy": "Make posture cheaper: level sacral base and muscle tone; look for drugs that harm the ear",
+      "headache": "Nutrition and immune support, so the body spends less to keep going",
+      "ear": "Amoxicillin to help fight infection, and plenty of fluids"
+    },
+    {
+      "name": "Behavioral",
+      "lecture": "GI2",
+      "lectures": [
+        "GI2",
+        "GI17",
+        "GI26"
+      ],
+      "dizzy": "Keep moving, since sedentary patients do worse; psychological support and self-treatment at home",
+      "headache": "Headache log, trigger avoidance, laptop stand, less stress",
+      "ear": "A smoke-free home"
+    }
+  ]
+}

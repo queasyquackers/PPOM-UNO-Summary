@@ -1,0 +1,230 @@
+{
+  "nerves": [
+    {
+      "name": "CN I (olfactory)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI43"
+      ],
+      "exit": "Many fine roots through the holes of the cribriform plate; the ethmoid sits in a notch of the frontal bone",
+      "deficit": "Loss of smell: swelling chokes the roots, or a violent blow shears them",
+      "treat": "Drain the swollen plate and nose; frontal external rotation widens the notch. A sheared nerve did not recover"
+    },
+    {
+      "name": "CN II (optic)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "exit": "Through the chiasm and back to the occipital cortex",
+      "deficit": "Reduced acuity when the two orbits are very unequal, because the brain must fuse two images",
+      "treat": "Orbital symmetry; rarely restores lost sight, but glasses prescriptions have changed"
+    },
+    {
+      "name": "CN III & IV (oculomotor & trochlear)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "exit": "Over the smooth free border of the tent, along the cavernous sinus, then the superior orbital fissure",
+      "deficit": "Eye movement trouble other than weak outward gaze; less exposed than their neighbor that runs under a ligament"
+    },
+    {
+      "name": "CN VI (abducens)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI19"
+      ],
+      "exit": "UNDER the petrosphenoid ligament, a tight band of the tent, before the cavernous sinus",
+      "deficit": "The eye drifts inward and cannot look fully outward",
+      "treat": "Temporal bone and tentorial tension, to free the nerve trapped beneath a ligament; venous sinus drainage may also slacken its dural sleeve"
+    },
+    {
+      "name": "Trigeminal ganglion (CN V)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "exit": "Sits in Meckel's cave, a dural pouch on the front of the petrous temporal bone, fused to its capsule",
+      "deficit": "Strain here can start or worsen facial pain, and it lies upstream of every division, like an arm in a bunched, tight sleeve",
+      "treat": "Temporal bone and tentorium, which pull on the dural pouch around it"
+    },
+    {
+      "name": "V1 (ophthalmic division)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI17"
+      ],
+      "exit": "Superior orbital fissure to the supraorbital foramen; sensory only",
+      "deficit": "Irritation here is the main source in migraine and cluster; zoster favors it too"
+    },
+    {
+      "name": "V2 (maxillary division)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "exit": "Foramen rotundum, a sharp turn outward, a groove in the orbital floor, then the infraorbital foramen",
+      "deficit": "Severe cheek and upper-jaw pain: the usual branch in mechanical facial neuralgia",
+      "treat": "The palatine first, then the upper jaw bone and temporal bone; the palatine takes up and gives its slack"
+    },
+    {
+      "name": "V3 (mandibular division)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI27"
+      ],
+      "exit": "Foramen ovale to the inner surface of the lower jaw",
+      "deficit": "Weak chewing muscles: the only branch of its nerve that carries motor fibers"
+    },
+    {
+      "name": "CN VII (facial)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI17"
+      ],
+      "exit": "In at the internal acoustic meatus, through a long canal packed with veins, out at the stylomastoid foramen",
+      "deficit": "One side of the face goes weak after an ear or upper respiratory infection",
+      "treat": "Open the drainage: OA, upper neck, SCM, anterior cervical fascia; then temporal bone motion as the pump"
+    },
+    {
+      "name": "CN VIII, vestibular part",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI2"
+      ],
+      "exit": "Internal acoustic meatus; its end organ sits in the petrous temporal bone beside a fluid overflow sac",
+      "deficit": "Dizziness when the right and left signals disagree, as when one temporal bone moves and the other is stuck",
+      "treat": "Symmetry and motion of both temporal bones, plus OA, C2 and C3; recheck before the patient stands"
+    },
+    {
+      "name": "CN VIII, cochlear part",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1"
+      ],
+      "deficit": "Ringing in the ears, or hearing loss",
+      "treat": "Temporal bone work may ease the ringing but will not reverse deafness"
+    },
+    {
+      "name": "CN IX (glossopharyngeal)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18"
+      ],
+      "exit": "Jugular foramen; motor to just one pharyngeal muscle, the stylopharyngeus",
+      "deficit": "Difficulty swallowing, sometimes speech trouble; in a baby, suck and swallow do not work together",
+      "treat": "OM suture and condyle, plus the anterior cervical fascia, whose strain can mimic its swallowing trouble"
+    },
+    {
+      "name": "CN X (vagus), adult",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI17",
+        "GI44"
+      ],
+      "exit": "Jugular foramen, with its two sensory ganglia in and just below it; sensory fibers enter the cord at C2",
+      "deficit": "Nausea, vomiting, asthma or a slow heart rate in a grown patient",
+      "treat": "OM suture, OA and C1-C3 as one unit, to settle gut, lung and heart reflexes",
+      "avoid": {
+        "exit": [
+          "CN X (vagus), newborn"
+        ],
+        "deficit": [
+          "CN X (vagus), newborn"
+        ],
+        "treat": [
+          "CN X (vagus), newborn"
+        ]
+      }
+    },
+    {
+      "name": "CN X (vagus), newborn",
+      "lecture": "GI18",
+      "lectures": [
+        "GI18",
+        "GI1",
+        "GI44"
+      ],
+      "exit": "Jugular foramen strained by delivery; carries gut fibers and motor to most of the pharynx",
+      "deficit": "A baby who spits up, gags easily and is gassy and colicky",
+      "treat": "Cranial base and craniocervical junction, along with the diaphragm; also advise against overfeeding",
+      "avoid": {
+        "exit": [
+          "CN X (vagus), adult"
+        ],
+        "deficit": [
+          "CN X (vagus), adult"
+        ],
+        "treat": [
+          "CN X (vagus), adult"
+        ]
+      }
+    },
+    {
+      "name": "CN XI (accessory)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18",
+        "GI27"
+      ],
+      "exit": "Jugular foramen, then down to the neck and shoulder muscles",
+      "deficit": "Head held to one side from a tight SCM or trapezius; a baby feeds better at one breast",
+      "treat": "OA and OM suture rather than the tight muscle itself, which is only doing what it is told"
+    },
+    {
+      "name": "CN XII (hypoglossal)",
+      "lecture": "GI1",
+      "lectures": [
+        "GI1",
+        "GI18"
+      ],
+      "exit": "Its own canal beside the condyles; in newborns this is a cartilage gap between two unfused parts of the occiput",
+      "deficit": "Weak, chomping suck with a stiff or thrusting tongue; uncommon once the bone is fused",
+      "treat": "Release of the newborn's occipital condyles; the suck can improve while you hold"
+    },
+    {
+      "name": "Greater & lesser occipital nerves",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17",
+        "GI19"
+      ],
+      "exit": "Up past the small suboccipital muscles, then pierce the scalp at the back of the head",
+      "deficit": "Pain over the back of the scalp when tight muscle squeezes them",
+      "treat": "Soften the suboccipital muscles and scalp they pass through"
+    },
+    {
+      "name": "C1-C3 nerve roots",
+      "lecture": "GI17",
+      "lectures": [
+        "GI17",
+        "GI2"
+      ],
+      "exit": "Upper neck, then on to the same brainstem nucleus that receives facial pain",
+      "deficit": "Neck trouble felt in the forehead or orbit; poor position signals and dizziness",
+      "treat": "Upper cervical motion and muscle tone, to quiet referred head pain and sharpen position sense"
+    },
+    {
+      "name": "Pelvic splanchnic nerves (S2-S4)",
+      "lecture": "GI43",
+      "lectures": [
+        "GI43",
+        "GI17",
+        "GI19"
+      ],
+      "exit": "From the sacrum to the descending colon, sigmoid, rectum, bladder and genitalia",
+      "deficit": "Constipation, urinary or gynecologic complaints",
+      "treat": "The sacrum and SI joints: rocking, release or decompression"
+    }
+  ]
+}

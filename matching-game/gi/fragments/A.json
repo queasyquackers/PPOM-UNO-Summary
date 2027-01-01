@@ -1,0 +1,2033 @@
+{
+  "drugs": [
+    {
+      "name": "Famotidine",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Competitively blocks a Gs-coupled receptor on the parietal cell, so cAMP falls; the vagus and gastrin can still drive acid output",
+      "adverseEffects": "Few interactions; effect fades with continued use; rebound acid if stopped abruptly; needs a lower dose in renal impairment",
+      "use": "Most-used member of its class for mild reflux, twice daily; given IV in the ICU to prevent stress ulcers",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI10"
+      ]
+    },
+    {
+      "name": "Cimetidine",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Blocks histamine at the parietal cell and, unlike its classmates, also inhibits hepatic CYP enzymes and androgen action",
+      "adverseEffects": "Breast enlargement in men; bleeding with warfarin and muscle injury with statins because their levels rise",
+      "use": "Lowers acid by lowering parietal cell cAMP, but avoided in practice when the patient takes warfarin or a statin",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI10"
+      ]
+    },
+    {
+      "name": "Omeprazole (PPI)",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Prodrug whose active form bonds covalently to the H+/K+ ATPase; acid returns only when new enzyme is made, in 24-48 h",
+      "adverseEffects": "Low B12, magnesium, calcium and iron; fractures, C. difficile and pneumonia; this member blocks CYP2C19 and leaves clopidogrel inactive",
+      "use": "Taken before a meal; first choice for gastrinoma, erosive esophagitis and ulcer healing; twice daily within H. pylori regimens",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI10",
+        "GI11",
+        "GI9",
+        "GI40"
+      ]
+    },
+    {
+      "name": "Vonoprazan",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Reversibly competes with potassium at the H+/K+ ATPase, resting or active; no covalent bond, earlier onset and slow dissociation",
+      "adverseEffects": "Headache and diarrhea; still a new drug, so long-term safety is less certain",
+      "use": "Erosive and (since 2024) non-erosive reflux disease; paired with amoxicillin as an alternative H. pylori regimen",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI10",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Aluminum hydroxide",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Neutralizes acid already in the lumen without changing secretion; its trivalent cation chelates tetracyclines and fluoroquinolones",
+      "adverseEffects": "Of the plain antacid salts, the one with constipation plus build-up of a trivalent metal in renal impairment",
+      "use": "Combined with a laxative antacid in one product so that their opposite bowel effects cancel out",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Magnesium hydroxide",
+      "groups": [
+        "Acid & ulcer",
+        "Constipation & IBS"
+      ],
+      "mechanism": "Poorly absorbed salt: neutralizes gastric acid, and at higher doses its divalent cation holds water in the bowel by osmosis",
+      "adverseEffects": "Diarrhea; in renal failure the cation builds up; worsens weakness in myasthenia gravis",
+      "use": "Antacid that also gives a high-volume stool within a few hours; avoid in kidney disease and neuromuscular disease",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Calcium carbonate",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Chewable salt that neutralizes luminal acid; its absorbed cation also supplies bone mineral",
+      "adverseEffects": "Constipation, plus polyuria and confusion if enough of its cation is absorbed",
+      "use": "Brief heartburn relief that doubles as a supplement in osteoporosis; the children's version of a popular stomach product",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Sodium bicarbonate",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Effervescent base: reacts with HCl in the lumen to release CO2, and the excess base is absorbed into blood",
+      "adverseEffects": "Gas and belching, metabolic alkalosis, and a rise in blood pressure from the absorbed cation",
+      "use": "Fizzy quick relief of acid symptoms; a poor choice in a patient with hypertension",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Sucralfate",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Sugar-aluminum polymer that turns viscous and coats the ulcer crater; barely changes gastric pH and is not absorbed",
+      "adverseEffects": "Constipation; binds tetracyclines and fluoroquinolones; avoid in renal failure because of its metal content",
+      "use": "Mucosal protection suitable in pregnancy and for stress ulcer prophylaxis; taken 3-4 times a day with an acid suppressant",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Misoprostol",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "PGE1 analog that restores gastric mucus and bicarbonate and lowers parietal cell cAMP",
+      "adverseEffects": "Cramping and diarrhea; uterine contractions, so a pregnancy test comes first",
+      "use": "Prevents gastric ulcers in a patient who must stay on long-term NSAIDs; used with mifepristone for medication abortion",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Bismuth subsalicylate",
+      "groups": [
+        "Acid & ulcer",
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Coats ulcers, binds bacterial toxins and kills microbes, while its absorbed anion lowers prostaglandin synthesis and secretion",
+      "adverseEffects": "Harmless black stool and tongue from a sulfide salt; ringing in the ears with excess; avoid in febrile children and aspirin allergy",
+      "use": "Traveler's diarrhea and mild nonspecific diarrhea; four times daily in the first-line quadruple H. pylori regimen",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI46",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Nonselective NSAIDs (ibuprofen)",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Block COX-1 and COX-2: less pain and fever, but also less gastric mucus, bicarbonate and mucosal blood flow",
+      "adverseEffects": "Gastric and duodenal ulcers; afferent arteriole constriction with a falling GFR",
+      "use": "Pain and inflammation; pair with a proton pump inhibitor or PGE1 analog if long-term use cannot be avoided",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Celecoxib",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Spares the constitutive COX isoform in stomach and platelets, so platelet aggregation goes unopposed",
+      "adverseEffects": "Thrombosis, MI and higher blood pressure (boxed warning); ask about sulfa allergy",
+      "use": "Inflammatory pain in a patient at ulcer risk; avoid after MI, CABG or with heart failure",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Clarithromycin",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Binds the 50S subunit and blocks translocation; resistance by methylation of 23S rRNA",
+      "adverseEffects": "Strong CYP3A4 inhibition: statin levels rise and muscle is injured",
+      "use": "Dropped from empiric H. pylori therapy because resistance passed 20%; used only when susceptibility is proven",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Amoxicillin",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Inhibits transpeptidase so peptidoglycan is not cross-linked; useless against organisms without a cell wall",
+      "adverseEffects": "Anaphylaxis, and interstitial nephritis when it acts as a hapten in the kidney",
+      "use": "H. pylori partner for vonoprazan or for rifabutin; replaced by tetracycline in penicillin allergy",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Metronidazole",
+      "groups": [
+        "Acid & ulcer",
+        "IBD"
+      ],
+      "mechanism": "Nitro group is reduced inside anaerobes to free radicals that damage DNA",
+      "adverseEffects": "Metallic taste; flushing, vomiting and tachycardia after alcohol; raises the effect of warfarin",
+      "use": "Part of bismuth quadruple therapy; also abscess, pouchitis or infected fistula in inflammatory bowel disease",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI11",
+        "GI39"
+      ]
+    },
+    {
+      "name": "Tetracycline",
+      "groups": [
+        "Acid & ulcer"
+      ],
+      "mechanism": "Blocks aminoacyl-tRNA at the 30S subunit, stopping elongation; resistance by efflux or reduced uptake",
+      "adverseEffects": "Severe sunburn, permanent tooth staining in children; outdated stock injures the proximal tubule",
+      "use": "H. pylori quadruple component for which doxycycline must not be substituted; not for children or pregnancy",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Oral vancomycin",
+      "groups": [
+        "Motility & diarrhea"
+      ],
+      "adverseEffects": "Little systemic effect by this route because it is not absorbed; the flushing reaction follows only rapid IV infusion",
+      "use": "Now preferred over metronidazole for toxin-positive colitis after clindamycin",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Ondansetron",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Blocks an ionotropic serotonin receptor on vagal afferents and in the chemoreceptor trigger zone; the short-acting prototype of its class",
+      "adverseEffects": "Headache, constipation and dizziness, without parkinsonism; serotonin syndrome possible with an SSRI",
+      "use": "Default for gastroenteritis, postoperative or chemotherapy vomiting; has been used in pregnancy when first-line treatment fails",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI40"
+      ]
+    },
+    {
+      "name": "Granisetron",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "5-HT3 blocker that can be absorbed through skin, avoiding first-pass metabolism",
+      "use": "Transdermal patch for chemotherapy vomiting in a patient who cannot keep up with tablets",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Dolasetron",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Blocks 5-HT3 receptors but also cardiac potassium channels, so repolarization is delayed",
+      "adverseEffects": "The most QT prolongation of its class at higher doses, with a risk of torsades",
+      "use": "Serotonin-blocking antiemetic to avoid in a patient with a long QT",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Palonosetron",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "IV 5-HT3 blocker with a half-life of about 40 hours",
+      "use": "One pre-chemotherapy infusion to prevent vomiting that begins the next day; follow-up doses may not be needed",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Metoclopramide",
+      "groups": [
+        "Antiemetics",
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Blocks presynaptic D2 receptors in the gut, releasing acetylcholine; weak 5-HT4 agonist; also acts in the trigger zone",
+      "adverseEffects": "Acute dystonia, parkinsonism, tardive dyskinesia beyond 12 weeks, high prolactin",
+      "use": "First drug for slow gastric emptying in long-standing diabetes; helps pass a feeding tube beyond the pylorus",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Domperidone",
+      "groups": [
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Peripheral D2 blocker that does not cross the blood-brain barrier; raises enteric acetylcholine",
+      "adverseEffects": "Few movement effects because it stays out of the brain",
+      "use": "Gastroparesis, but available in the US only through an investigational protocol",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Prochlorperazine",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Phenothiazine that blocks D2 in the trigger zone, and also in the mesolimbic and nigrostriatal pathways",
+      "adverseEffects": "Bradykinesia, cogwheel rigidity and raised prolactin; avoid in Parkinson disease and dementia-related psychosis",
+      "use": "Older antiemetic largely displaced by serotonin blockers; still favored when vomiting comes with migraine",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Promethazine",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Blocks H1, muscarinic, D2 and alpha-1 receptors together",
+      "adverseEffects": "Marked sedation, dry mouth, and a fall in blood pressure on standing in older adults",
+      "use": "General nausea when sedation is acceptable; avoid in older adults who are prone to falls",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Droperidol",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Injectable D2 blocker that also blocks cardiac potassium channels",
+      "adverseEffects": "Heavy sedation plus QT prolongation",
+      "use": "IM or IV dopamine-blocking antiemetic; check an ECG first",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Olanzapine",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Atypical antipsychotic: blocks 5-HT2A more than D2, plus 5-HT2C, 5-HT3, H1 and M3",
+      "adverseEffects": "Weight gain; raised glucose and lipids with long use",
+      "use": "Added when chemotherapy vomiting is refractory to the standard three-drug regimen",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Aprepitant",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Blocks the substance P receptor in the brainstem; its IV prodrug form is also available",
+      "adverseEffects": "Inhibits CYP3A4, so levels of other cancer drugs rise",
+      "use": "Third drug with a 5-HT3 blocker and dexamethasone for highly emetogenic chemotherapy",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Rolapitant",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "NK1 blocker with a half-life near 180 hours",
+      "adverseEffects": "Unlike its classmates it does not inhibit CYP3A4",
+      "use": "Covers about a week of delayed vomiting in a patient whose other drugs depend on CYP3A4",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Dronabinol / nabilone",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Gi-coupled CB1 agonists on the presynaptic terminal, reducing transmitter release as the retrograde signal does",
+      "adverseEffects": "Red eyes, reflex tachycardia, low blood pressure, euphoria or anxiety",
+      "use": "Nausea plus weight loss in cancer or AIDS, because appetite also rises",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Dimenhydrinate",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "First-generation antihistamine that enters the brain and blocks vestibular H1 and muscarinic receptors",
+      "adverseEffects": "Drowsiness that makes driving unsafe; dry mouth and weight gain",
+      "use": "Tablet taken before a boat or car trip",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Meclizine",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Mildest H1 and muscarinic block among the vestibular antiemetics",
+      "adverseEffects": "Fewest adverse effects of the older antihistamines",
+      "use": "Spinning sensation (vertigo), more than travel sickness",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Doxylamine + vitamin B6",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "An older H1 blocker combined with a cofactor whose metabolites may add antiemetic action",
+      "use": "First drug treatment for first-trimester vomiting once crackers and dry foods are not enough",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Scopolamine",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Mainly blocks muscarinic receptors in the vestibular pathway, with little effect on H1",
+      "adverseEffects": "Dry mouth, blurred vision, urinary retention; avoid with a large prostate or narrow-angle glaucoma",
+      "use": "Patch behind the ear changed every 3 days, for a cruise",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ],
+      "avoid": {
+        "adverseEffects": [
+          "Dicyclomine / hyoscyamine"
+        ]
+      }
+    },
+    {
+      "name": "Lorazepam (benzodiazepines)",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Raises the frequency of GABA-A chloride channel opening and needs GABA present",
+      "adverseEffects": "Drowsiness, anterograde amnesia, dependence; rebound anxiety and seizures on stopping",
+      "use": "One tablet for a patient who vomits at the sight of the infusion room",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Dexamethasone",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Nuclear receptor agonist that raises lipocortin, which inhibits phospholipase A2 and stops all eicosanoids",
+      "adverseEffects": "One dose per cycle is safe; about 14 days brings bone loss, hyperglycemia and adrenal suppression",
+      "use": "Adjunct that boosts serotonin and NK1 blockers before chemotherapy",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Phosphorated carbohydrate solution",
+      "groups": [
+        "Antiemetics"
+      ],
+      "mechanism": "Concentrated sugar that calms smooth muscle contraction locally in the gut wall",
+      "adverseEffects": "Raises glucose in diabetes; dangerous in hereditary fructose intolerance",
+      "use": "Over-the-counter liquid that parents buy for a vomiting child",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Mirtazapine",
+      "groups": [
+        "Antiemetics"
+      ],
+      "adverseEffects": "Excessive weight gain, which the patient must accept beforehand",
+      "use": "Very low dose at night for functional dyspepsia with bothersome nausea and weight loss",
+      "lecture": "GI40",
+      "lectures": [
+        "GI40"
+      ],
+      "avoid": {
+        "adverseEffects": [
+          "Olanzapine"
+        ]
+      }
+    },
+    {
+      "name": "Pancrelipase",
+      "groups": [
+        "Pancreas & bile"
+      ],
+      "mechanism": "Enteric-coated porcine enzymes that digest fat, starch and protein in the duodenum",
+      "adverseEffects": "Abdominal pain; its purine load raises uric acid and can provoke gout",
+      "use": "Greasy stools and weight loss in cystic fibrosis or after pancreatic resection; taken with every meal and snack",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Ursodiol",
+      "groups": [
+        "Pancreas & bile"
+      ],
+      "mechanism": "Lowers hepatic cholesterol secretion, so bile is less saturated; also stabilizes hepatocytes",
+      "adverseEffects": "Diarrhea; stones return when it is stopped",
+      "use": "Small cholesterol stones in a nonsurgical patient, prevention during rapid weight loss, and early primary biliary cholangitis",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI21",
+        "GI22"
+      ]
+    },
+    {
+      "name": "Obeticholic acid",
+      "groups": [
+        "Pancreas & bile"
+      ],
+      "mechanism": "FXR agonist that inhibits cholesterol 7 alpha-hydroxylase, so fewer bile acids are made",
+      "adverseEffects": "Itching; liver decompensation at high dose or in advanced cirrhosis",
+      "use": "Was added in primary biliary cholangitis to cut bile acid synthesis; no longer marketed in the US since 2025",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    },
+    {
+      "name": "Resmetirom",
+      "groups": [
+        "Pancreas & bile"
+      ],
+      "mechanism": "Liver-directed thyroid hormone receptor beta agonist: more fatty acid oxidation and more bile acid made",
+      "adverseEffects": "Gallstones and GI upset; level rises with CYP2C8 inhibitors, so a fibrate such as gemfibrozil is a problem",
+      "use": "First approved drug (2024) for fatty liver with inflammation",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Thiazolidinediones (pioglitazone)",
+      "groups": [
+        "Pancreas & bile"
+      ],
+      "mechanism": "Insulin sensitizers that act on PPAR-gamma in adipose tissue",
+      "adverseEffects": "Weight gain, edema and heart failure",
+      "use": "Diabetes drug class that improves histology in steatohepatitis but is a poor fit with heart failure",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23"
+      ]
+    },
+    {
+      "name": "Sulfasalazine",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "5-ASA joined by an azo bond to a sulfonamide; colonic bacteria split the bond to release both",
+      "adverseEffects": "Reversible low sperm count, folate malabsorption, rash or SJS, and hemolysis in G6PD deficiency",
+      "use": "Oral colitis drug given with folic acid; loses effect when antibiotics clear the colonic bacteria",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Mesalamine",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Works topically on the colonic lining: lowers prostaglandins, leukotrienes and NF-kappa-B without suppressing immunity",
+      "adverseEffects": "Generally well tolerated; may inhibit TPMT and so raise thiopurine toxicity",
+      "use": "Suppository or enema is first choice for mild ulcerative colitis limited to the rectum",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Budesonide",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Glucocorticoid released at a set intestinal pH; hepatic CYP3A4 removes most of it, leaving 10-20% bioavailability",
+      "adverseEffects": "Fewer systemic steroid effects than others in its class because of first-pass loss",
+      "use": "First choice for mild Crohn disease of the ileum and proximal colon; also topical therapy for eosinophilic esophagitis",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39",
+        "GI10"
+      ]
+    },
+    {
+      "name": "Prednisone",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Inactive until 11-beta-HSD1 converts it; the product then sheds HSP90 from its receptor and changes transcription",
+      "adverseEffects": "Hyperglycemia, osteoporosis, mood change, hip osteonecrosis, potassium loss",
+      "use": "Start high, then taper: brings a flare into remission but is not used to maintain it",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Azathioprine / mercaptopurine",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Converted by HGPRT to a false purine nucleotide that enters DNA and arrests cells in S phase; cleared by TPMT and xanthine oxidase",
+      "adverseEffects": "Marrow suppression, worse with allopurinol; pancreatitis; hepatosplenic T-cell lymphoma",
+      "use": "Slow steroid-sparing drug (up to 12 weeks) that also limits antibodies against a biologic",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Methotrexate",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Folate analog trapped in cells as polyglutamates; at low dose it raises extracellular adenosine",
+      "adverseEffects": "Mouth ulcers, liver, lung and marrow injury; fetal death",
+      "use": "Once-weekly injection for Crohn disease when thiopurines are not tolerated, with daily folic acid",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Cyclosporine",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Binds cyclophilin and inhibits calcineurin; NFAT stays phosphorylated and IL-2 is not transcribed",
+      "adverseEffects": "Kidney injury, hypertension, tremor, gum overgrowth, excess hair",
+      "use": "IV bridge of 3-5 days for severe ulcerative colitis that has failed IV steroids",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Infliximab",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Chimeric antibody that binds soluble and membrane TNF and triggers complement and ADCC",
+      "adverseEffects": "Most likely of its class to provoke anti-drug antibodies and infusion reactions; reactivates latent TB",
+      "use": "IV induction with effect in about 2 weeks; rescue for hospitalized steroid-refractory ulcerative colitis",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Adalimumab",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Fully human IgG antibody against TNF, with an intact Fc portion",
+      "adverseEffects": "Latent TB and HBV reactivation, worse heart failure; anti-drug antibodies can form even though no mouse sequence is present",
+      "use": "Anti-TNF that patients inject themselves every 2 weeks for either type of inflammatory bowel disease",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Certolizumab",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "TNF-binding antibody fragment without an Fc portion, so no complement or ADCC",
+      "use": "Anti-TNF agent used for Crohn disease but not ulcerative colitis",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Vedolizumab",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Blocks alpha-4 beta-7 integrin from binding MAdCAM-1, so T cells cannot enter gut tissue",
+      "adverseEffects": "Headache, joint pain, nasopharyngitis; no rise in serious infection or malignancy",
+      "use": "Preferred biologic in an older patient with past lymphoma or recent pneumonia",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Natalizumab",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Binds the alpha-4 chain itself, so lymphocytes are kept out of brain as well as gut",
+      "adverseEffects": "JC virus reactivation in the brain",
+      "use": "Multiple sclerosis antibody once used in bowel disease, now replaced by a gut-specific one",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Ustekinumab",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Antibody to the p40 subunit, neutralizing IL-12 and IL-23 together",
+      "use": "Cytokine antibody for both bowel diseases; not currently recommended in pregnancy because data are limited",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Risankizumab / mirikizumab",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Antibodies to the p19 subunit: IL-23 alone is blocked, so Th17 cells are not maintained",
+      "use": "Interleukin-targeted biologics that may be continued in pregnancy",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "JAK inhibitors (tofacitinib, upadacitinib)",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Oral drugs that stop STAT phosphorylation downstream of cytokine receptors",
+      "adverseEffects": "Thrombosis, MI, stroke and higher all-cause mortality; GI perforation; raised lipids",
+      "use": "Tablet for disease that failed anti-TNF therapy; never combined with a biologic",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "S1P modulators (ozanimod, etrasimod)",
+      "groups": [
+        "IBD"
+      ],
+      "mechanism": "Receptor on lymphocytes is internalized and degraded, trapping them in lymph nodes",
+      "adverseEffects": "Slow heart rate and AV block with the first dose; macular edema",
+      "use": "Oral therapy for ulcerative colitis; avoid after recent MI, stroke or with high-grade AV block",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Erythromycin",
+      "groups": [
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Motilin receptor agonist that triggers phase III of the migrating motor complex",
+      "adverseEffects": "QT prolongation and strong CYP3A4 inhibition; effect fades after about 4 weeks",
+      "use": "Gastroparesis after dopamine blockers fail; helps clear a gastric bezoar",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Neostigmine",
+      "groups": [
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Cholinesterase inhibitor, so acetylcholine builds up at every muscarinic synapse",
+      "adverseEffects": "Severe bradycardia; keep atropine at the bedside",
+      "use": "Hospitalized patient with a massively dilated colon and no mechanical obstruction",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Bethanechol",
+      "groups": [
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Direct M3 agonist that gives uncoordinated contraction with little propulsion",
+      "adverseEffects": "Sweating, tearing, miosis, diarrhea and urinary frequency",
+      "use": "Prokinetic that is rarely chosen because of its many cholinergic effects",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Loperamide",
+      "groups": [
+        "Motility & diarrhea",
+        "Constipation & IBS"
+      ],
+      "mechanism": "Gut mu agonist kept out of the brain by P-glycoprotein; bioavailability under 1%",
+      "adverseEffects": "QT prolongation and cardiac arrest in massive overdose; avoid under age 2",
+      "use": "Over-the-counter first choice for diarrhea-predominant IBS; not with fever or bloody stool",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI40"
+      ]
+    },
+    {
+      "name": "Diphenoxylate-atropine",
+      "groups": [
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Well-absorbed meperidine relative whose metabolite is less lipid soluble; a second drug is added to deter abuse",
+      "adverseEffects": "Dry mouth and flushing if many tablets are taken; coma and death in children under 6",
+      "use": "Controlled-substance (C-V) antidiarrheal tablet",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Cholestyramine",
+      "groups": [
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Positively charged, nonabsorbed polymer that trades chloride for bile acids",
+      "adverseEffects": "Bloating, constipation; binds other drugs, so separate them by 4 hours",
+      "use": "Watery diarrhea in Crohn disease of the ileum, or after colectomy or abdominal radiation",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Octreotide",
+      "groups": [
+        "Motility & diarrhea"
+      ],
+      "mechanism": "Long-acting somatostatin analog that shuts off gut hormone release and constricts splanchnic vessels",
+      "adverseEffects": "Gallstones, steatorrhea, glucose changes and low B12 with long use",
+      "use": "Secretory diarrhea from a neuroendocrine tumor; also acute variceal bleeding",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI33"
+      ]
+    },
+    {
+      "name": "Eluxadoline",
+      "groups": [
+        "Motility & diarrhea",
+        "Constipation & IBS"
+      ],
+      "mechanism": "Mu and kappa opioid agonist plus delta antagonist, which limits constipation",
+      "adverseEffects": "Sphincter of Oddi spasm and pancreatitis; avoid with more than 3 alcoholic drinks a day",
+      "use": "Adult with severe diarrhea-predominant IBS, refractory to other agents, who has no biliary disease or alcohol use",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Alosetron",
+      "groups": [
+        "Motility & diarrhea",
+        "Constipation & IBS"
+      ],
+      "mechanism": "Blocks 5-HT3 channels in the gut: less visceral pain, slower transit and less secretion",
+      "adverseEffects": "Ischemic colitis without warning; stop at once if constipation develops",
+      "use": "Women with severe diarrhea-predominant IBS for 6 months or more who have failed everything else",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Rifaximin",
+      "groups": [
+        "Motility & diarrhea",
+        "Constipation & IBS"
+      ],
+      "mechanism": "Nonabsorbed broad-spectrum antibiotic that inhibits bacterial DNA-dependent RNA polymerase",
+      "use": "Two-week course for bloating and diarrhea in IBS, repeated every 3-4 months if it helps",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Psyllium",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Soluble, nonfermentable fiber that forms a gel and bulks the stool",
+      "adverseEffects": "Bowel obstruction if taken without enough fluid or by a bedridden patient",
+      "use": "First step for occasional constipation; safe daily with no dependency",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI40"
+      ]
+    },
+    {
+      "name": "Docusate",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Surfactant that lowers surface tension so water and fat penetrate the stool",
+      "use": "Softens stool over 2-3 days without stimulating contraction",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Mineral oil (heavy)",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Nondigestible emollient that coats and lubricates the stool",
+      "adverseEffects": "Pneumonitis if aspirated; loss of vitamins A, D, E and K with long use",
+      "use": "Softener taken only while upright",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Polyethylene glycol (PEG 3350)",
+      "groups": [
+        "Constipation & IBS",
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Large polymer, neither absorbed nor fermented, that holds water in the lumen; isotonic when given with electrolytes",
+      "adverseEffects": "Large volume to drink; contraindicated with obstruction, absent bowel sounds or an unprotected airway",
+      "use": "First-line osmotic laxative for constipation; in large volume, clears intact drug packets or sustained-release pills",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI51",
+        "GI40"
+      ]
+    },
+    {
+      "name": "Lactulose",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Sugar that colonic bacteria ferment to acid; the lower pH traps ammonia as NH4+",
+      "use": "Osmotic laxative chosen for a confused patient with cirrhosis",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Sorbitol",
+      "groups": [
+        "Constipation & IBS",
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Sugar alcohol that draws in water directly, without first needing fermentation",
+      "adverseEffects": "Severe electrolyte disturbance if repeated with each charcoal dose",
+      "use": "One dose mixed with charcoal as a cathartic",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI51"
+      ]
+    },
+    {
+      "name": "Sodium phosphates (oral)",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Saline laxative: poorly absorbed anions draw in water and empty the bowel within hours",
+      "adverseEffects": "Tubular mineral deposits with lasting kidney injury, especially in older patients on an ACE inhibitor",
+      "use": "Colonoscopy preparation to avoid in chronic kidney disease or volume depletion",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Glycerin suppository",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Hygroscopic, lubricating and mildly irritating where it is placed",
+      "adverseEffects": "Local rectal burning",
+      "use": "Bowel movement within 15-30 minutes; suitable from infancy to old age",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Senna / bisacodyl",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Irritate enterocytes and enteric neurons, increasing peristalsis and fluid secretion",
+      "adverseEffects": "Cramps; with regular use the colon stops moving without the drug",
+      "use": "Temporary relief, overnight; can be added when an osmotic laxative alone is not enough",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Methylnaltrexone",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Quaternary ammonium mu antagonist; its permanent charge keeps it out of the brain",
+      "use": "Subcutaneous option for constipation in a palliative care patient on opioids; analgesia is preserved",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Naloxegol / naldemedine",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Oral peripheral mu antagonists metabolized by CYP3A4",
+      "adverseEffects": "Contraindicated with strong CYP3A4 inhibitors",
+      "use": "Oral choice for opioid-related constipation in noncancer pain, provided the patient takes no azole antifungal",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Alvimopan",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Gut mu receptor blocker with restricted, hospital-only access",
+      "adverseEffects": "Trend toward myocardial infarction with longer use, so no more than 15 doses",
+      "use": "Speeds return of bowel function after surgery",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Linaclotide / plecanatide",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Uroguanylin agonists: guanylate cyclase C raises cGMP, which opens CFTR and inhibits NHE3",
+      "adverseEffects": "Diarrhea; severe dehydration in young children, so contraindicated under age 2",
+      "use": "First secretagogue for constipation-predominant IBS in adults when PEG fails",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Lubiprostone",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Prostanoid that activates apical EP4; cAMP and protein kinase A then open CFTR",
+      "adverseEffects": "Shortness of breath that clears within a few hours; nausea",
+      "use": "Constipation-predominant IBS in women; also constipation from opioids",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Tenapanor",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Blocks the apical sodium-hydrogen exchanger NHE3, so sodium and water stay in the lumen",
+      "adverseEffects": "Diarrhea, distension, gas",
+      "use": "Adult constipation-predominant IBS: retains dietary sodium in the gut and does not force secretion",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Prucalopride",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Selective 5-HT4 agonist on presynaptic terminals, increasing acetylcholine release",
+      "adverseEffects": "Suicidal ideation, headache, diarrhea; no cardiovascular signal",
+      "use": "Once-daily drug for chronic idiopathic constipation, not IBS; reduce the dose in renal impairment",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Dicyclomine / hyoscyamine",
+      "groups": [
+        "Constipation & IBS",
+        "Acid & ulcer"
+      ],
+      "mechanism": "Block M3 receptors on gut smooth muscle; would also lower gastric acid",
+      "adverseEffects": "Dry mouth, constipation, urinary retention; avoid in narrow-angle glaucoma",
+      "use": "As-needed relief of crampy spasm in IBS; abandoned for acid reduction",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI12",
+        "GI40"
+      ]
+    },
+    {
+      "name": "Amitriptyline (low dose)",
+      "groups": [
+        "Constipation & IBS"
+      ],
+      "mechanism": "Alters central processing of visceral pain signals by blocking serotonin and norepinephrine reuptake",
+      "use": "Next step for functional dyspepsia after a PPI fails, and for overall pain in IBS, at amounts below those for depression",
+      "lecture": "GI40",
+      "lectures": [
+        "GI40",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Hemin",
+      "groups": [
+        "Metabolic"
+      ],
+      "mechanism": "Represses transcription of ALA synthase 1, speeds loss of its mRNA and blocks its entry into mitochondria",
+      "use": "IV with glucose for an attack of abdominal pain and neuropathy with high urinary porphobilinogen",
+      "lecture": "GI15",
+      "lectures": [
+        "GI15"
+      ]
+    },
+    {
+      "name": "Sodium benzoate",
+      "groups": [
+        "Metabolic"
+      ],
+      "mechanism": "Joins CoA, then glycine, to leave in urine as hippurate",
+      "use": "Removes nitrogen in a urea cycle defect by using up the smallest amino acid",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Phenylbutyrate",
+      "groups": [
+        "Metabolic"
+      ],
+      "mechanism": "Oxidized to phenylacetate, which carries glutamine out in the urine: two nitrogens per molecule",
+      "use": "Lowers ammonia in a urea cycle defect by draining the main nitrogen carrier in blood",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Oral arginine",
+      "groups": [
+        "Metabolic"
+      ],
+      "mechanism": "Regenerates ornithine and raises N-acetylglutamate, which activates CPS I",
+      "use": "Large doses with a low-protein diet when argininosuccinate cannot be split",
+      "lecture": "GI53",
+      "lectures": [
+        "GI53"
+      ]
+    },
+    {
+      "name": "Icosapent ethyl",
+      "groups": [
+        "Metabolic"
+      ],
+      "mechanism": "Purified EPA, an omega-3 fatty acid with its first double bond 3 carbons from the methyl end",
+      "use": "Add-on for triglycerides of at least 150 mg/dL with established cardiovascular disease",
+      "lecture": "GI31",
+      "lectures": [
+        "GI31"
+      ]
+    },
+    {
+      "name": "Penicillamine / trientine",
+      "groups": [
+        "Metabolic"
+      ],
+      "mechanism": "Bind copper so the kidney can excrete it",
+      "use": "Long-term treatment of a young adult with low ceruloplasmin, tremor and liver disease",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Activated charcoal (single dose)",
+      "groups": [
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Huge surface area adsorbs toxin in the gut before first absorption; does not bind alcohols, iron, lithium or caustics",
+      "adverseEffects": "Aspiration pneumonitis; hides the mucosa if endoscopy is planned",
+      "use": "Alert patient soon after swallowing a dangerous amount of a drug that adsorbs well",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Multiple-dose activated charcoal",
+      "groups": [
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Traps drug that re-enters the gut from bile or across the wall, drawing it out of blood",
+      "adverseEffects": "Small bowel obstruction from a solid black mass; lowers levels of the patient's regular medicines",
+      "use": "Theophylline, carbamazepine, phenobarbital or dapsone overdose",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Gastric lavage",
+      "groups": [
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Empties the stomach through a 36 French tube, patient intubated and head down on the left side",
+      "adverseEffects": "Esophageal perforation, aspiration, low calcium and magnesium",
+      "use": "Life-threatening ingestion within 60 minutes, such as colchicine; never after acid or alkali",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Syrup of ipecac",
+      "groups": [
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Induces vomiting",
+      "adverseEffects": "Aspiration if the patient becomes drowsy",
+      "use": "No remaining role: no longer recommended or manufactured",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "N-acetylcysteine",
+      "groups": [
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Replenishes glutathione so the reactive hepatotoxic metabolite is neutralized",
+      "use": "Best within 8 hours and up to 24, guided by a 4-hour serum level, even when the patient feels well",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Naloxone",
+      "groups": [
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Competitive mu receptor antagonist that enters the brain",
+      "use": "Tiny pupils, 5 breaths a minute and quiet bowel sounds; EMS may give it before arrival",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Flumazenil",
+      "groups": [
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Antagonist at the benzodiazepine site of the GABA-A receptor",
+      "adverseEffects": "Seizures from abrupt withdrawal in a dependent patient",
+      "use": "Reverses procedural sedation that went too deep; not for an unknown overdose",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Dantrolene",
+      "groups": [
+        "Poisoning & antidotes"
+      ],
+      "mechanism": "Acts on the ryanodine receptor to stop calcium release in skeletal muscle",
+      "use": "Rigidity and high fever after a dopamine blocker or a halogenated anesthetic, where acetaminophen fails",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29"
+      ]
+    }
+  ],
+  "bugs": [
+    {
+      "name": "Helicobacter pylori",
+      "disease": "Duodenal ulcer and antral gastritis",
+      "micro": "Curved gram-negative rod, microaerophilic and motile; splits urea into ammonia and CO2; stool antigen and labelled-carbon breath test detect active infection; some strains inject CagA by a type IV system",
+      "presentation": "38-year-old man with 6 weeks of burning mid-epigastric pain that starts 2-3 h after meals, wakes him at 1 AM and eases when he eats. No NSAID use. BP 126/78, mild epigastric tenderness, hemoglobin 13.9.",
+      "lecture": "GI11",
+      "lectures": [
+        "GI11",
+        "GI7",
+        "GI12",
+        "GI40",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Helicobacter pylori",
+      "disease": "Gastric marginal zone B-cell lymphoma",
+      "micro": "Curved gram-negative rod, microaerophilic and motile; splits urea into ammonia and CO2; stool antigen and labelled-carbon breath test detect active infection; some strains inject CagA by a type IV system",
+      "presentation": "61-year-old woman with a year of dyspepsia and 3 kg weight loss. Endoscopy: thickened, eroded antral mucosa. Biopsy: small B cells invading the gastric glands. The lesion regresses after 14 days of four oral drugs.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9",
+        "GI11"
+      ]
+    },
+    {
+      "name": "Corynebacterium diphtheriae",
+      "disease": "Membranous pharyngitis",
+      "micro": "Gram-positive rods, club-shaped and lying at angles; black colonies on tellurite, grows on Loeffler medium; phage-encoded exotoxin ADP-ribosylates EF-2",
+      "presentation": "7-year-old who recently immigrated and has had no vaccines: 4 days of sore throat, malaise and noisy breathing, T 38.3 C. A gray adherent layer covers both tonsils and extends to the soft palate.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Corynebacterium diphtheriae",
+      "disease": "Toxin-mediated heart block and neuropathy",
+      "micro": "Gram-positive rods, club-shaped and lying at angles; black colonies on tellurite, grows on Loeffler medium; phage-encoded exotoxin ADP-ribosylates EF-2",
+      "presentation": "Unvaccinated 12-year-old, 2 weeks after a severe sore throat with gray tonsillar plaques, faints. HR 36 with P waves unrelated to QRS complexes, S3, and new weakness of the palate and legs.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Streptococcus pyogenes",
+      "disease": "Exudative pharyngitis in a school-age child",
+      "micro": "Gram-positive cocci in chains; beta-hemolytic, catalase negative, bacitracin sensitive, PYR positive; rapid throat antigen test",
+      "presentation": "9-year-old in February with 2 days of sore throat and painful swallowing, T 38.9 C, no cough or runny nose. Enlarged red tonsils with white exudate, pinpoint red spots on the soft palate, swollen uvula. Vaccines current.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Human papillomavirus 6 and 11",
+      "disease": "Benign stalked growth of the soft palate",
+      "micro": "Nonenveloped circular dsDNA virus; low-risk types whose E6 and E7 proteins bind p53 and Rb weakly; does not grow in routine culture",
+      "presentation": "34-year-old man notices a painless 6 mm growth on his soft palate. It hangs on a thin stalk and has a frond-like surface. No neck nodes, weight loss or tobacco use. Excision is curative.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Human papillomavirus 16",
+      "disease": "Nonkeratinizing tonsillar carcinoma",
+      "micro": "Nonenveloped circular dsDNA virus; high-risk type whose E6 degrades p53 and E7 inactivates Rb; strong p16 staining of infected tumor cells",
+      "presentation": "52-year-old man, never a smoker, has a firm 3 cm neck node found while shaving. Exam shows asymmetry of one tonsil and no white or red mucosal patch. Biopsy: nests of basaloid cells without keratin among lymphocytes.",
+      "lecture": "GI8",
+      "lectures": [
+        "GI8"
+      ]
+    },
+    {
+      "name": "Hepatitis A virus",
+      "disease": "Self-limited hepatitis after contaminated shellfish",
+      "micro": "Nonenveloped, positive-sense ssRNA picornavirus; fecal-oral; specific IgM marks acute infection and IgG marks past infection or vaccination",
+      "presentation": "27-year-old man back from a beach holiday where he ate raw oysters a month ago: 5 days of nausea, fatigue and dark urine, then yellow sclerae. ALT 1,850, AST 1,320, INR 1.0. Well at 6 weeks.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatitis B virus",
+      "disease": "Acute infection in an adult, in the window period",
+      "micro": "Enveloped hepadnavirus with a partly double-stranded circular DNA genome; replicates through a reverse transcriptase; surface, core and e antigens",
+      "presentation": "24-year-old with a new sexual partner 3 months ago had jaundice and joint aches, now improving. ALT 420, down from 1,600. Surface antigen and surface antibody are both negative; core IgM is positive.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatitis B virus",
+      "disease": "Lifelong infection acquired at birth",
+      "micro": "Enveloped hepadnavirus with a partly double-stranded circular DNA genome; replicates through a reverse transcriptase; surface, core and e antigens",
+      "presentation": "41-year-old man born in Vietnam, whose mother had liver cancer, feels well. ALT 72. The same surface antigen was positive 2 years ago, surface antibody is negative. Biopsy: hepatocytes with smooth, pale pink cytoplasm.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21",
+        "GI23"
+      ]
+    },
+    {
+      "name": "Hepatitis B virus",
+      "disease": "Flare on an anti-TNF antibody",
+      "micro": "Enveloped hepadnavirus with a partly double-stranded circular DNA genome; replicates through a reverse transcriptase; surface, core and e antigens",
+      "presentation": "48-year-old with Crohn disease starts infliximab without screening labs. At 3 months: fatigue, icterus, ALT 980. Old records show an isolated positive core IgG; surface antigen is now positive.",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Hepatitis C virus",
+      "disease": "Silent chronic hepatitis leading to cirrhosis",
+      "micro": "Enveloped, positive-sense ssRNA flavivirus; no proofreading, so envelope proteins vary; antibody shows exposure only, viral RNA shows active infection",
+      "presentation": "58-year-old man who injected drugs in his twenties has an ALT of 88 on insurance labs. He recalls no jaundice. Platelets 118,000, nodular liver edge. Twelve weeks of tablets will probably cure him.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatitis D virus",
+      "disease": "Severe flare in a chronic surface-antigen carrier",
+      "micro": "Defective agent with circular negative-sense ssRNA that borrows the surface antigen of another pathogen for its envelope",
+      "presentation": "36-year-old who injects drugs has been surface-antigen positive for 8 years with normal enzymes. Now 1 week of jaundice and vomiting, ALT 2,400, INR 1.9; core IgM is negative.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Hepatitis E virus",
+      "disease": "Fulminant hepatitis in the third trimester",
+      "micro": "Nonenveloped, positive-sense ssRNA hepevirus; waterborne or from pigs; persists only in the immunosuppressed",
+      "presentation": "26-year-old at 32 weeks of pregnancy, back from visiting family in rural India where floods hit the well: 6 days of jaundice, now drowsy. ALT 3,100, INR 2.8, glucose 52, BP 112/70, platelets 210,000.",
+      "lecture": "GI23",
+      "lectures": [
+        "GI23",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Echinococcus granulosus",
+      "disease": "Hepatic hydatid cyst",
+      "micro": "Tapeworm (cestode); dogs are definitive hosts, sheep intermediate; serology positive; cyst fluid holds protoscolices",
+      "presentation": "44-year-old who grew up on a sheep farm with working dogs has a year of dull right upper quadrant fullness. Afebrile, bilirubin normal. CT: 9 cm liver cyst with a calcified rim and smaller cysts inside.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    },
+    {
+      "name": "Clonorchis sinensis",
+      "disease": "Bile duct cancer in a raw freshwater fish eater",
+      "micro": "Trematode with operculated eggs in stool; snail then freshwater fish as intermediate hosts; adults live in bile ducts",
+      "presentation": "66-year-old from southern China who often ate raw river fish has 5 weeks of painless jaundice, pale stools and itching. Direct bilirubin 11, ALP 640. MRCP: a narrowed common duct with dilated branches above it.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Ascaris lumbricoides",
+      "disease": "Pancreatitis from a worm in the ampulla",
+      "micro": "Large intestinal roundworm (nematode); rough-shelled eggs in stool; larvae hatch in the gut and migrate through the lungs",
+      "presentation": "10-year-old living without piped sanitation in a rural tropical village has sudden epigastric pain through to the back and vomiting. Lipase 1,900. Ultrasound: a long, moving tubular structure in the common duct, no stones.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Mumps virus",
+      "disease": "Pancreatitis with parotid swelling",
+      "micro": "Enveloped, negative-sense, nonsegmented ssRNA paramyxovirus with hemagglutinin-neuraminidase and fusion proteins; buccal swab PCR",
+      "presentation": "19-year-old college student with no childhood vaccines has 4 days of fever and swollen, tender cheeks that lift the earlobes. Now epigastric pain and vomiting, lipase 870; no alcohol, no gallstones.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20",
+        "GI24"
+      ]
+    },
+    {
+      "name": "Tropheryma whipplei",
+      "disease": "Malabsorption with migratory joint pain",
+      "micro": "Gram-positive actinomycete, hard to culture; foamy macrophages in the lamina propria are PAS positive and diastase resistant; tissue PCR",
+      "presentation": "52-year-old man with 2 years of joint pain that moves from knee to wrist, then 9 kg weight loss and greasy stools. He has a new diastolic murmur, memory loss, and rhythmic jaw movements in time with his eyes.",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "Clostridioides difficile",
+      "disease": "Colitis after clindamycin in a PPI user",
+      "micro": "Anaerobic, spore-forming gram-positive rod; toxins A and B inactivate Rho GTPases; stool toxin gene PCR or toxin immunoassay",
+      "presentation": "74-year-old woman on omeprazole finished clindamycin for a dental abscess 6 days ago. Now 10 watery stools a day, cramps, T 38.4 C, WBC 21,000. Colonoscopy: raised yellow-white plaques on the mucosa.",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI36",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Clostridioides difficile",
+      "disease": "Repeated relapse cured by donor stool",
+      "micro": "Anaerobic, spore-forming gram-positive rod; toxins A and B inactivate Rho GTPases; stool toxin gene PCR or toxin immunoassay",
+      "presentation": "68-year-old man has his third bout of watery diarrhea in 4 months. Each cleared on oral vancomycin and returned 2 weeks after it stopped. It resolves for good after stool from a healthy donor is instilled.",
+      "lecture": "GI34",
+      "lectures": [
+        "GI34"
+      ]
+    },
+    {
+      "name": "Clostridium perfringens",
+      "disease": "Gas in the gallbladder wall",
+      "micro": "Anaerobic gram-positive rod, spore-forming, nonmotile; double zone of hemolysis; alpha toxin is a lecithinase",
+      "presentation": "71-year-old man with diabetes (A1c 10.2%) has 3 days of right upper quadrant pain, T 39.1 C, BP 94/56, WBC 24,000. CT shows gas outlining the wall of a distended gallbladder; drained bile shows gram-positive rods.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Escherichia coli",
+      "disease": "Infection ascending above a bile duct stone",
+      "micro": "Gram-negative rod that ferments lactose (pink on MacConkey), indole positive, green sheen on EMB agar",
+      "presentation": "69-year-old woman with known gallstones has 1 day of shaking chills, T 39.4 C, yellow sclerae and right upper quadrant pain. WBC 22,000, bilirubin 6.2, ALP 480. Common duct 12 mm wide with a stone. Blood: gram-negative rods.",
+      "lecture": "GI22",
+      "lectures": [
+        "GI22",
+        "GI21"
+      ]
+    },
+    {
+      "name": "Escherichia coli",
+      "disease": "Infected pancreatic necrosis",
+      "micro": "Gram-negative rod that ferments lactose (pink on MacConkey), indole positive, green sheen on EMB agar",
+      "presentation": "49-year-old man, day 12 of a severe attack of epigastric pain with lipase 3,400 on admission, was improving. Now T 39.2 C, HR 124, WBC 23,000. CT: nonenhancing pancreas with gas bubbles; needle aspirate shows gram-negative rods.",
+      "lecture": "GI20",
+      "lectures": [
+        "GI20"
+      ]
+    },
+    {
+      "name": "Cytomegalovirus",
+      "disease": "Ischemic-pattern colitis from infected endothelium",
+      "micro": "Enveloped dsDNA herpesvirus; enlarged cells with a large nuclear inclusion surrounded by a clear zone; latent in monocytes; tissue PCR or immunostain",
+      "presentation": "45-year-old kidney transplant recipient has 10 days of bloody diarrhea and T 38.2 C. Stool toxin and cultures negative. Biopsy: patchy ischemic ulcers, with very large endothelial cells in the small vessels beneath.",
+      "lecture": "GI36",
+      "lectures": [
+        "GI36"
+      ]
+    },
+    {
+      "name": "Cytomegalovirus",
+      "disease": "Self-limited protein-losing gastropathy in a child",
+      "micro": "Enveloped dsDNA herpesvirus; enlarged cells with a large nuclear inclusion surrounded by a clear zone; latent in monocytes; tissue PCR or immunostain",
+      "presentation": "4-year-old boy has puffy eyelids and ankles 2 weeks after a febrile respiratory illness. Albumin 1.9, urine protein negative. Endoscopy: very thick folds in the gastric body, antrum spared. He recovers in 6 weeks.",
+      "lecture": "GI9",
+      "lectures": [
+        "GI9"
+      ]
+    },
+    {
+      "name": "Mycobacterium tuberculosis",
+      "disease": "Reactivation on infliximab",
+      "micro": "Acid-fast rod, slow growth on Lowenstein-Jensen medium; cord factor; interferon-gamma release assay positive",
+      "presentation": "37-year-old with Crohn disease, born in the Philippines, began an IV antibody 4 months ago. Now 5 weeks of night sweats, 6 kg weight loss and cough with blood. Film: cavity in the right upper lobe.",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "JC virus",
+      "disease": "Brain white matter loss on natalizumab",
+      "micro": "Nonenveloped circular dsDNA polyomavirus; latent in kidney; infects oligodendrocytes; PCR of cerebrospinal fluid",
+      "presentation": "42-year-old on an integrin antibody for 3 years has 3 weeks of worsening right arm weakness, speech errors and visual field loss. Afebrile. MRI: asymmetric white matter lesions without enhancement or mass effect.",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Aspergillus flavus",
+      "disease": "Liver cancer from stored grain and peanuts",
+      "micro": "Mold with septate hyphae branching at acute angles; its toxin causes a p53 codon 249 mutation",
+      "presentation": "46-year-old subsistence farmer from sub-Saharan Africa who eats damp, poorly stored peanuts and maize has 2 months of weight loss and right upper quadrant pain. Viral serology negative. AFP 4,800; 7 cm liver mass.",
+      "lecture": "GI21",
+      "lectures": [
+        "GI21"
+      ]
+    }
+  ],
+  "correlates": [
+    {
+      "name": "Statin myopathy from cimetidine",
+      "presentation": "70-year-old man has taken a cholesterol tablet since his MI. Three weeks after starting an older over-the-counter heartburn pill he has aching thighs and trouble rising from a chair. No rash or fever; reflexes normal.",
+      "workup": "Creatine kinase 4,800 U/L, AST 110, ALT 70, TSH normal, ESR 12",
+      "management": "Stop the heartburn pill and hold the cholesterol drug; restart with famotidine or a PPI for reflux",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Arterial thrombosis on a COX-2 inhibitor",
+      "presentation": "62-year-old woman with hypertension and prior bypass surgery switched to a stomach-sparing pain capsule for knee arthritis 2 months ago. Now 40 minutes of chest pressure and sweating, BP 168/98.",
+      "workup": "ST elevation in V2-V4, troponin rising; hemoglobin 13.5, no occult blood in stool",
+      "management": "Reperfusion for the event; stop the pain drug for good and use acetaminophen instead",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ],
+      "avoid": [
+        "Myocardial infarction mistaken for heartburn"
+      ]
+    },
+    {
+      "name": "Salicylate toxicity",
+      "presentation": "44-year-old man with a week of loose stools drinks a pink antidiarrheal liquid all day. He now hears ringing in both ears, is nauseated and restless. T 38.0 C, RR 30 and deep, lungs clear.",
+      "workup": "Early: pH 7.50, pCO2 24. Later: pH 7.36, pCO2 22, HCO3 12, anion gap 22",
+      "management": "Stop the product, check a serum drug level, give charcoal if recent and alkalinize with IV bicarbonate",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Reye syndrome",
+      "presentation": "6-year-old boy recovering from influenza was given an adult stomach remedy for fever and loose stools. Two days later he vomits repeatedly, then becomes combative and sleepy. No icterus; liver edge 4 cm below the ribs.",
+      "workup": "Ammonia 210, AST 640, ALT 580, glucose 48, bilirubin 0.9, INR 1.8; liver biopsy: tiny fat droplets, little inflammation",
+      "management": "Stop the salicylate, give IV dextrose, lower intracranial pressure and support in the ICU",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Disulfiram-like reaction",
+      "presentation": "29-year-old woman on day 3 of an antibiotic for H. pylori has two glasses of wine at a wedding. Within 20 minutes her face is hot and red, she vomits and her heart pounds. HR 124, BP 98/60, no hives, no wheeze.",
+      "management": "Supportive care and fluids; no alcohol during treatment or for 3 days after the last dose",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Stent thrombosis from omeprazole-clopidogrel interaction",
+      "presentation": "59-year-old man had a coronary artery opened and scaffolded 2 months ago and takes his antiplatelet tablets daily. He began an over-the-counter heartburn capsule 3 weeks ago. Now crushing chest pain and sweating at rest.",
+      "workup": "ST elevation in II, III and aVF; platelet inhibition assay shows almost no drug effect despite full adherence",
+      "management": "Urgent angiography, then switch to pantoprazole or to ticagrelor, which needs no activation",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ],
+      "avoid": {
+        "workup": [
+          "Myocardial infarction mistaken for heartburn",
+          "Arterial thrombosis on a COX-2 inhibitor"
+        ]
+      }
+    },
+    {
+      "name": "Bone and mineral loss on long-term acid suppression",
+      "presentation": "76-year-old woman has taken a daily reflux capsule for 9 years. She has hip pain after a minor fall, leg cramps and tingling feet. She does not drink, and her weight is steady.",
+      "workup": "DEXA hip T-score -3.1, Mg 1.2, Ca 8.2, B12 160, MCV 104; fasting gastrin 320 with no mass on imaging",
+      "management": "Taper over weeks to an H2 blocker or the lowest effective dose; replace calcium, magnesium and B12",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12",
+        "GI10"
+      ]
+    },
+    {
+      "name": "Gynecomastia from cimetidine",
+      "presentation": "58-year-old man notices 3 months of tender swelling beneath both nipples since starting an older acid-lowering tablet. No nipple discharge, liver stigmata or testicular mass. He takes no heart drugs and drinks rarely.",
+      "workup": "Prolactin 9, TSH, liver panel and hCG normal",
+      "management": "Switch to famotidine, which does not block the androgen receptor",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Fanconi syndrome from outdated tetracycline",
+      "presentation": "33-year-old man treats himself with antibiotic capsules found at the back of a drawer, 4 years past date. Ten days later he has thirst, frequent urination and weak legs. BP 104/66.",
+      "workup": "Serum glucose 92 but urine glucose 3+; phosphate 1.6, K 2.9, HCO3 16, normal anion gap",
+      "management": "Discard the capsules; replace phosphate, potassium and bicarbonate until the tubule recovers",
+      "lecture": "GI12",
+      "lectures": [
+        "GI12"
+      ]
+    },
+    {
+      "name": "Neuroleptic malignant syndrome",
+      "presentation": "47-year-old man has had 4 days of prochlorperazine for vomiting. Over 2 days he becomes confused and stiff in all limbs, with slow reflexes. T 40.1 C, HR 128, BP fluctuating from 170/100 to 110/60.",
+      "workup": "Creatine kinase 18,000, WBC 16,000, creatinine 1.9, CSF normal",
+      "management": "Stop the dopamine blocker, give dantrolene, cool and hydrate; acetaminophen does not lower this fever",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Serotonin syndrome",
+      "presentation": "36-year-old woman on sertraline receives metoclopramide and ondansetron for a migraine. Four hours later she is agitated, sweating and shivering. T 38.9 C, HR 126, wide pupils, brisk knee jerks, ankles beat repeatedly when flexed.",
+      "workup": "Creatine kinase 310, WBC 9,800, drug screen negative",
+      "management": "Stop every serotonergic drug, give a benzodiazepine, then cyproheptadine if needed",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Acute dystonic reaction",
+      "presentation": "19-year-old man is given an IV antiemetic for gastroenteritis. The next morning his neck is pulled to the left, his eyes are forced upward and his jaw is clamped. Alert, T 36.9 C, creatine kinase normal.",
+      "management": "IV diphenhydramine or benztropine now, then avoid dopamine-blocking antiemetics",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Tardive dyskinesia",
+      "presentation": "63-year-old woman with long-standing diabetes has taken a pill before meals for slow stomach emptying for 2 years. Her daughter notices constant lip smacking, chewing and tongue darting. Tone and gait are normal.",
+      "management": "Stop the drug; may be permanent, so limit use of that prokinetic to 12 weeks",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Drug-induced parkinsonism",
+      "presentation": "71-year-old man has taken a daily phenothiazine for nausea for 2 months. He now shuffles, writes in tiny letters and has a ratchet-like resistance at both wrists. Both sides are equally affected; afebrile.",
+      "management": "Stop the dopamine blocker and use a 5-HT3 antagonist; levodopa is not the fix",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Hyperprolactinemia from a dopamine blocker",
+      "presentation": "31-year-old woman with type 1 diabetes has had no periods for 4 months and milky discharge from both breasts since starting a drug for early fullness and vomiting. Visual fields full, no headache.",
+      "workup": "Prolactin 96, pregnancy test negative, TSH 2.1, normal pituitary MRI",
+      "management": "Stop the prokinetic; the breast discharge and missed periods should then resolve. Consider short-course erythromycin for stomach emptying",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Torsades de pointes from a QT-prolonging GI drug",
+      "presentation": "26-year-old man swallows 60 over-the-counter antidiarrheal tablets to ease opioid withdrawal and collapses at home. Pulse returns without treatment. Pupils 2 mm, RR 14, BP 104/60, lungs clear.",
+      "workup": "QTc 610 ms with a run of wide-complex beats of changing height; K 3.3, Mg 1.4, troponin normal",
+      "management": "IV magnesium, correct potassium, defibrillate if pulseless; stop every drug that delays repolarization",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Long-term glucocorticoid toxicity",
+      "presentation": "34-year-old woman with Crohn disease has taken the same daily tablet for 11 months. Weight is up 9 kg around the trunk, with thin arms, easy bruising, acne and groin pain on walking. BP 152/94.",
+      "workup": "Glucose 188, K 3.2, morning cortisol 1.8, lumbar T-score -2.7",
+      "management": "Taper slowly, never stop suddenly; move to a steroid-free maintenance drug and protect bone",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Antimuscarinic urinary retention",
+      "presentation": "74-year-old man with a slow urine stream puts a patch behind his ear for a cruise. By the next evening he has lower abdominal pain and has passed no urine for 14 h. Dry mouth, pupils 6 mm, smooth large prostate.",
+      "workup": "Bladder scan 900 mL, creatinine 1.5, urinalysis normal",
+      "management": "Catheterize, remove the patch and avoid this drug class with prostate enlargement",
+      "lecture": "GI29",
+      "lectures": [
+        "GI29",
+        "GI12"
+      ]
+    },
+    {
+      "name": "Hemolysis on sulfasalazine in G6PD deficiency",
+      "presentation": "28-year-old man of West African descent started an orange colitis tablet 5 days ago. Now he has dark urine, back pain and yellow eyes. Stools are formed and brown. HR 108, spleen not felt.",
+      "workup": "Hemoglobin 8.1, LDH 720, haptoglobin low, indirect bilirubin 4.0; smear: red cells with missing edges; antiglobulin test negative",
+      "management": "Stop the drug and change to mesalamine, which has no sulfa part",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Reversible oligospermia from sulfasalazine",
+      "presentation": "32-year-old man with colitis in remission on an oral colonic prodrug has tried to conceive for 14 months. His partner's evaluation is normal. Testes 20 mL each, normal hair pattern and libido.",
+      "workup": "Sperm count 4 million/mL (normal 15 or more); testosterone, FSH and LH normal",
+      "management": "Change to mesalamine; semen quality and fertility recover within months",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "TPMT deficiency with thiopurine toxicity",
+      "presentation": "25-year-old woman with Crohn disease starts a standard steroid-sparing dose and takes no other new medicine. At 3 weeks she has mouth ulcers, a sore throat and T 39.0 C.",
+      "workup": "Neutrophils 200, hemoglobin 8.0, platelets 31,000; genotype: two low-activity alleles of a methylating enzyme",
+      "management": "Stop the drug; if one is ever unavoidable, cut the dose at least 10-fold; genotype before starting",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Allopurinol-azathioprine interaction",
+      "presentation": "51-year-old man has been stable on a bowel disease tablet for 3 years with normal counts. One month after starting a pill to prevent attacks of big-toe arthritis he has fatigue, gum bleeding and T 38.6 C.",
+      "workup": "Neutrophils 400, platelets 42,000, uric acid down from 9.1 to 5.0; methylating enzyme genotype normal",
+      "management": "Stop both, treat the infection; if the pair is needed again, cut the immunosuppressant dose sharply",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Progressive multifocal leukoencephalopathy",
+      "presentation": "40-year-old woman on an integrin-blocking infusion for 30 months has 4 weeks of clumsiness in one hand, slurred speech and loss of half her visual field. T 36.8 C, neck supple.",
+      "workup": "MRI: asymmetric white matter lesions without enhancement or swelling; polyomavirus DNA in CSF; CSF cells normal",
+      "management": "Stop the infusion at once; no antiviral works; choose a gut-selective drug for future bowel disease",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Reactivated tuberculosis on anti-TNF therapy",
+      "presentation": "45-year-old man raised in India began an IV biologic for Crohn disease 3 months ago. Six weeks of evening fevers, drenching sweats, 7 kg weight loss and productive cough. Bowel symptoms are gone.",
+      "workup": "Film: cavity in the right upper lobe; sputum acid-fast smear positive; HIV negative",
+      "management": "Stop the biologic and start isoniazid, rifampin, pyrazinamide and ethambutol; screen by skin or blood test before the first infusion",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Loss of response from anti-drug antibodies",
+      "presentation": "38-year-old woman with Crohn disease was well for a year on an infusion every 8 weeks, taken alone. Cramps and diarrhea have returned, and hives appeared during the last infusion. Afebrile.",
+      "workup": "Trough drug level undetectable; patient IgG that binds the infused protein at high titer; stool pathogens negative",
+      "management": "Switch within the class or to another target; add azathioprine or methotrexate to prevent a repeat",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Bradycardia and AV block from an S1P modulator",
+      "presentation": "55-year-old man with ulcerative colitis takes his first capsule of a new oral drug in clinic. Three hours later he is lightheaded. HR 41, BP 94/58, no chest pain. He takes no other medicines.",
+      "workup": "PR 260 ms with intermittent dropped beats; troponin and electrolytes normal; lymphocytes fall over the next weeks",
+      "management": "Monitor the ECG after the first dose; do not use after recent MI, stroke or with high-grade conduction disease; eye exam for blurred vision",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Venous thromboembolism on a JAK inhibitor",
+      "presentation": "57-year-old woman who smokes changed from an infusion to a twice-daily tablet for colitis 2 months ago. Her left calf is 4 cm larger than the right, and she is short of breath. SpO2 90%, HR 112. Stools are normal.",
+      "workup": "CT angiogram: filling defects in segmental lung arteries; LDL up 40 mg/dL, lymphocytes 700",
+      "management": "Anticoagulate and stop the tablet; choose another drug class",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Cyclosporine nephrotoxicity",
+      "presentation": "43-year-old man in hospital with severe ulcerative colitis is on day 5 of an IV rescue drug after steroids failed. His stools improve, but he has a fine hand tremor and a headache. BP 164/102.",
+      "workup": "Creatinine 2.1, up from 0.9; K 5.6; bland urine sediment; drug trough high",
+      "management": "Lower or stop the infusion, avoid CYP3A4 inhibitors and move to a slower maintenance drug",
+      "lecture": "GI39",
+      "lectures": [
+        "GI39"
+      ]
+    },
+    {
+      "name": "Acute phosphate nephropathy",
+      "presentation": "72-year-old woman on lisinopril and a diuretic drank a small-volume bowel cleanser before her colonoscopy 2 weeks ago. She now feels tired and nauseated and passes little urine. BP 138/80, no rash.",
+      "workup": "Creatinine 3.9, up from 1.1; biopsy: calcium salt crystals in tubules and interstitium",
+      "management": "IV fluids and supportive care; recovery may be incomplete. Use polyethylene glycol next time",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    },
+    {
+      "name": "Ischemic colitis from alosetron",
+      "presentation": "39-year-old woman takes a tablet reserved for severe diarrhea-predominant IBS. Without warning she has cramping left-sided pain, urgency and maroon stool. T 37.4 C, HR 96, regular pulse, no vascular disease.",
+      "workup": "Stool pathogens negative; colonoscopy: patchy edema and superficial ulcers at the splenic flexure, rectum spared",
+      "management": "Stop the 5-HT3 blocker at once and never restart; fluids and bowel rest",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ],
+      "avoid": [
+        "Ischemic colitis"
+      ]
+    },
+    {
+      "name": "Pancreatitis from eluxadoline",
+      "presentation": "46-year-old man who drinks 4 beers a day began a twice-daily tablet for diarrhea-predominant IBS last week. Now he has steady epigastric pain through to the back and vomits. T 37.6 C, epigastrium tender.",
+      "workup": "Lipase 1,640, AST 210, ALT 190; triglycerides 140; ultrasound: no stones, common duct 9 mm",
+      "management": "Stop the mixed opioid agent for good; fluids and pain control",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ],
+      "avoid": [
+        "Alcohol-induced acute pancreatitis",
+        "Gallstone pancreatitis"
+      ]
+    },
+    {
+      "name": "Opioid-induced constipation",
+      "presentation": "66-year-old woman on daily morphine for bone metastases has a hard stool every 6 days despite senna and polyethylene glycol. Her pain is controlled. Abdomen soft, mildly full; stool in the rectum.",
+      "workup": "Film: stool throughout the colon, no dilated loops or air-fluid levels; calcium and TSH normal",
+      "management": "Keep the analgesic; add a peripheral mu antagonist such as methylnaltrexone once obstruction is excluded",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ],
+      "avoid": [
+        "Narcotic bowel syndrome",
+        "Irritable bowel syndrome with constipation"
+      ]
+    },
+    {
+      "name": "Stimulant laxative dependence",
+      "presentation": "54-year-old woman has taken senna nightly for 6 years. Without it she has no urge and no stool for a week, even with more fiber and water. No opioids, no weight loss, no blood in stool.",
+      "workup": "Colonoscopy normal apart from brown mucosa; TSH and calcium normal; K 3.3",
+      "management": "Taper the drug slowly while building fluids, fiber and a regular toilet routine",
+      "lecture": "GI46",
+      "lectures": [
+        "GI46"
+      ]
+    }
+  ]
+}

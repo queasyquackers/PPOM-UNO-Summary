@@ -1,0 +1,1010 @@
+{
+  "correlates": [
+    {
+      "name": "Epigastric hernia",
+      "presentation": "A 44-year-old man who lifts freight has a 2 cm lump in the midline, halfway between the xiphoid and the umbilicus. It appears when he sits up or coughs and aches mildly. No scar, no vomiting. It slides back with gentle pressure.",
+      "workup": "Ultrasound during a cough: a 1 cm gap in the linea alba above the umbilicus with omental fat, not bowel, sliding forward",
+      "management": "None while it is painless, because bowel is rarely trapped; if it hurts, a small incision and suture closure of the midline gap above the umbilicus",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ]
+    },
+    {
+      "name": "Congenital umbilical hernia",
+      "presentation": "A 3-month-old girl born at 31 weeks, birth weight 1,500 g, has a soft 1.5 cm bulge at the navel that grows when she cries and flattens with a fingertip. She feeds well and stools daily.",
+      "workup": "No imaging needed: soft, easily emptied sac over a ring at the navel that never closed after birth",
+      "management": "Watch and reassure; most close on their own. Repair if it becomes trapped or symptomatic, or is still open after age 5",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ]
+    },
+    {
+      "name": "Acquired umbilical hernia",
+      "presentation": "A 39-year-old woman, BMI 41, pregnant for the fourth time, has a new soft lump at the navel that is larger by evening and when she strains. It was not there in childhood. It reduces lying down and is not tender.",
+      "workup": "Ultrasound in an adult with a large fluid-filled abdomen: extraperitoneal fat and peritoneum pushed through a 2 cm defect at the navel",
+      "management": "Follow clinically while symptom-free and lower the raised abdominal pressure; operate in this adult if the lump at the navel enlarges or hurts",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ]
+    },
+    {
+      "name": "Spigelian hernia",
+      "presentation": "A 55-year-old woman with no prior surgery has pain and an ill-defined swelling a few cm to the left of the midline, below the navel. Standing makes it fuller, yet no clear edge can be felt because it lies beneath a layer of muscle fascia.",
+      "workup": "CT: fat and a bowel loop pass through a gap at the outer edge of the rectus abdominis, at the arcuate line, still covered by the external oblique aponeurosis",
+      "management": "Repair is advised even if symptoms are mild, since up to 20% become trapped; join the transversalis fascia edges to the rectus sheath",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ]
+    },
+    {
+      "name": "Incisional hernia",
+      "presentation": "A 62-year-old man with diabetes who smokes had an open colectomy 14 months ago, complicated by a wound infection. He now has a bulge beneath the vertical midline scar that swells when he coughs and reduces when he lies flat.",
+      "workup": "CT: two fascial gaps along the line of a healed vertical laparotomy wound, one with small bowel in it",
+      "management": "Repair if symptomatic or if the gap under the old scar is small, since small gaps trap bowel more often; bridge a wide gap with tension-free mesh",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ]
+    },
+    {
+      "name": "Indirect inguinal hernia",
+      "presentation": "A 22-year-old man has a right groin bulge that runs down into the scrotum when he lifts weights. It starts above the crease of the groin, a finger in the canal feels an impulse at its tip on coughing, and it empties when he lies down.",
+      "workup": "Ultrasound with straining: bowel enters the deep ring lateral to the inferior epigastric vessels and travels the whole canal toward the scrotum",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ]
+    },
+    {
+      "name": "Direct inguinal hernia",
+      "presentation": "A 71-year-old man with chronic cough has a round left groin bulge, above the groin crease, that pushes straight forward when he stands. It does not reach the scrotum and flattens as soon as he lies down.",
+      "workup": "Ultrasound with straining: a defect above the groin ligament and medial to the inferior epigastric vessels, through thinned transversalis fascia",
+      "management": "If symptomatic, tension-free mesh over the worn-out transversalis fascia medial to the inferior epigastric vessels; laparoscopy shortens recovery with similar recurrence",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ]
+    },
+    {
+      "name": "Femoral hernia",
+      "presentation": "A 68-year-old mother of five has a 3 cm firm lump at the top of the thigh, just medial to the groin pulse and under the inguinal ligament. She had not noticed it until it became sore yesterday. It bulges slightly with a cough.",
+      "workup": "CT: a loop of small bowel passes beneath the inguinal ligament, squeezed between the large thigh vein laterally and the lacunar ligament medially",
+      "management": "Repair promptly even if small, because the ring beneath the inguinal ligament has rigid edges and its contents lose blood flow easily",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ],
+      "avoid": [
+        "Incarcerated hernia",
+        "Strangulated hernia"
+      ]
+    },
+    {
+      "name": "Hydrocele",
+      "presentation": "An 18-year-old man has had painless swelling of the right scrotum for months. It is smooth and does not change with coughing. A penlight held behind it makes the whole swelling glow. The testis is not tender.",
+      "workup": "Scrotal ultrasound: echo-free fluid surrounding a normal testis, with normal blood flow and no bowel loop",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ]
+    },
+    {
+      "name": "Incarcerated hernia",
+      "presentation": "A 58-year-old man's abdominal wall lump used to slide back at night. For 2 days it has stayed out despite lying flat and steady pressure. It is mildly sore, the skin over it is normal, HR 82, T 36.9 C. He has cramps but is passing gas.",
+      "workup": "CT: bowel loop fixed in a narrow abdominal wall defect, mildly dilated upstream; its wall enhances normally. Lactate 1.1 mmol/L, WBC 8,200",
+      "management": "Surgical repair soon, before blood flow is lost; the contents are viable, so return them to the abdomen and close the defect, usually with mesh",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48",
+        "GI25"
+      ],
+      "avoid": [
+        "Strangulated hernia",
+        "Femoral hernia",
+        "Epigastric hernia",
+        "Spigelian hernia",
+        "Incisional hernia",
+        "Acquired umbilical hernia",
+        "Small bowel obstruction"
+      ]
+    },
+    {
+      "name": "Strangulated hernia",
+      "presentation": "A 66-year-old man has had a reducible abdominal wall lump for 2 months. Over the past hour it became fixed and severely painful, with vomiting. The skin over it is red and hot. HR 118, T 38.4 C.",
+      "workup": "Lactate 5.2 mmol/L, WBC 19,000. CT: bowel loop in an abdominal wall defect with a thick wall that does not take up contrast and fluid around it",
+      "management": "Emergency operation without delay: open the constricting ring, inspect the bowel, resect whatever is dead. Do not push the lump back in",
+      "lecture": "GI48",
+      "lectures": [
+        "GI48"
+      ],
+      "avoid": [
+        "Incarcerated hernia",
+        "Femoral hernia",
+        "Spigelian hernia",
+        "Incisional hernia",
+        "Acquired umbilical hernia"
+      ]
+    },
+    {
+      "name": "Superior mesenteric artery embolism",
+      "presentation": "A 74-year-old woman who stopped her anticoagulant last month has severe periumbilical pain that began 2 hours ago at a precise moment. She was well before. Pulse 112 and irregularly irregular. Her abdomen is soft and barely tender.",
+      "workup": "Arteriogram: a rounded filling defect blocks the midgut artery beyond a smooth, plaque-free origin. ECG: no P waves. WBC 16,800",
+      "management": "IV fluids, antibiotics, and urgent removal of the clot from the midgut artery; laparotomy if the abdomen turns rigid. Then control the arrhythmia and resume anticoagulation",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50",
+        "GI4",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Superior mesenteric artery thrombosis",
+      "presentation": "A 70-year-old smoker with leg claudication has had cramps after meals for 8 months. Since last night the pain has been constant, severe and no longer tied to food, with vomiting. His abdomen is soft. Pulse 104, regular.",
+      "workup": "Arteriogram: complete blockage right at the calcified origin of the midgut artery, with enlarged collateral vessels around it. ECG: sinus rhythm. Lactate 3.9 mmol/L",
+      "management": "If stable without peritoneal signs, balloon angioplasty and stent of the narrowed vessel origin; if the abdomen is rigid, laparotomy with endarterectomy or bypass graft",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50",
+        "GI4",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Mesenteric venous thrombosis",
+      "presentation": "A 31-year-old woman on an estrogen-containing contraceptive has had poorly localized abdominal pain, nausea and loose stools building over 6 days. Her mother had a leg clot at 35. Abdomen mildly tender. Pulse 96, regular.",
+      "workup": "CT with IV contrast: a filling defect in the vein that drains the small bowel, arteries open, bowel wall thick and swollen with a gradual edge. Factor V mutation found",
+      "management": "No dead bowel: anticoagulation for at least 6 months and a search for a clotting tendency. Laparotomy only if infarction or peritoneal signs appear",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Nonocclusive mesenteric ischemia",
+      "presentation": "A 77-year-old man is on day 3 in the ICU after a large heart attack, on vasopressin and digoxin. BP 84/50. He develops abdominal distention, grimaces when his belly is touched, and passes maroon stool.",
+      "workup": "Arteriogram: every branch of the midgut artery is open but diffusely thin and spastic, with no clot or plaque blockage. Lactate 6.1 mmol/L",
+      "management": "Restore volume and cardiac output, stop the vasoconstricting drugs, and infuse papaverine through the arterial catheter; there is no clot to remove",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Chronic mesenteric ischemia",
+      "presentation": "An 81-year-old man with diabetes and a prior heart attack has had dull cramps for 10 months that start 30 minutes after eating and fade in 2 hours. He now skips meals and has lost 18 lb. Foot pulses are weak; a bruit is heard over the abdomen.",
+      "workup": "CT angiography: tight calcified narrowing at the origins of both the celiac and the midgut arteries, large collaterals, normal bowel wall. Lactate and WBC normal",
+      "management": "Stop smoking, antiplatelet and statin, full cardiac evaluation, smaller meals, then elective angioplasty with stent or bypass",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50",
+        "GI4"
+      ]
+    },
+    {
+      "name": "Ischemic colitis",
+      "presentation": "A 76-year-old woman became dehydrated during a hot weekend. She had sudden cramping in the left lower abdomen with an urge to pass stool, and the next morning passed bright red blood. T 37.2 C, BP 118/70. She does not look very ill.",
+      "workup": "Colonoscopy: dusky blue swollen mucosa at the splenic flexure, normal rectum. Biopsy: surface epithelium sloughed, deep crypts preserved and dividing. Stool culture negative",
+      "management": "Bowel rest, IV fluids, stop any vasoconstricting drugs; most recover. Operate only for gangrene or perforation of the colon",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50",
+        "GI36",
+        "GI34"
+      ]
+    },
+    {
+      "name": "Angiodysplasia",
+      "presentation": "A 78-year-old man on hemodialysis and clopidogrel has had 5 months of fatigue and, now and then, a maroon stool. He has no pain, weight loss or change in stool caliber. Heart sounds are normal.",
+      "workup": "Hemoglobin 8.9, MCV 74. Colonoscopy: several flat red 5 mm lesions in the ascending colon, each a dense center with fine branching vessels; no mass",
+      "management": "Because he is iron deficient, treat the flat vessels through the colonoscope with argon plasma or a heater probe; if there were no bleeding, leave them alone",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50"
+      ],
+      "avoid": [
+        "Heyde syndrome"
+      ]
+    },
+    {
+      "name": "Heyde syndrome",
+      "presentation": "An 80-year-old woman has had two near-faints while climbing stairs and a year of painless dark red stools. There is a harsh late-peaking systolic murmur at the right upper sternal border that radiates to the neck. Abdomen is soft.",
+      "workup": "Ferritin 6. Echo: valve area 0.7 cm2. Large von Willebrand multimers are missing. Colonoscopy: flat branching red vessels in the right colon",
+      "management": "Replace the narrowed aortic valve; the clotting protein recovers and the bowel bleeding usually stops",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50"
+      ],
+      "avoid": [
+        "Angiodysplasia"
+      ]
+    },
+    {
+      "name": "Gastric antral vascular ectasia (GAVE)",
+      "presentation": "A 64-year-old woman with long-standing alcohol use, ascites and a large spleen has needed iron infusions and three transfusions this year. She has never vomited blood. Stools test positive for blood each time.",
+      "workup": "Upper endoscopy: flat red stripes running outward from the pylorus like spokes; biopsy shows dilated mucosal capillaries with fibrin clots. Hemoglobin 7.6, MCV 70",
+      "management": "Repeat upper endoscopy sessions of argon plasma coagulation to the red stripes near the pylorus, plus iron replacement",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50"
+      ]
+    },
+    {
+      "name": "Dieulafoy lesion",
+      "presentation": "A 61-year-old man with coronary disease suddenly vomits a large volume of bright red blood, then passes red blood per rectum. BP 78/40, HR 134. He takes no NSAIDs and has never had stomach pain or liver disease.",
+      "workup": "Upper endoscopy after clearing blood: one 2 mm artery spurting through a pinpoint gap high on the lesser curvature; the mucosa around it is normal, with no ulcer",
+      "management": "Resuscitate, then epinephrine injection plus cautery or a clip, and tattoo the spot because rebleeding is common; wedge resection if that fails",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50"
+      ]
+    },
+    {
+      "name": "Hereditary hemorrhagic telangiectasia",
+      "presentation": "A 46-year-old man has had nosebleeds weekly since his teens and now tires easily. His father and a sister have the same nosebleeds. Small red spots on his lips and fingertips blanch when pressed. Stool tests positive for blood.",
+      "workup": "Hemoglobin 9.1, MCV 72, platelets and PT normal. Endoscopy: many tiny dilated vessels scattered through the stomach and small bowel",
+      "lecture": "GI50",
+      "lectures": [
+        "GI50"
+      ]
+    },
+    {
+      "name": "Acetaminophen overdose (early)",
+      "presentation": "A 19-year-old woman tells her roommate she took a bottle of cold-and-flu tablets 3 hours ago after an argument. She feels fine. Pupils 4 mm, RR 14, BP 118/72, abdomen soft, and she is fully alert.",
+      "workup": "AST, ALT, INR and bicarbonate all normal at 3 h. The serum drug level drawn at 4 h lies above the treatment line",
+      "management": "Draw a timed level at 4 h and start N-acetylcysteine, ideally within 8 h of ingestion, before any symptoms appear",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Opioid overdose",
+      "presentation": "A 28-year-old man is found slumped in a restroom. He does not wake to voice. RR 5, SpO2 81%, HR 58, T 36.1 C. Pupils are 1 mm in both eyes and bowel sounds are nearly absent.",
+      "workup": "ABG on room air: pH 7.18, PaCO2 78, PaO2 48, HCO3 28. Glucose 96",
+      "management": "Support breathing with a bag-mask, then naloxone titrated until he breathes adequately",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Iatrogenic benzodiazepine oversedation",
+      "presentation": "A 45-year-old man becomes unarousable midway through a colonoscopy, minutes after a second IV dose of a single sedative. He was given no pain medicine. Pupils are 4 mm, RR 8, bowel sounds normal. He has never taken sleeping pills or drunk alcohol.",
+      "management": "Support the airway and give flumazenil: the dose is known, staff gave it, and he is not dependent on this drug class",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Seizure from flumazenil in a dependent patient",
+      "presentation": "A 52-year-old woman is brought in drowsy, with a nightly sleeping tablet she has taken for 11 years on her medication list. An antidote is pushed IV. Within 2 minutes she wakes, trembles, then has a generalized convulsion.",
+      "workup": "Glucose 102, sodium 139, head CT normal. The convulsion began 2 minutes after a reversal drug was injected; her home list shows daily alprazolam",
+      "management": "Stop the reversal drug and protect the airway. Prevention: support breathing only, and do not reverse a sedative when dependence is unknown",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51",
+        "GI29"
+      ]
+    },
+    {
+      "name": "Body packing (intact packets)",
+      "presentation": "A 27-year-old man is held at an airport after refusing all food and drink on a 9-hour flight. He is calm and says he feels well. HR 74, BP 122/76, RR 14, pupils 4 mm. His abdomen is full but not tender, and bowel sounds are normal.",
+      "workup": "Plain abdominal film: dozens of uniform, smooth, oblong opacities lined up through the small and large bowel; no free air or dilated loops",
+      "management": "Polyethylene glycol by mouth or tube until the rectal output is clear and every item is counted; surgery only if one leaks or obstructs",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Ruptured cocaine packet",
+      "presentation": "A 24-year-old man swallowed hastily wrapped candy wrappers as police entered his apartment. Two hours later he is agitated and drenched in sweat. HR 158, BP 214/122, T 40.1 C, pupils 8 mm. He then has chest pain.",
+      "workup": "ECG: sinus tachycardia with ST depression. CK 4,800. CT: a few irregular torn wrappers in the small bowel",
+      "management": "Immediate laparotomy to remove what he swallowed, with sedation and cooling; do not flush the bowel once contents are leaking",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Gastric pharmacobezoar",
+      "presentation": "A 49-year-old woman swallowed about 60 extended-release tablets 14 hours ago. Given early charcoal, she improved, but she is now sleepier each hour. Bowel sounds are faint. She has never had stomach surgery.",
+      "workup": "Serum drug level 14 h after ingestion is still climbing. CT: a rounded 5 cm clump of fused tablets in the stomach",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Iron ingestion in a toddler",
+      "presentation": "A 2-year-old boy is found beside an open bottle of his pregnant mother's prenatal supplements 1 hour ago. He has vomited twice and has loose stool. HR 148. His pupils and breathing are normal.",
+      "workup": "Plain abdominal film: about a dozen small, dense, round tablets scattered in the stomach and duodenum",
+      "management": "Skip activated charcoal, which does not bind this metal; flush the bowel with polyethylene glycol by nasogastric tube until tablets clear on film",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Water intoxication",
+      "presentation": "A 20-year-old fraternity pledge has headache, vomiting and confusion at the end of a 2-hour initiation game, then a generalized seizure. Friends say he kept leaving to urinate and had no alcohol or drugs. T 36.8 C, HR 84, pupils 4 mm.",
+      "workup": "Sodium 112 mEq/L, serum osmolality 236, urine osmolality 60, glucose 90",
+      "management": "Restrict free fluids; for the seizure give a small bolus of 3% saline, then correct the sodium slowly",
+      "lecture": "GI51",
+      "lectures": [
+        "GI51"
+      ]
+    },
+    {
+      "name": "Ulcerative colitis",
+      "presentation": "A 25-year-old woman has had 2 months of 6 loose stools a day with blood and stringy mucus, and left lower abdominal cramps that ease after she passes stool. T 37.0 C. Symptoms began weeks after she quit smoking. Perianal skin is normal.",
+      "workup": "Colonoscopy: red, granular, oozing mucosa from the anal verge to the splenic flexure without gaps. Biopsy: neutrophils in crypts, mucosa only, no granulomas. Stool cultures negative; p-ANCA positive",
+      "management": "Aminosalicylate by mouth and rectum, steroids for flares; colonoscopic biopsies from year 8. Removing the colon cures the bowel disease if drugs fail",
+      "lecture": "GI36",
+      "lectures": [
+        "GI36",
+        "GI39",
+        "GI34"
+      ]
+    },
+    {
+      "name": "Crohn disease",
+      "presentation": "A 22-year-old man who smokes has had 5 months of right lower abdominal pain, mostly nonbloody loose stools, low-grade fever and a 14 lb weight loss. There is a draining opening in the skin beside the anus and sores in his mouth.",
+      "workup": "Colonoscopy: deep linear ulcers in the ileum and cecum with normal bowel between, rectum spared. Biopsy: full-thickness inflammation, noncaseating granulomas. Anti-Saccharomyces antibody positive",
+      "management": "Steroids for the flare, then an anti-TNF antibody; stop smoking. Operate only for strictures or abscess, because disease returns beside the join",
+      "lecture": "GI36",
+      "lectures": [
+        "GI36",
+        "GI25",
+        "GI38",
+        "GI39",
+        "GI34"
+      ],
+      "avoid": [
+        "Bile acid and B12 malabsorption from ileal disease"
+      ]
+    },
+    {
+      "name": "Bile acid and B12 malabsorption from ileal disease",
+      "presentation": "A 37-year-old woman had the last 70 cm of her small bowel removed 4 years ago. She has watery stools after fatty meals, two bouts of flank pain with stones, gallstones on ultrasound, and now numb feet with poor vibration sense.",
+      "workup": "Hemoglobin 9.6, MCV 114, methylmalonic acid raised, folate normal. Urine oxalate high. Stool fat 11 g/day",
+      "management": "Parenteral cobalamin for life, plus a resin to bind what spills into the colon and a low-oxalate diet with calcium",
+      "lecture": "GI36",
+      "lectures": [
+        "GI36",
+        "GI38"
+      ],
+      "avoid": [
+        "Crohn disease"
+      ]
+    },
+    {
+      "name": "Toxic megacolon",
+      "presentation": "A 29-year-old man with years of relapsing bloody stools took loperamide for a bad flare. He now has a tense, distended abdomen with few bowel sounds. T 39.3 C, HR 136, BP 82/48, and he is confused.",
+      "workup": "Plain film: transverse colon 9 cm wide, gas-filled, with a thin wall. WBC 23,000, potassium 2.9, albumin 2.1",
+      "management": "Nothing by mouth, decompression, fluids, antibiotics and IV steroids; stop antimotility drugs. Colectomy with ileostomy if perforation threatens",
+      "lecture": "GI36",
+      "lectures": [
+        "GI36",
+        "GI25",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Colitis-associated colorectal carcinoma",
+      "presentation": "A 41-year-old man has had bloody diarrhea on and off since age 19, involving the whole colon. He missed his last four colonoscopies. Over 3 months his stools have narrowed and he has lost 15 lb despite feeling that his flares are quiet.",
+      "workup": "Colonoscopy: shortened, scarred colon with regrown islands of mucosa and a flat, firm plaque. Biopsy of plaque: invasive glands; nearby flat mucosa: crowded dark nuclei, lost mucin",
+      "management": "Remove the entire colon, since abnormal cells are spread across it. Prevention: surveillance biopsies from 8 years after onset, or at once if the bile ducts are also scarred",
+      "lecture": "GI36",
+      "lectures": [
+        "GI36",
+        "GI42"
+      ]
+    },
+    {
+      "name": "Celiac disease",
+      "presentation": "A 32-year-old woman has had a year of fatigue, bloating and bulky stools, with a 9 lb weight loss. Iron pills have not helped. She has intensely itchy small blisters on her elbows and knees. She has never left the Midwest.",
+      "workup": "Hemoglobin 9.4, MCV 71, ferritin 5. IgA against tissue transglutaminase raised. Duodenal biopsy: flat villi, deep crypts, many lymphocytes among surface cells. D-xylose absorption low",
+      "management": "Lifelong removal of wheat, barley and rye; replace iron. Antibiotics do not help",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38",
+        "GI40"
+      ]
+    },
+    {
+      "name": "Tropical sprue",
+      "presentation": "A 44-year-old aid worker returned from 14 months in rural India with 4 months of greasy, floating stools, a sore tongue, fatigue and a 20 lb weight loss. Avoiding bread made no difference. No rash or joint pain.",
+      "workup": "Hemoglobin 8.8, MCV 118, low folate and B12. Tissue transglutaminase IgA negative. Biopsies: blunted villi in both jejunum and terminal ileum. Stool parasites negative",
+      "management": "Tetracycline for months plus folic acid, and B12 if low; the response is dramatic",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "Whipple disease",
+      "presentation": "A 54-year-old man has had joint pains moving between knees, wrists and ankles for 3 years, then greasy stools and a 25 lb weight loss. His wife notes forgetfulness. His eyes and jaw move together in slow rhythmic jerks.",
+      "workup": "Duodenal biopsy: villi swollen by foamy macrophages in the lamina propria whose granules stain magenta with PAS and resist diastase; lacteals dilated. Acid-fast stain negative",
+      "management": "IV ceftriaxone for 2 weeks, then trimethoprim-sulfamethoxazole for 1 to 3 years",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "Lactase deficiency",
+      "presentation": "A 23-year-old man gets cramps, loud bowel sounds and watery stools about an hour after ice cream or cereal. Between episodes he is well. His weight is steady, he has no blood in the stool, and hard cheese causes no trouble.",
+      "workup": "Breath hydrogen climbs 38 ppm above baseline after a milk-sugar drink. Hemoglobin, stool fat and small bowel biopsy are all normal",
+      "management": "Limit milk sugar or take the missing enzyme with meals; no further imaging or biopsy is needed",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38",
+        "GI40"
+      ]
+    },
+    {
+      "name": "Small intestinal bacterial overgrowth",
+      "presentation": "A 67-year-old woman who had a stomach bypass with a blind loop 9 years ago has months of bloating, gas and foul greasy stools with a 10 lb weight loss. She has not traveled. A short antibiotic course for a skin wound helped briefly.",
+      "workup": "D-xylose absorption low, yet duodenal villi are normal on biopsy. Breath hydrogen rises within 40 minutes of a sugar drink. MCV 108, folate high",
+      "management": "Oral antibiotics such as rifaximin, correct the stagnant loop if possible, and replace B12",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "Intestinal lymphangiectasia",
+      "presentation": "A 5-year-old girl has had loose, greasy stools and swelling of both legs for a year, with puffy hands. Her growth has slowed. Urine dipstick is negative for protein. She walks normally and her reflexes are normal.",
+      "workup": "Albumin 1.9, lymphocytes 600, IgG low. Small bowel biopsy: widened, fluid-filled channels in the core of otherwise normal villi. Stool fat 12 g/day",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "Abetalipoproteinemia",
+      "presentation": "A 7-year-old boy has had pale, bulky stools since infancy and is below the 3rd percentile for weight. He now trips often, has lost his ankle reflexes, and sees poorly at dusk. His parents are first cousins.",
+      "workup": "Cholesterol 28, LDL undetectable, triglycerides 6, vitamin E very low. Red cells have spiky edges. Biopsy: normal villi, enterocytes packed with clear fat droplets",
+      "lecture": "GI38",
+      "lectures": [
+        "GI38"
+      ]
+    },
+    {
+      "name": "Functional dyspepsia: postprandial distress syndrome",
+      "presentation": "A 34-year-old woman has felt uncomfortably full after ordinary meals 5 days a week for 8 months and cannot finish a plate. She rarely has pain. Weight is steady, stools are regular, and she does not vomit.",
+      "workup": "H. pylori stool antigen negative. Upper endoscopy and biopsies normal. Gastric emptying at 4 h within normal limits. Hemoglobin 13.4",
+      "management": "Smaller low-fat meals and an acid suppressant; if fullness after eating persists, a low-dose tricyclic, or mirtazapine at night when nausea and weight loss dominate",
+      "lecture": "GI40",
+      "lectures": [
+        "GI40"
+      ],
+      "avoid": [
+        "Functional dyspepsia: epigastric pain syndrome"
+      ]
+    },
+    {
+      "name": "Functional dyspepsia: epigastric pain syndrome",
+      "presentation": "A 41-year-old man has had burning in the upper middle abdomen about twice a week for 9 months. It comes at any hour, whether or not he has eaten, and passing stool does not change it. Weight is steady. He takes no NSAIDs.",
+      "workup": "Upper endoscopy: normal esophagus, stomach and duodenum. H. pylori eradicated and confirmed 6 weeks later, yet the burning persists. Lipase, liver tests and gallbladder ultrasound normal",
+      "management": "After a failed proton pump inhibitor trial, start low-dose amitriptyline; if the burning persists, add pregabalin or try duloxetine. Do not repeat the scope",
+      "lecture": "GI40",
+      "lectures": [
+        "GI40"
+      ],
+      "avoid": [
+        "Functional dyspepsia: postprandial distress syndrome"
+      ]
+    },
+    {
+      "name": "Irritable bowel syndrome with diarrhea",
+      "presentation": "A 27-year-old woman has had 7 months of cramps with 4 to 5 mushy stools on bad days. The cramps ease once she has gone. It began after food poisoning on a trip. She sleeps through the night, sees no blood, and her weight is steady.",
+      "workup": "Hemoglobin 13.6, CRP 1 mg/L, fecal calprotectin 18 mcg/g, tissue transglutaminase IgA negative, lactose breath test normal. Stool form type 6",
+      "management": "Explain the diagnosis; trial of a low-FODMAP diet with planned reintroduction, loperamide as needed, low-dose amitriptyline for pain",
+      "lecture": "GI40",
+      "lectures": [
+        "GI40",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Irritable bowel syndrome with constipation",
+      "presentation": "A 25-year-old woman has had 5 months of bloating and lower abdominal discomfort about 4 days a month, with hard, lumpy stools twice a week. The discomfort lifts when she finally passes stool. No blood, weight change or regular medicines.",
+      "workup": "Colonoscopy normal. Hemoglobin 13.1, TSH 1.8, calcium 9.4, fecal calprotectin 12 mcg/g. Stool form type 1 to 2",
+      "management": "Psyllium, fluids and exercise first; add polyethylene glycol if stools stay hard, and low-dose amitriptyline with care for pain",
+      "lecture": "GI40",
+      "lectures": [
+        "GI40",
+        "GI46"
+      ],
+      "avoid": [
+        "Narcotic bowel syndrome"
+      ]
+    },
+    {
+      "name": "Narcotic bowel syndrome",
+      "presentation": "A 38-year-old woman with years of unexplained abdominal pain was started on oxycodone 10 months ago. Each dose increase helps for a few days, then the pain returns worse than before. She now takes 90 mg a day and hurts constantly.",
+      "workup": "CT, colonoscopy, CRP and lipase are normal, as they were 2 years ago. The pharmacy record shows four oxycodone dose increases, each followed by higher pain scores",
+      "management": "Explain that the pain pills are driving the pain, taper them off, and use a neuromodulator such as a low-dose tricyclic plus behavioral therapy",
+      "lecture": "GI40",
+      "lectures": [
+        "GI40"
+      ]
+    },
+    {
+      "name": "Right-sided colorectal carcinoma",
+      "presentation": "A 69-year-old man has had 4 months of fatigue and breathlessness on stairs. He passes formed brown stools daily and has no family history. There is a firm, nontender 6 cm mass low on the right side of his abdomen.",
+      "workup": "Hemoglobin 7.9, MCV 68, ferritin 4. Colonoscopy: a bulky, ulcerated, friable 6 cm growth in the cecum. Mismatch repair proteins intact on biopsy",
+      "management": "Staging CT, then removal of the cecum and ascending colon with its nodes; chemotherapy afterward if nodes are positive",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ],
+      "avoid": {
+        "presentation": [
+          "Lynch syndrome"
+        ]
+      }
+    },
+    {
+      "name": "Left-sided colorectal carcinoma",
+      "presentation": "A 64-year-old woman has had 3 months of thinner stools, alternating loose and hard, with streaks of blood and cramping below the navel. She has lost 8 lb. No fever. She has never had a colonoscopy.",
+      "workup": "Contrast enema: a 4 cm segment of sigmoid abruptly narrowed by a ring-like growth with overhanging edges. Biopsy: invasive glands. Hemoglobin 10.9",
+      "management": "Colonoscopy to the cecum, staging CT, sigmoid resection; a stent can reopen a blocked lumen first. Chemotherapy if nodes are positive",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Advanced colorectal adenoma",
+      "presentation": "A 45-year-old woman with no symptoms and no affected relatives comes for her first screening colonoscopy. Exam, hemoglobin and weight are normal. One growth is found and snared whole.",
+      "workup": "1.6 cm stalked polyp. Histology: finger-like fronds of crowded dark glands that do not cross the muscularis mucosae; margin clear",
+      "management": "Complete removal through the scope, then repeat colonoscopy in 3 years instead of 10",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ]
+    },
+    {
+      "name": "Lynch syndrome",
+      "presentation": "A 42-year-old woman has a tumor of the ascending colon. Her mother had uterine cancer at 46, her uncle colon cancer at 44 and her grandfather stomach cancer at 50. Colonoscopy 3 years ago was normal.",
+      "workup": "Colonoscopy: one large flat right colon tumor, only two other polyps. Tumor DNA shows variable lengths of short repeats; MSH2 and MSH6 staining absent",
+      "management": "Resection, germline testing of relatives, full colonoscopy every 1 to 2 years from the 20s, and watch the uterus and ovaries; checkpoint inhibitor if advanced",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ]
+    },
+    {
+      "name": "Peutz-Jeghers syndrome",
+      "presentation": "A 17-year-old boy has had repeated bouts of cramping that settle on their own. He has had flat dark brown spots on his lips, gums and fingertips since early childhood. His father has the same spots and had pancreatic cancer at 48.",
+      "workup": "Endoscopy: about 20 large stalked polyps in the jejunum and a few in the colon. Histology: normal-looking glands split by branching bands of smooth muscle",
+      "management": "Remove large small bowel polyps, and lifelong surveillance of colon, stomach, pancreas and breast",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ]
+    },
+    {
+      "name": "Serrated polyposis syndrome",
+      "presentation": "A 56-year-old man with no symptoms had a colonoscopy called normal 2 years ago. A repeat study with dye spray shows more than 20 pale, flat, mucus-capped growths in the right and left colon. Skin, teeth and eyes are normal.",
+      "workup": "Histology: saw-tooth crypts that widen at the base, little nuclear change. BRAF mutation present; APC testing normal",
+      "management": "Clear all the flat growths, then colonoscopy every 1 to 2 years for life, since about half develop cancer",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ]
+    },
+    {
+      "name": "Familial adenomatous polyposis",
+      "presentation": "A 16-year-old girl has had loose stools with specks of blood for 3 months. Her father died of colon cancer at 38 and her brother had his colon removed at 20. Her skin, teeth and jaw are normal.",
+      "workup": "Colonoscopy: several hundred 3 to 8 mm growths from rectum to cecum; biopsies show tubular glands with crowded dark nuclei. Germline APC truncation",
+      "management": "Remove the whole colon in the late teens, since cancer is otherwise certain; then scope the duodenum regularly and test first-degree relatives",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ],
+      "avoid": [
+        "Gardner syndrome",
+        "Turcot syndrome"
+      ]
+    },
+    {
+      "name": "Attenuated familial adenomatous polyposis",
+      "presentation": "A 49-year-old man has a first colonoscopy because his father had colon cancer at 58 and his aunt at 61. He has no symptoms, no uterine or ovarian cancer in the family, and no lumps on his skin or jaw.",
+      "workup": "Colonoscopy: about 45 small growths, nearly all clustered around the cecum and ascending colon, rectum clear. Germline APC mutation near the end of the gene",
+      "management": "Repeat full colonoscopy to the cecum with polyp removal; sigmoidoscopy would miss them. Colectomy if the number outgrows what can be snared",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ]
+    },
+    {
+      "name": "Gardner syndrome",
+      "presentation": "A 19-year-old man is sent by his dentist, who found three extra teeth and hard bony lumps on the jaw. He also has several soft cysts on his scalp and back. His mother had her colon removed at 24.",
+      "workup": "Jaw film: dense rounded bone growths and unerupted teeth. Eye exam: several dark flat spots on the retina. Colonoscopy: more than 200 small polyps",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ],
+      "avoid": [
+        "Familial adenomatous polyposis",
+        "Turcot syndrome"
+      ]
+    },
+    {
+      "name": "Turcot syndrome",
+      "presentation": "A 15-year-old boy has had 5 weeks of morning headaches, vomiting and an unsteady walk. He has also had blood in his stool for a year, and his sister had a colon full of polyps at 18.",
+      "workup": "MRI: 4 cm enhancing midline cerebellar mass; biopsy shows small round blue cells. Colonoscopy: more than 150 small polyps",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ],
+      "avoid": [
+        "Familial adenomatous polyposis",
+        "Gardner syndrome"
+      ]
+    },
+    {
+      "name": "Desmoid tumor",
+      "presentation": "A 31-year-old woman had her entire colon removed at 20 because it held hundreds of polyps. Over 8 months a firm, fixed, painless lump has grown beneath her old scar, and she now vomits after large meals.",
+      "workup": "CT: 9 cm solid mass in the mesentery and abdominal wall encasing small bowel loops. Biopsy: bland spindle cells in dense collagen, few mitoses, no spread to nodes or liver",
+      "lecture": "GI42",
+      "lectures": [
+        "GI42"
+      ]
+    },
+    {
+      "name": "Acute appendicitis",
+      "presentation": "A 17-year-old boy had vague pain around the navel last evening, then lost his appetite and vomited once. This morning the pain is sharp and low on the right, worse when the car hits bumps. T 38.1 C, HR 98.",
+      "workup": "WBC 14,200 with left shift. CT: blind-ended tube at the cecal base 11 mm wide, bright thick wall, hazy fat around it, a small calcified stone inside, no fluid pocket or free air",
+      "management": "Fluids and preoperative antibiotics, then laparoscopic removal within a day; antibiotics alone are an option in selected patients, with about 40% recurrence by 5 years",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47",
+        "GI4",
+        "GI25",
+        "GI32"
+      ],
+      "avoid": [
+        "Perforated appendicitis with abscess"
+      ]
+    },
+    {
+      "name": "Perforated appendicitis with abscess",
+      "presentation": "A 46-year-old man had right lower abdominal pain for 2 days that suddenly eased, then returned as a constant ache with shaking chills. It is now day 6. T 39.2 C. There is a tender fullness low on the right; the rest of the abdomen is soft.",
+      "workup": "WBC 21,500. CT: a 5 cm rim-enhancing fluid pocket beside the cecum containing gas and a small calcified stone",
+      "management": "No diffuse peritoneal signs: IV antibiotics, drain the collection through the skin, and operate weeks later. Diffuse rigidity means washout now",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47",
+        "GI4",
+        "GI25"
+      ],
+      "avoid": [
+        "Acute appendicitis"
+      ]
+    },
+    {
+      "name": "Acute diverticulitis",
+      "presentation": "A 67-year-old woman has had steadily worsening left lower abdominal pain for 3 days with chills, nausea and constipation. T 38.6 C. A tender, ill-defined fullness is felt low on the left. Stool is brown. Urination is normal.",
+      "workup": "WBC 15,800. CT: sigmoid wall 7 mm thick with small outpouchings, one surrounded by streaky fat; no gas outside the bowel",
+      "management": "Mild: oral antibiotics and clear liquids at home. Sicker: admit for IV antibiotics and bowel rest. Colonoscopy 4 to 6 weeks later to exclude cancer, never now",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47",
+        "GI4",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Diverticular bleeding",
+      "presentation": "A 73-year-old man passes a large volume of bright red blood and clots three times in an hour, with no abdominal pain, cramps or fever. He felt well this morning. HR 108, BP 104/66. His abdomen is soft and not tender.",
+      "workup": "Nasogastric fluid is bilious without blood. Colonoscopy after cleansing: many sigmoid outpouchings, one with a visible vessel at its neck; mucosa otherwise normal",
+      "management": "IV fluids and transfusion if needed; most stop on their own. If not, clip or cauterize the vessel at the neck of the pouch during colonoscopy",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47"
+      ]
+    },
+    {
+      "name": "Colovesical fistula",
+      "presentation": "An 82-year-old man has passed bubbles at the end of his urine stream for a week. He has had 4 days of left lower abdominal pain and fever, and three bladder infections in the past year after none before.",
+      "workup": "Urine culture: several enteric species. CT: gas in the bladder, never catheterized, and a thickened sigmoid loop stuck to the bladder dome",
+      "management": "Broad-spectrum antibiotics, colonoscopy to exclude cancer, then resect the diseased sigmoid segment and close the hole in the bladder",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Sigmoid volvulus",
+      "presentation": "An 84-year-old nursing home resident with Parkinson disease and chronic constipation has had 2 days of bloating, crampy pain and no stool or gas. She has only just begun to vomit. Her abdomen is hugely distended and drum-like.",
+      "workup": "Plain film: one massive bent gas-filled loop without haustra rising from the pelvis toward the right upper abdomen. CT: swirled mesenteric vessels low on the left",
+      "management": "If no necrosis, untwist with a flexible scope from below and leave a rectal tube 1 to 2 days, then elective resection of that loop. Rigid abdomen: resect now",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47",
+        "GI25"
+      ],
+      "avoid": {
+        "presentation": [
+          "Cecal volvulus",
+          "Fecal impaction"
+        ]
+      }
+    },
+    {
+      "name": "Cecal volvulus",
+      "presentation": "A 48-year-old marathon runner has had 10 hours of colicky pain in the middle and right abdomen with early vomiting and no flatus. She had no constipation before this. The abdomen is asymmetrically swollen, more on the left above the navel.",
+      "workup": "CT: a 12 cm gas-filled pouch displaced to the left upper abdomen, with swirled vessels in the right lower abdomen; small bowel dilated, descending and sigmoid colon collapsed",
+      "management": "Operation rather than a scope: remove the twisted right colon and join the ileum to the transverse colon",
+      "lecture": "GI25",
+      "lectures": [
+        "GI25"
+      ],
+      "avoid": {
+        "presentation": [
+          "Small bowel obstruction"
+        ]
+      }
+    },
+    {
+      "name": "Small bowel obstruction",
+      "presentation": "A 52-year-old woman who had a hysterectomy 6 years ago has had 18 hours of cramps in waves around the navel, repeated green vomiting and no flatus. High-pitched rushes are heard with each cramp. No groin lumps. T 37.1 C.",
+      "workup": "CT: small bowel loops 4.2 cm wide with air-fluid levels, an abrupt change to collapsed loops in the pelvis, and little gas in the colon. Lactate 1.2",
+      "management": "Nothing by mouth, nasogastric suction, IV fluids and potassium; operate at the point where caliber changes if pain turns constant or it fails to open",
+      "lecture": "GI25",
+      "lectures": [
+        "GI25",
+        "GI4",
+        "GI48"
+      ],
+      "avoid": [
+        "Incarcerated hernia"
+      ]
+    },
+    {
+      "name": "Postoperative ileus",
+      "presentation": "A 60-year-old man is 4 days out from open colon surgery and needs hydromorphone around the clock. He is bloated and nauseated and has passed no gas. His discomfort is mild and constant. Bowel sounds are absent. T 37.0 C.",
+      "workup": "Film and CT: small bowel and colon equally and mildly dilated, gas all the way to the rectum, no point where caliber changes. Potassium 3.1",
+      "management": "Correct potassium, walk, cut opioids, nasogastric tube only if vomiting; alvimopan, short term in hospital, can hasten recovery",
+      "lecture": "GI25",
+      "lectures": [
+        "GI25",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Acute colonic pseudo-obstruction (Ogilvie)",
+      "presentation": "A 76-year-old man, bedbound 5 days after a hip fracture repair, has a progressively swollen, tympanitic abdomen. He has little pain and passes small liquid stools. T 37.2 C, BP 132/76. Bowel sounds are present.",
+      "workup": "CT: cecum and right colon 11 cm wide, tapering gradually with no mass, twist or hard stool; small bowel nearly normal. Lactate normal",
+      "management": "Stop opioids and correct electrolytes; if no better, IV neostigmine on a heart monitor with atropine at the bedside, then colonoscopic decompression",
+      "lecture": "GI25",
+      "lectures": [
+        "GI25",
+        "GI46"
+      ]
+    },
+    {
+      "name": "Fecal impaction",
+      "presentation": "An 88-year-old woman with dementia has had no formed stool for 12 days but leaks brown liquid into her briefs. She is restless and has lower abdominal fullness. A gloved finger meets a large, rock-hard mass just inside the anus.",
+      "workup": "CT: rectum 9 cm wide, filled by a dense mottled ball of stool, with mild wall thickening and streaky fat beside it",
+      "management": "Break up and remove the hard stool by hand, then enemas, then daily polyethylene glycol to prevent another episode",
+      "lecture": "GI25",
+      "lectures": [
+        "GI25"
+      ]
+    },
+    {
+      "name": "Duodenal atresia",
+      "presentation": "A 1-day-old boy vomits green fluid after his first two feeds. He has upslanting eyes, a single crease across each palm and low muscle tone. His upper abdomen looks full and his lower abdomen is flat.",
+      "workup": "Plain film: gas in a wide stomach and a wide first part of the duodenum, and no gas anywhere beyond. Ultrasound in the third trimester had shown excess amniotic fluid",
+      "management": "Orogastric decompression and IV fluids, echocardiogram to look for a heart defect, then surgery to bypass the blocked segment just past the stomach",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47"
+      ]
+    },
+    {
+      "name": "Jejunal or ileal atresia",
+      "presentation": "A 2-day-old girl with normal facial features has vomited green fluid since 20 hours of age and has passed only a little gray mucus. Her whole abdomen is swollen, with loops visible through the skin. Her mother used cocaine while pregnant.",
+      "workup": "Plain film: many dilated loops with air-fluid levels and no gas in the rectum. At operation, the bowel beyond a gap spirals around a single thin artery",
+      "management": "Nasogastric decompression and fluids, then resect the dead-end segment and rejoin the small bowel, saving as much length as possible",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47"
+      ]
+    },
+    {
+      "name": "Hypertrophic pyloric stenosis",
+      "presentation": "A 4-week-old firstborn boy has had a week of forceful vomiting of plain milk after every feed, then wants to eat again. Changing formula did not help. He is below his birth weight, his soft spot is sunken, and he has had two wet diapers today.",
+      "workup": "Sodium 134, potassium 2.9, chloride 84, HCO3 36. Ultrasound: muscle 5 mm thick around a long narrow channel at the stomach outlet",
+      "management": "Correct fluids, chloride and potassium first; only then split the thickened muscle at the stomach outlet",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Necrotizing enterocolitis",
+      "presentation": "A 12-day-old girl born at 27 weeks, recently advanced to full formula feeds, has green fluid left in her stomach before each feed, a swollen shiny abdomen and streaks of blood in her stool. She has had several pauses in breathing.",
+      "workup": "Plain film: thin dark lines of gas running parallel within the bowel wall in the right lower abdomen. Platelets 62,000, HCO3 14",
+      "management": "Stop feeds, orogastric suction, IV fluids and broad-spectrum antibiotics; emergency resection if free air or peritoneal signs appear",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47",
+        "GI36"
+      ]
+    },
+    {
+      "name": "Intussusception",
+      "presentation": "A 14-month-old boy had a cold last week. Since this morning he screams and pulls his knees to his chest for a few minutes, then lies limp and drowsy for 15 minutes before the next spell. He vomited twice. Stool on a gloved finger tests positive for blood.",
+      "workup": "Ultrasound of the right abdomen: a 3.5 cm round mass made of alternating bright and dark rings, one bowel layer inside another",
+      "management": "IV fluids, then an air enema, which both proves and fixes it; operate if that fails or there are peritoneal signs",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47"
+      ]
+    },
+    {
+      "name": "Ectopic pregnancy",
+      "presentation": "A 27-year-old woman has had right lower pelvic pain and light vaginal bleeding since this morning. Her last period was 6 weeks ago. She was treated for a pelvic infection at 22. Afebrile. She felt faint on standing.",
+      "workup": "Beta-hCG 3,100. Transvaginal ultrasound: empty uterus, 2.4 cm ringed mass beside the right ovary, small amount of pelvic fluid",
+      "management": "Stable with a small mass and no fetal heartbeat: methotrexate, then follow beta-hCG to zero. Falling blood pressure: surgery at once",
+      "lecture": "GI47",
+      "lectures": [
+        "GI47",
+        "GI4"
+      ]
+    },
+    {
+      "name": "Ovarian torsion",
+      "presentation": "A 24-year-old woman had sudden, severe left pelvic pain during a dance class, with vomiting from the start. It eased and came back just as hard. Her last period was 10 days ago. T 37.0 C. A tender mass is felt on the left.",
+      "workup": "Beta-hCG negative. Pelvic ultrasound: left ovary 8 cm with a large cyst, small follicles pushed to its edge, and no venous flow on Doppler",
+      "management": "Laparoscopy within hours to untwist and save the gonad, and remove the cyst",
+      "lecture": "GI4",
+      "lectures": [
+        "GI4"
+      ]
+    },
+    {
+      "name": "Acute salpingitis",
+      "presentation": "A 21-year-old woman with two new partners has had 4 days of pain on both sides just above the groin creases, with fever and discharge. Moving the cervix during the exam makes her cry out. T 38.7 C. Her period ended 5 days ago.",
+      "workup": "Beta-hCG negative. WBC 16,000, CRP 88. Ultrasound: both tubes thick-walled and fluid-filled, normal flow to both ovaries",
+      "management": "Start ceftriaxone, doxycycline and metronidazole without waiting for cultures; test and treat her partners",
+      "lecture": "GI4",
+      "lectures": [
+        "GI4",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Ruptured abdominal aortic aneurysm",
+      "presentation": "An 80-year-old man who has smoked for decades had sudden severe pain in the abdomen going through to the back, then nearly fainted. BP 78/46, HR 124. A wide pulsating fullness is felt above the navel.",
+      "workup": "CT: 7.8 cm wide vessel in front of the spine with dense blood in the left retroperitoneum; contrast spills through a gap in its wall",
+      "management": "Straight to emergency vascular repair with blood ready. Prevention: one ultrasound at 65 to 75 in men who have ever smoked",
+      "lecture": "GI25",
+      "lectures": [
+        "GI25",
+        "GI4"
+      ]
+    },
+    {
+      "name": "Generalized peritonitis after bowel perforation",
+      "presentation": "A 59-year-old man had a large polyp removed from his colon yesterday. He now lies completely still, breathes shallowly and winces when the gurney is bumped. His abdomen is board-hard all over. T 39.0 C, BP 92/54, HR 126.",
+      "workup": "Upright film: a crescent of gas under both sides of the diaphragm. WBC 22,400, lactate 4.1. CT: scattered gas bubbles and fluid in all quadrants",
+      "management": "Fluids, broad-spectrum antibiotics and immediate laparotomy to close or resect the leak and wash out the abdomen. No barium; use water-soluble contrast if any",
+      "lecture": "GI4",
+      "lectures": [
+        "GI4",
+        "GI47"
+      ]
+    },
+    {
+      "name": "Renal colic from a ureteral stone",
+      "presentation": "A 38-year-old man has had waves of severe right flank pain since 3 a.m. that run down to the groin and testicle. He paces and cannot get comfortable. T 36.9 C. His abdomen is soft; tapping the right flank hurts.",
+      "workup": "Urinalysis: many red cells, no white cells or nitrite. CT without contrast: 5 mm dense focus at the lower end of the right urinary tract with mild swelling above it",
+      "management": "NSAID, fluids and tamsulosin for a small one; most pass alone. Urgent drainage if fever or a single kidney",
+      "lecture": "GI4",
+      "lectures": [
+        "GI4",
+        "GI47",
+        "GI25"
+      ]
+    },
+    {
+      "name": "Acute pyelonephritis",
+      "presentation": "A 29-year-old woman has had 2 days of shaking chills, a constant dull ache in the left back, burning on urination and, newly, getting up at night to urinate. T 39.4 C. A light blow below the left 12th rib is very painful.",
+      "workup": "Urinalysis: nitrite positive, over 50 white cells per field and white cell casts. Beta-hCG negative. Culture grows more than 100,000 gram-negative rods",
+      "lecture": "GI4",
+      "lectures": [
+        "GI4"
+      ]
+    },
+    {
+      "name": "Abdominal wall pain",
+      "presentation": "A 43-year-old woman has had a year of pain in one fingertip-sized spot right of the navel. It is worse with sitting up or twisting and unrelated to meals or stool. Pressing the spot hurts more when she lifts her head and tenses.",
+      "workup": "CT, colonoscopy, hemoglobin and CRP normal. Injecting lidocaine into the sore spot relieves the pain within 5 minutes",
+      "management": "Reassure and stop further scans; local anesthetic injection at the tender point and avoid straining the muscle",
+      "lecture": "GI40",
+      "lectures": [
+        "GI40"
+      ]
+    },
+    {
+      "name": "Chilaiditi sign",
+      "presentation": "A 70-year-old man has a chest film before cataract surgery, and the radiologist phones about gas beneath the right diaphragm. He feels well, ate breakfast, and has a soft, painless abdomen. T 36.7 C, HR 72.",
+      "workup": "CT: the gas under the right diaphragm shows folds crossing it and lies inside a loop of colon in front of the liver; no free gas",
+      "management": "None: record the finding so that it is not mistaken for free air later, and avoid an unneeded laparotomy",
+      "lecture": "GI25",
+      "lectures": [
+        "GI25"
+      ]
+    },
+    {
+      "name": "Refeeding syndrome",
+      "presentation": "A 51-year-old man with alcohol use who had eaten almost nothing for 3 weeks is started on full-calorie tube feeds. On day 3 he becomes weak, short of breath and confused, with new ankle swelling. HR 124 with extra beats.",
+      "workup": "Day 1 to day 3: phosphorus 2.8 to 0.9, magnesium 1.8 to 1.1 mg/dL; potassium 3.8 to 2.7 mEq/L. Glucose 210",
+      "management": "Cut the calories, replace phosphorus, potassium and magnesium, and give thiamine. Prevention: correct all of these before feeding, then advance slowly",
+      "lecture": "GI35",
+      "lectures": [
+        "GI35"
+      ]
+    },
+    {
+      "name": "Malnutrition in an older adult",
+      "presentation": "A 79-year-old widow, BMI 29, lives alone and has lost 22 lb in 5 months without trying. Her dentures no longer fit and food has no appeal. Her calves are thin, her grip is weak and she rises slowly from a chair. No pain after meals.",
+      "workup": "Six-item nutrition screen 6 of 14. Weight down 11% in 5 months, calf circumference 28 cm. TSH, CT and colonoscopy normal; albumin 3.9",
+      "management": "Fix the dentures, review medicines, screen for depression, fortify food and add oral supplements, arrange meal delivery, and recheck weight",
+      "lecture": "GI35",
+      "lectures": [
+        "GI35"
+      ]
+    },
+    {
+      "name": "Parenteral nutrition catheter infection",
+      "presentation": "A 47-year-old woman with very little small bowel left is fed through a central vein at home. An hour after each night's infusion starts she has shaking chills. T 39.5 C, BP 96/58. Lungs are clear and the abdomen is soft.",
+      "workup": "Blood drawn through the central line grows gram-positive cocci in clusters 4 hours before the arm sample does. Urinalysis and chest film normal",
+      "management": "Culture from the line and from an arm vein, start vancomycin plus gram-negative cover, and remove the central line if she is unstable",
+      "lecture": "GI35",
+      "lectures": [
+        "GI35"
+      ]
+    },
+    {
+      "name": "Parenteral nutrition-associated liver dysfunction",
+      "presentation": "A 39-year-old man has had all his calories by central vein for 7 months after losing most of his small bowel. He has no fever or pain, but his eyes have turned yellow and he itches. He drinks no alcohol.",
+      "workup": "Alkaline phosphatase 410, GGT 380, direct bilirubin 4.2, ALT 88. Ultrasound: bright liver, sludge, ducts of normal width. Blood cultures and hepatitis serologies negative",
+      "management": "Move calories to the gut as far as it will work, lower the infused sugar and soybean fat, and cycle the infusion overnight",
+      "lecture": "GI35",
+      "lectures": [
+        "GI35"
+      ]
+    },
+    {
+      "name": "Recurrent Clostridioides difficile infection",
+      "presentation": "A 72-year-old woman has 10 watery stools a day and cramps, 2 weeks after finishing oral vancomycin. This is her third such bout since taking clindamycin for a dental infection 4 months ago. T 38.2 C.",
+      "workup": "WBC 17,600. Stool toxin B gene and toxin assay both positive, as they were in the two earlier bouts; routine enteric cultures negative",
+      "management": "Another antibiotic course, then transfer of screened donor stool, which restores the normal flora and works in about 90%",
+      "lecture": "GI34",
+      "lectures": [
+        "GI34"
+      ]
+    }
+  ]
+}
